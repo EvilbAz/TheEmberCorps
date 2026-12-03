@@ -67,6 +67,13 @@ Ordinary gains stop at your maximum. Only an effect that explicitly forces exces
 
 Outside Sage Mode, Sage Chakra is unstable. If you take a Rest, leave the scene, or spend 20 consecutive IC without successfully using Gather Natural Chakra, all Sage Chakra you are holding disperses. Entering Sage Mode suspends this dispersal. When Sage Mode ends, any Sage Chakra you still hold is lost.
 
+### Senjutsu Advantage
+{:#senjutsu-advantage}
+
+Sage Arts, Sage Kata and techniques modified by a Sage Art or Kata count as Senjutsu. Senjutsu has elemental advantage against all Ninjutsu, including Non-Elemental Ninjutsu. Resolve this before comparing natures or Releases. If both techniques count as Senjutsu, compare their natures normally.
+
+In a Ninjutsu Clash, the side with elemental advantage begins with 1 Clash Advantage. A Senjutsu Parry can use that advantage against an AoE Ninjutsu within the Parry’s usual limits. An ordinary technique used in Sage Mode keeps its normal matchups until a Sage Art, Kata or other effect makes it Senjutsu.
+
 ## GATHER NATURAL CHAKRA
 {:#gather-natural-chakra}
 
@@ -972,7 +979,7 @@ Modes — Sage Mode may coexist with another Mode unless either effect says othe
 
 Genjutsu — Sage Mode does not inherently increase Genjutsu Accuracy or damage. Sage Sense can locate the caster with Awareness or Survival. Use the normal Genjutsu Defense roll to recognize an illusion, even if you have already found its caster.
 
-Senjutsu — Senjutsu is a tag for an effect empowered by balanced Natural Chakra.
+Senjutsu — An effect empowered by balanced Natural Chakra. See [Senjutsu Advantage](#senjutsu-advantage).
 
 
 <div class="jutsu-breadcrumb jutsu-end"><a href="{{ '/rules/jutsu/' | relative_url }}">← ALL JUTSU TYPES</a></div>

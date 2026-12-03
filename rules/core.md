@@ -1917,7 +1917,7 @@ Clash Advantage begins at 0 and can shift up to 3 points toward either combatant
 
 When two damaging Ninjutsu can physically collide, roll each attack's damage once when the Clash begins. This becomes its Theoretical Damage. Recalculate portions based on Speed if Speed later changes; do not reroll the dice.
 
-Elemental Advantage: If one technique's element is naturally strong against the other, its user begins with 1 Clash Advantage.
+Elemental Advantage: The side with [elemental advantage]({{ '/rules/jutsu/rules/#elemental-strength-and-weaknesses' | relative_url }}) begins with 1 Clash Advantage. Senjutsu has advantage against Ninjutsu of any nature. If both techniques count as Senjutsu, compare their natures normally.
 
 Surge: Increase the technique's Chakra Cost by 5 and Speed by 5, recalculate Theoretical Damage, then shift Clash Advantage 1 toward yourself. These added costs cannot be reduced after the Clash begins.
 

@@ -199,7 +199,11 @@ Earth > Water > Fire > Wind > Lightning > Earth
 
 Each element beats the next one in the cycle. An elemental Ninjutsu Parry can defend against an AoE Ninjutsu of its own element or one it beats. For example, a Suiton Parry can stop a Suiton or Katon AoE within the technique’s usual limits.
 
+[Senjutsu]({{ "/rules/jutsu/natural-chakra/#senjutsu-advantage" | relative_url }}) has elemental advantage against all Ninjutsu, including Non-Elemental Ninjutsu. Apply this before checking the wheel. If both techniques count as Senjutsu, compare their natures normally.
+
 When two advanced or Feral Releases oppose one another, use their [listed matchup]({{ "/rules/jutsu/atlas/#release-matchups" | relative_url }}) first. For other pairings, use the techniques’ usual elemental interactions. Void otherwise counts as Non-Elemental.
+
+Ice, Wood, Explosion, Dust and Lava each have a second strength and weakness. Follow the outer rim of the atlas: {% assign rim = site.data.release_cycles | last %}{{ rim | join: " → " }} → {{ rim | first }}. Each Release beats the next.
 
 ## Elemental Weapons and Enhanced Attacks
 {:#created-weapons-enhanced-attacks-and-you}
