@@ -747,3 +747,11 @@ body[data-volume="uniques"] .reading-rail { scrollbar-width: thin; overscroll-be
   76%, 100% { opacity: 0; transform: translate(calc(var(--drift, -5px) * 2), calc(var(--rise, -9px) * 1.7)); }
 }
 @keyframes card-radiance { 0%, 78%, 100% { opacity: 0; } 20% { opacity: .65; } }
+
+.release-matchups { margin-block: .8rem; }
+.release-matchups select { font: inherit; max-width: 100%; }
+.release-matchups output { display: block; font-weight: 600; }
+.release-matchups summary { cursor: pointer; }
+.chakra-chart [data-match] .seal-face polygon { stroke-width: 7; }
+.chakra-chart [data-match="strong"] .seal-face polygon { stroke: #2ebf91; }
+.chakra-chart [data-match="weak"] .seal-face polygon { stroke: #ed8568; stroke-dasharray: 10 4; }

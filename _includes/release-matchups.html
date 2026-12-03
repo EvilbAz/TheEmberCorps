@@ -1,0 +1,13 @@
+<div id="release-matchups" class="release-matchups">
+  <label hidden>Release matchups
+    <select><option value="">Choose a Release</option>
+      {% for cycle in site.data.release_cycles %}{% for release in cycle %}<option>{{ release }}</option>{% endfor %}{% endfor %}
+    </select>
+  </label>
+  <output aria-live="polite"></output>
+  <details>
+    <summary>All Release matchups</summary>
+    <p>Each arrow points to the Release it beats. For other pairings, use the usual elemental interactions.</p>
+    <ul>{% for cycle in site.data.release_cycles %}<li data-cycle="{{ cycle | join: '|' }}">{{ cycle | join: ' → ' }} → {{ cycle | first }}</li>{% endfor %}</ul>
+  </details>
+</div>

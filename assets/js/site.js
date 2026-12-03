@@ -200,3 +200,46 @@ function setupAtlasFocus() {
 }
 setupAtlasFocus();
 document.addEventListener('ember:page', setupAtlasFocus);
+
+function setupReleaseMatchups() {
+  document.querySelectorAll('.release-matchups').forEach(panel => {
+    const label = panel.querySelector('label');
+    if (!label.hidden) return;
+    const chart = panel.parentElement.querySelector('.chakra-chart');
+    const select = panel.querySelector('select');
+    const seals = new Map(Array.from(chart.querySelectorAll('[data-release]'), seal => [seal.dataset.release, seal]));
+    const pairs = new Map();
+    panel.querySelectorAll('[data-cycle]').forEach(row => {
+      const names = row.dataset.cycle.split('|');
+      names.forEach((name, i) => pairs.set(name, {
+        strong: names[(i + 1) % names.length],
+        weak: names[(i + names.length - 1) % names.length]
+      }));
+    });
+
+    function show(name) {
+      seals.forEach(seal => seal.removeAttribute('data-match'));
+      const output = panel.querySelector('output');
+      output.textContent = '';
+      if (!name) return;
+      const seal = seals.get(name);
+      const { strong, weak } = pairs.get(name);
+      seal.dataset.match = 'selected';
+      seals.get(strong).dataset.match = 'strong';
+      seals.get(weak).dataset.match = 'weak';
+      output.textContent = name + ' · Strong against ' + strong + ' · Weak against ' + weak + ' · Parent nature' +
+        (seal.dataset.parents.includes('+') ? 's ' : ' ') + seal.dataset.parents;
+    }
+
+    label.hidden = false;
+    select.addEventListener('change', () => show(select.value));
+    seals.forEach((seal, name) => {
+      seal.addEventListener('pointerenter', () => show(name));
+      seal.addEventListener('pointerleave', () => show(select.value));
+      seal.addEventListener('focus', () => show(name));
+      seal.addEventListener('blur', () => show(select.value));
+    });
+  });
+}
+setupReleaseMatchups();
+document.addEventListener('ember:page', setupReleaseMatchups);
