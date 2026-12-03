@@ -5,8 +5,10 @@ permalink: /rules/jutsu/atlas/
 ---
 <div class="jutsu-atlas-reader">
   <a href="{{ '/rules/jutsu/' | relative_url }}">← Jutsu Compendium</a>
-  <a href="{{ '/assets/img/jutsu-atlas.png' | relative_url }}" download>Download transparent PNG</a>
+  <a href="{{ '/assets/img/elemental-matchups.png' | relative_url }}" download>Download matchup chart</a>
   {% include release-matchups.html %}
+  <details><summary>Full chakra and combat atlas</summary>
+  <a href="{{ '/assets/img/jutsu-atlas.png' | relative_url }}" download>Download full atlas</a>
   <label class="atlas-focus" hidden>View
     <select aria-controls="atlas-detail">
       <option value="0 0 2000 2040">Full atlas</option>
@@ -20,6 +22,7 @@ permalink: /rules/jutsu/atlas/
   <div id="atlas-detail" class="jutsu-atlas-scroll" tabindex="0" role="region" aria-label="Full-size chakra chart">
     {% include chakra-chart.svg %}
   </div>
+  </details>
 </div>
 
 <section aria-label="Advanced release components">

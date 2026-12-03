@@ -14,9 +14,11 @@ permalink: "/rules/jutsu/"
 <div class="jutsu-atlas">
   <a href="{{ '/rules/jutsu/atlas/' | relative_url }}">Open full-size atlas ↗</a>
   {% include release-matchups.html %}
+  <details><summary>Full chakra and combat atlas</summary>
   <div class="atlas-preview" tabindex="0" role="region" aria-label="Interactive chakra atlas">
     {% include chakra-chart.svg %}
   </div>
+  </details>
 </div>
 
 <div class="jutsu-catalog">
