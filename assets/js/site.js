@@ -115,10 +115,27 @@
   ];
   window.emberKeywordTone = label => keywordTones.find(([, pattern]) => pattern.test(label))?.[0] || 'teal';
   let observer, pageEvents;
+  function sizeClanCards(catalogue, signal) {
+    if (!catalogue || !window.ResizeObserver) return;
+    const contents = [...catalogue.querySelectorAll('.clan-card-content')];
+    if (!contents.length) return;
+
+    // Measure the natural content so cards can shrink again after a resize or font change.
+    const syncHeight = () => {
+      const tallest = Math.max(...contents.map(content => content.getBoundingClientRect().height));
+      catalogue.style.setProperty('--clan-content-height', Math.ceil(tallest) + 'px');
+    };
+    const sizes = new ResizeObserver(syncHeight);
+    contents.forEach(content => sizes.observe(content));
+    signal.addEventListener('abort', () => sizes.disconnect(), {once:true});
+    syncHeight();
+  }
+
   function initPage() {
     observer?.disconnect(); pageEvents?.abort(); pageEvents = new AbortController();
     const {volume, talentSection, jutsuIndex} = document.body.dataset;
     const isJutsu = volume === 'jutsu', isClans = volume === 'clans', isTalents = volume === 'talents';
+    if (isClans) sizeClanCards($('#clan-catalogue'), pageEvents.signal);
     let hash; try { hash = decodeURIComponent(location.hash.slice(1)); } catch { hash = ''; }
     const linkedPanel = document.getElementById(hash)?.closest('details');
     if (linkedPanel) linkedPanel.open = true;
