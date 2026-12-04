@@ -164,6 +164,23 @@
     "url": "/rules/clans/#mokuton-kajukai-korin-advent-of-flowering-trees"
   },
   {
+    "english": "Afterimage",
+    "japanese": "Hōshaton: Zanzō",
+    "script": "",
+    "school": "Haibara",
+    "rank": "C-Rank",
+    "tags": [
+      "Interrupt"
+    ],
+    "stats": {
+      "chakra": "18",
+      "range": "Self",
+      "speed": "5",
+      "seal speed": "0"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-zanzo-afterimage"
+  },
+  {
     "english": "Airburst",
     "japanese": "Bakuton: Kūchū Bakuha",
     "script": "爆遁・空中爆破",
@@ -720,6 +737,25 @@
       "speed": "18"
     },
     "url": "/rules/jutsu/unarmed/#kurokumaken-black-bear-strength"
+  },
+  {
+    "english": "Black Hound Summoning",
+    "japanese": "Kuchiyose no Jutsu: Kuroinu",
+    "script": "",
+    "school": "Narukami",
+    "rank": "C-Rank",
+    "tags": [
+      "Utility",
+      "Creation"
+    ],
+    "stats": {
+      "chakra": "24",
+      "range": "10 yards",
+      "upkeep": "4",
+      "speed": "10",
+      "seal speed": "12"
+    },
+    "url": "/rules/clans/#narukami-kuchiyose-no-jutsu-kuroinu-black-hound-summoning"
   },
   {
     "english": "Black Lightning",
@@ -2727,6 +2763,24 @@
     "url": "/rules/clans/#yanagi-no-mai-dance-of-the-willow"
   },
   {
+    "english": "Dark Screen",
+    "japanese": "Hōshaton: Shakōmaku",
+    "script": "",
+    "school": "Haibara",
+    "rank": "C-Rank",
+    "tags": [
+      "Interrupt",
+      "Defence"
+    ],
+    "stats": {
+      "chakra": "20",
+      "range": "NDB",
+      "speed": "9",
+      "seal speed": "10"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-shakomaku-dark-screen"
+  },
+  {
     "english": "Dead Bone Pulse",
     "japanese": "Shikotsumyaku",
     "script": "屍骨脈",
@@ -4292,6 +4346,28 @@
     "url": "/rules/jutsu/fuuton/#rakuyou-buyou-falling-leaves-dance"
   },
   {
+    "english": "Fallout Veil",
+    "japanese": "Hōshaton: Kōmaku",
+    "script": "",
+    "school": "Haibara",
+    "rank": "C-Rank",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "AoE",
+      "Energy"
+    ],
+    "stats": {
+      "chakra": "22",
+      "damage": "18d10",
+      "range": "20",
+      "area": "8",
+      "speed": "15",
+      "seal speed": "14"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-komaku-fallout-veil"
+  },
+  {
     "english": "False Battlefield",
     "japanese": "Magen: Kyosenjō",
     "script": "魔幻・虚戦場",
@@ -4436,6 +4512,26 @@
       "speed": "+2"
     },
     "url": "/rules/jutsu/unarmed/#feint"
+  },
+  {
+    "english": "Fever Brand",
+    "japanese": "Hōshaton: Netsuin",
+    "script": "",
+    "school": "Haibara",
+    "rank": "B-Rank",
+    "tags": [
+      "Attack",
+      "Melee",
+      "Energy"
+    ],
+    "stats": {
+      "chakra": "30",
+      "damage": "28d10",
+      "range": "Touch",
+      "speed": "16",
+      "seal speed": "16"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-netsuin-fever-brand"
   },
   {
     "english": "Field Volley",
@@ -4897,6 +4993,41 @@
     "url": "/rules/jutsu/bukijutsu/#flowing-guard"
   },
   {
+    "english": "Flying Thunder God Second Step",
+    "japanese": "Hiraishin Ni no Dan",
+    "script": "",
+    "school": "Namikaze",
+    "rank": "C-Rank",
+    "tags": [
+      "Link",
+      "Projectile",
+      "Weapon"
+    ],
+    "stats": {
+      "chakra": "15",
+      "speed": "As thrown weapon +2",
+      "delay": "As thrown weapon",
+      "seal speed": "0"
+    },
+    "url": "/rules/clans/#namikaze-hiraishin-ni-no-dan-flying-thunder-god-second-step"
+  },
+  {
+    "english": "Flying Thunder God Strike",
+    "japanese": "Hiraishin no Jutsu",
+    "script": "",
+    "school": "Namikaze",
+    "rank": "D-Rank",
+    "tags": [
+      "Link"
+    ],
+    "stats": {
+      "chakra": "+5 Basic/E, +10 D, +15 C, +20 B, +25 A, +30 S",
+      "range": "CHA yards",
+      "speed": "+2"
+    },
+    "url": "/rules/clans/#namikaze-hiraishin-no-jutsu-flying-thunder-god-strike"
+  },
+  {
     "english": "Flying Thunder God Technique",
     "japanese": "Hiraishin no Jutsu",
     "script": "飛雷神の術",
@@ -4968,6 +5099,27 @@
       "speed": "4"
     },
     "url": "/rules/jutsu/unarmed/#deashi-harai-foot-sweep"
+  },
+  {
+    "english": "Forked Bolt",
+    "japanese": "",
+    "script": "",
+    "school": "Narukami",
+    "rank": "D-Rank",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Energy",
+      "Arc"
+    ],
+    "stats": {
+      "chakra": "14",
+      "damage": "2d6 × 2d6",
+      "range": "20 yards",
+      "speed": "8",
+      "seal speed": "6"
+    },
+    "url": "/rules/clans/#narukami-forked-bolt"
   },
   {
     "english": "Forsaken Rebirth",
@@ -5836,6 +5988,25 @@
       "speed": "8"
     },
     "url": "/rules/jutsu/fan/#guided-wind"
+  },
+  {
+    "english": "Guiding Thunder",
+    "japanese": "Jikūkan Kekkai",
+    "script": "",
+    "school": "Namikaze",
+    "rank": "B-Rank",
+    "tags": [
+      "Utility",
+      "Barrier",
+      "Seals 4"
+    ],
+    "stats": {
+      "chakra": "26",
+      "speed": "12",
+      "seal speed": "16",
+      "upkeep": "10"
+    },
+    "url": "/rules/clans/#namikaze-jikukan-kekkai-guiding-thunder"
   },
   {
     "english": "Guillotine Choke",
@@ -8650,6 +8821,26 @@
     "url": "/rules/jutsu/dual/#paired-flow"
   },
   {
+    "english": "Pale Ray",
+    "japanese": "Hōshaton: Kōsen",
+    "script": "",
+    "school": "Haibara",
+    "rank": "D-Rank",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Energy"
+    ],
+    "stats": {
+      "chakra": "12",
+      "damage": "8d10!o>10",
+      "range": "20",
+      "speed": "9",
+      "seal speed": "8"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-kosen-pale-ray"
+  },
+  {
     "english": "Paralysis Break",
     "japanese": "Mahi Kyukei",
     "script": "麻痺休憩",
@@ -9323,6 +9514,23 @@
     "url": "/rules/jutsu/raiton/#kyousou-ikazuchi-no-jutsu-racing-thunder-technique"
   },
   {
+    "english": "Radiograph",
+    "japanese": "Hōshaton: Tōshi",
+    "script": "",
+    "school": "Haibara",
+    "rank": "D-Rank",
+    "tags": [
+      "Utility"
+    ],
+    "stats": {
+      "chakra": "10",
+      "range": "Touch",
+      "speed": "8",
+      "seal speed": "6"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-toshi-radiograph"
+  },
+  {
     "english": "Read Memory",
     "japanese": "Kioku Yomi",
     "script": "記憶読み",
@@ -9354,6 +9562,26 @@
       "delay": "3"
     },
     "url": "/rules/jutsu/grapple/#hadaka-jime-rear-naked-choke"
+  },
+  {
+    "english": "Recall Fang",
+    "japanese": "",
+    "script": "",
+    "school": "Narukami",
+    "rank": "B-Rank",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Energy"
+    ],
+    "stats": {
+      "chakra": "30",
+      "damage": "8d8 × 1d8",
+      "range": "CHA yards",
+      "speed": "14",
+      "seal speed": "8"
+    },
+    "url": "/rules/clans/#narukami-recall-fang"
   },
   {
     "english": "Recoil Step",
@@ -9743,6 +9971,23 @@
     "url": "/rules/jutsu/thrown/#rigged-weapon"
   },
   {
+    "english": "Rigor",
+    "japanese": "Hōshaton: Kōchoku",
+    "script": "",
+    "school": "Haibara",
+    "rank": "B-Rank",
+    "tags": [
+      "Utility"
+    ],
+    "stats": {
+      "chakra": "24",
+      "range": "20",
+      "speed": "10",
+      "seal speed": "8"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-kochoku-rigor"
+  },
+  {
     "english": "Ripple Strike",
     "japanese": "Hamon Uchi",
     "script": "波紋打ち",
@@ -10031,6 +10276,27 @@
       "area": "2"
     },
     "url": "/rules/jutsu/polearm/#rotation-strike"
+  },
+  {
+    "english": "Running Fang",
+    "japanese": "",
+    "script": "",
+    "school": "Narukami",
+    "rank": "C-Rank",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Energy",
+      "Arc"
+    ],
+    "stats": {
+      "chakra": "20",
+      "damage": "4d6 × 2d4",
+      "range": "20 yards",
+      "speed": "10",
+      "seal speed": "8"
+    },
+    "url": "/rules/clans/#narukami-running-fang"
   },
   {
     "english": "Sacred Silence Seal",
@@ -11998,6 +12264,24 @@
     "url": "/rules/jutsu/fuuton/#hagitoru-aori-no-jutsu-tearing-gust-technique"
   },
   {
+    "english": "Technique Mark",
+    "japanese": "Jutsu-Shiki",
+    "script": "",
+    "school": "Namikaze",
+    "rank": "E-Rank",
+    "tags": [
+      "Mark",
+      "Link"
+    ],
+    "stats": {
+      "chakra": "5",
+      "range": "Touch",
+      "speed": "6",
+      "upkeep": "1 per active mark"
+    },
+    "url": "/rules/clans/#namikaze-jutsu-shiki-technique-mark"
+  },
+  {
     "english": "Tempered Edge",
     "japanese": "Tanren no Ha",
     "script": "鍛錬の刃",
@@ -12852,6 +13136,22 @@
       "speed": "8"
     },
     "url": "/rules/clans/#kemuri-kakure-vanishing-haze"
+  },
+  {
+    "english": "Vanishing Rasengan",
+    "japanese": "Raiton: Kieru Rasengan",
+    "script": "",
+    "school": "Namikaze",
+    "rank": "S-Rank",
+    "tags": [
+      "Link"
+    ],
+    "stats": {
+      "chakra": "+20",
+      "range": "CHA yards",
+      "speed": "+0, Delay 10"
+    },
+    "url": "/rules/clans/#namikaze-raiton-kieru-rasengan-vanishing-rasengan"
   },
   {
     "english": "Vaulting Dance",
@@ -13785,6 +14085,26 @@
     "url": "/rules/jutsu/unarmed/#senpuu-whirlwind"
   },
   {
+    "english": "White Shadow",
+    "japanese": "Hōshaton: Hakuei",
+    "script": "",
+    "school": "Haibara",
+    "rank": "A-Rank",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Energy"
+    ],
+    "stats": {
+      "chakra": "42",
+      "damage": "48d10!o>7",
+      "range": "35",
+      "speed": "22",
+      "seal speed": "22"
+    },
+    "url": "/rules/clans/#haibara-hoshaton-hakuei-white-shadow"
+  },
+  {
     "english": "Wide Lash",
     "japanese": "Hiro Muchi",
     "script": "広鞭",
@@ -13821,6 +14141,23 @@
       "area": "2"
     },
     "url": "/rules/jutsu/club/#wide-swing"
+  },
+  {
+    "english": "Wind Release Spiralling Shuriken",
+    "japanese": "Fūton: Rasenshuriken",
+    "script": "",
+    "school": "Namikaze",
+    "rank": "S-Rank",
+    "tags": [
+      "Link"
+    ],
+    "stats": {
+      "chakra": "+20",
+      "range": "CHA yards",
+      "area": "1 yard per IC charged, minimum 1, maximum 20",
+      "speed": "+0, Delay 10"
+    },
+    "url": "/rules/clans/#namikaze-futon-rasenshuriken-wind-release-spiralling-shuriken"
   },
   {
     "english": "Wind Release Stream",

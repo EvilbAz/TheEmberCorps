@@ -36,7 +36,8 @@ for route, (body, _, _) in pages.items():
         if ' .jutsu-technique}' not in section:
             continue
         heading = section.splitlines()[0]
-        assert re.fullmatch(r'#+ \( <span lang="ja">[^<]+</span> \) .+ - .+', heading), heading
+        if ' .source-name ' not in section.splitlines()[1]:
+            assert re.fullmatch(r'#+ \( <span lang="ja">[^<]+</span> \) .+ - .+', heading), heading
         tags = re.search(r'^[ \t*_]*(?:Tags?|Keywords?)\**\s*:\**[ \t]*(.+)$', section, re.I | re.M)
         if tags:
             expected = [tag.strip() for tag in tags[1].strip('* ').split(',')]

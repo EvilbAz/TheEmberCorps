@@ -90,12 +90,15 @@ For example, with 500 Base XP, your first reroll costs 25 XP. The sheet shows 47
 | :--- | :--- |
 | 1–5 | Funato |
 | 6–10 | Shiin |
-| 11–15 | Ouyoku |
-| 16–20 | Karatachi Family |
-| 21–25 | Fūma |
-| 26–30 | Yotsuki |
-| 31–35 | Iburi |
-| 36–40 | Sarutobi |
+| 11–14 | Ouyoku |
+| 15–18 | Karatachi Family |
+| 19–22 | Fūma |
+| 23–26 | Yotsuki |
+| 27–30 | Iburi |
+| 31–34 | Sarutobi |
+| 35–37 | Namikaze |
+| 38–39 | Narukami |
+| 40 | Haibara |
 | 41–43 | Silverhand |
 | 44–46 | Kamizuru |
 | 47–49 | Hoshigaki |

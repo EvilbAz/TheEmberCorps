@@ -81,7 +81,7 @@
       link.href = base + row.url;
       link.textContent = row.english;
       const reading = document.createElement('small');
-      reading.textContent = row.script + ' · ' + row.japanese;
+      reading.textContent = [row.script, row.japanese].filter(Boolean).join(' · ');
       name.append(link, reading);
       const s = row.stats;
       const rankCell = cell(tr, row.rank);

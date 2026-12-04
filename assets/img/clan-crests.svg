@@ -393,4 +393,16 @@
     <polygon points="59 42 42 59 18 59 1 42 1 18 18 1 42 1 59 18" fill="#dbbd93" stroke="currentColor" stroke-width="2" />
     <path fill="#171b20" fill-rule="evenodd" d="M7 11l23 6 23-6v5l-8 2v16h-3V19l-10 3v6h-4v-6l-10-3v15h-3V18l-8-2z M30 28l6 5-6 6-6-6z M15 35l10 1 5 6 5-6 10-1-6 8-6 2 7 6-4 3-6-6-6 6-4-3 7-6-6-2z" />
   </symbol>
+  <symbol id="narukami" viewBox="0 0 60 60">
+    <polygon points="59 42 42 59 18 59 1 42 1 18 18 1 42 1 59 18" fill="#a6a2ba" stroke="currentColor" stroke-width="2" />
+    <path fill="#171b20" fill-rule="evenodd" d="M9 14l11 6 10-8 10 8 11-6-5 21-10 7-6 10-6-10-10-7z M32 19L20 33h10l-4 10 14-17H30z" />
+  </symbol>
+  <symbol id="namikaze" viewBox="0 0 60 60">
+    <polygon points="59 42 42 59 18 59 1 42 1 18 18 1 42 1 59 18" fill="#ebca72" stroke="currentColor" stroke-width="2" />
+    <path fill="#171b20" fill-rule="evenodd" d="M30 6l8 20-6 12h-4l-6-12z M13 19l10 9 2 10-9-5z M47 19l-3 14-9 5 2-10z M27 39h6v9h-6z M30 47a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" />
+  </symbol>
+  <symbol id="haibara" viewBox="0 0 60 60">
+    <polygon points="59 42 42 59 18 59 1 42 1 18 18 1 42 1 59 18" fill="#b1cb91" stroke="currentColor" stroke-width="2" />
+    <path fill="#171b20" fill-rule="evenodd" d="M26 25l-7-12q11-7 22 0l-7 12q-4-3-8 0z M36 31h14q0 13-12 19l-7-13q4-1 5-6z M24 31q1 5 5 6l-7 13Q10 44 10 31z M30 26a5 5 0 1 0 0 10 5 5 0 0 0 0-10z" />
+  </symbol>
 </svg>

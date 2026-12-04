@@ -105,7 +105,7 @@
 <text x="1000.0" y="166.0" dy=".34em" text-anchor="middle" font-size="28" font-weight="700" fill="var(--text)" stroke="var(--bg)" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Ice<tspan x="1000.0" dy="1.1em" font-size="20">Hyōton</tspan></text>
 <g class="seal-dust" aria-hidden="true"><use href="#seal-fx-snow" class="seal-mote" x="982.0" y="92.6" style="--drift:-8px;--rise:-16px;--lag:0s"/><use href="#seal-fx-snow" class="seal-mote" x="1018.3" y="92.6" style="--drift:7px;--rise:-20px;--lag:0.24s"/><use href="#seal-fx-snow" class="seal-mote" x="1026.6" y="112.3" style="--drift:12px;--rise:-11px;--lag:0.43s"/></g>
 </a></g>
-<g transform="translate(-29.64 -55.68)"><a class="atlas-seal" href="{{ '/rules/jutsu/atlas/#sokuton-swift' | relative_url }}" aria-label="Sokuton, Swift Release, Wind + Lightning" data-release="Swift" data-parents="Wind + Lightning" style="--tint:#99ebcc;--phase:-1.73s"><title>Swift beats Boil. Weak against Ice.</title>
+<g transform="translate(-29.64 -55.68)"><a class="atlas-seal" href="{{ '/rules/clans/#namikaze' | relative_url }}" aria-label="Sokuton, Swift Release, Wind + Lightning" data-release="Swift" data-parents="Wind + Lightning" style="--tint:#99ebcc;--phase:-1.73s"><title>Swift beats Boil. Weak against Ice.</title>
 <polygon class="seal-aura" points="1251.1 369.1 1234.8 385.3 1211.9 385.3 1195.6 369.1 1195.6 346.1 1211.9 329.9 1234.8 329.9 1251.1 346.1" aria-hidden="true"/>
 <g class="seal-face">
 <polygon points="1251.1 369.1 1234.8 385.3 1211.9 385.3 1195.6 369.1 1195.6 346.1 1211.9 329.9 1234.8 329.9 1251.1 346.1" fill="#99ebcc" stroke="var(--text)" stroke-width="2"/>
@@ -114,7 +114,7 @@
 <text x="1223.4" y="406.6" dy=".34em" text-anchor="middle" font-size="28" font-weight="700" fill="var(--text)" stroke="var(--bg)" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Swift<tspan x="1223.4" dy="1.1em" font-size="20">Sokuton</tspan></text>
 <g class="seal-dust" aria-hidden="true"><use href="#seal-fx-gust" class="seal-mote" x="1205.3" y="333.2" style="--drift:-8px;--rise:-16px;--lag:0s"/><use href="#seal-fx-gust" class="seal-mote" x="1241.7" y="333.2" style="--drift:7px;--rise:-20px;--lag:0.24s"/><use href="#seal-fx-gust" class="seal-mote" x="1250.0" y="352.9" style="--drift:12px;--rise:-11px;--lag:0.43s"/></g>
 </a></g>
-<g transform="translate(-504.31 562.24)"><a class="atlas-seal" href="{{ '/rules/jutsu/atlas/#hosaton-radiation' | relative_url }}" aria-label="Hosaton, Radiation Release, Fire + Lightning" data-release="Radiation" data-parents="Fire + Lightning" style="--tint:#dbea80;--phase:-1.73s"><title>Radiation beats Void. Weak against Scorch.</title>
+<g transform="translate(-504.31 562.24)"><a class="atlas-seal" href="{{ '/rules/clans/#haibara' | relative_url }}" aria-label="Hosaton, Radiation Release, Fire + Lightning" data-release="Radiation" data-parents="Fire + Lightning" style="--tint:#dbea80;--phase:-1.73s"><title>Radiation beats Void. Weak against Scorch.</title>
 <polygon class="seal-aura" points="1251.1 369.1 1234.8 385.3 1211.9 385.3 1195.6 369.1 1195.6 346.1 1211.9 329.9 1234.8 329.9 1251.1 346.1" aria-hidden="true"/>
 <g class="seal-face">
 <polygon points="1251.1 369.1 1234.8 385.3 1211.9 385.3 1195.6 369.1 1195.6 346.1 1211.9 329.9 1234.8 329.9 1251.1 346.1" fill="#dbea80" stroke="var(--text)" stroke-width="2"/>
@@ -150,7 +150,7 @@
 <text x="638.6" y="831.4" dy=".34em" text-anchor="middle" font-size="28" font-weight="700" fill="var(--text)" stroke="var(--bg)" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Wood<tspan x="638.6" dy="1.1em" font-size="20">Mokuton</tspan></text>
 <g class="seal-dust" aria-hidden="true"><use href="#seal-fx-leaf" class="seal-mote" x="620.6" y="758.0" style="--drift:-8px;--rise:-16px;--lag:0s"/><use href="#seal-fx-leaf" class="seal-mote" x="656.9" y="758.0" style="--drift:7px;--rise:-20px;--lag:0.24s"/><use href="#seal-fx-leaf" class="seal-mote" x="665.2" y="777.7" style="--drift:12px;--rise:-11px;--lag:0.43s"/></g>
 </a></g>
-<g transform="translate(-677.96 210.06)"><a class="atlas-seal" href="{{ '/rules/jutsu/atlas/#kokuraiton-black-lightning' | relative_url }}" aria-label="Kokuraiton, Black Lightning Release, Lightning + Water" data-release="Black Lightning" data-parents="Lightning + Water" style="--tint:#cfbaf6;--phase:-1.73s"><title>Black Lightning beats Abyss. Weak against Magnetism.</title>
+<g transform="translate(-677.96 210.06)"><a class="atlas-seal" href="{{ '/rules/clans/#narukami' | relative_url }}" aria-label="Kokuraiton, Black Lightning Release, Lightning + Water" data-release="Black Lightning" data-parents="Lightning + Water" style="--tint:#cfbaf6;--phase:-1.73s"><title>Black Lightning beats Abyss. Weak against Magnetism.</title>
 <polygon class="seal-aura" points="1251.1 369.1 1234.8 385.3 1211.9 385.3 1195.6 369.1 1195.6 346.1 1211.9 329.9 1234.8 329.9 1251.1 346.1" aria-hidden="true"/>
 <g class="seal-face">
 <polygon points="1251.1 369.1 1234.8 385.3 1211.9 385.3 1195.6 369.1 1195.6 346.1 1211.9 329.9 1234.8 329.9 1251.1 346.1" fill="#cfbaf6" stroke="var(--text)" stroke-width="2"/>

@@ -43,11 +43,16 @@ def build(pages):
             if '.jutsu-technique' not in heading[4]:
                 continue
             name = NAME.fullmatch(heading[2])
-            assert name, heading[2]
+            if '.source-name' in heading[4]:
+                japanese, _, english = heading[2].rpartition(' — ')
+                script = ''
+            else:
+                assert name, heading[2]
+                script, japanese, english = name.groups()
             body = source[heading.end():headings[i+1].start() if i+1 < len(headings) else len(source)]
             rank = re.search(r'class="jutsu-rank-badge">([^<]+)', body)
             tags = re.findall(r'class="jutsu-keyword">([^<]+)', body)
-            rows.append(dict(english=name[3], japanese=name[2], script=name[1], school=school,
+            rows.append(dict(english=english, japanese=japanese, script=script, school=school,
                              rank=rank[1] if rank else '', tags=tags, stats=stats(body),
                              url=route+'#'+heading[3]))
     return sorted(rows, key=lambda row: (row['english'].casefold(), row['url']))

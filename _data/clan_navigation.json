@@ -86,6 +86,11 @@
           "summary": "Combat beekeepers slow enemies in honey, send explosive bees after them and use beeswax clones to draw out an attack."
         },
         {
+          "name": "Namikaze",
+          "anchor": "namikaze",
+          "summary": "Place technique marks and throw keyed kunai to teleport across the field, intercept attacks and bring allies along."
+        },
+        {
           "name": "Nara",
           "anchor": "nara",
           "summary": "Catch an opponent’s shadow and make them mirror your movements. A well-placed bind holds the target still for the rest of your squad."
@@ -162,6 +167,11 @@
           "summary": "Heirs to the old Kazekage use Magnet Release to steer sand and metal. Shape a mobile defence or bind an enemy in your magnetic field."
         },
         {
+          "name": "Narukami",
+          "anchor": "narukami",
+          "summary": "Chain black lightning between enemies and command a summoned hound to bite, grapple or carry an ally to safety."
+        },
+        {
           "name": "Senju",
           "anchor": "senju",
           "summary": "Wood Release turns the ground into living cover. Raise a wooden dome for the squad, entangle a foe or send a wood clone ahead."
@@ -196,6 +206,11 @@
           "name": "Bakuton",
           "anchor": "bakuton",
           "summary": "Explosion Release can turn your own body or shaped clay into a blast source. Place detonation marks and choose when to set them off."
+        },
+        {
+          "name": "Haibara",
+          "anchor": "haibara",
+          "summary": "Radiation strikes HP directly. Build Exposure for repeated damage, trace a living target or read fractures beneath a surface."
         },
         {
           "name": "Kaguya",
