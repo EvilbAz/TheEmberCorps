@@ -1477,28 +1477,28 @@
     "text": ""
   },
   {
-    "title": "Jutsu-Shiki — Technique Mark",
+    "title": "( 術式 ) Jutsu-Shiki - Technique Mark",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#namikaze-jutsu-shiki-technique-mark",
     "text": "E-Rank Mark Link You press a sealing formula onto whatever your fingers touch. Type: Clan Sealing Ninjutsu, Rank E Chakra: 5 Accuracy: +2 Range: Touch Speed: 6 Upkeep: 1 per active mark Tags: Mark, Link Effects Touch a willing creature, an object or a surface to place your mark. To mark an unwilling creature or something it carries, roll a Melee Attack using Taijutsu Accuracy +2. A hit places the mark without dealing damage. Roll Espionage +5 once to set its concealment TN. The bearer may immediately roll Awareness to spot it. A creature searching for the mark may use Awareness or Espionage against that TN. Once found, a mark can be erased by touch (Speed 10, Chakra 10, Utility). You can maintain one mark per target. It lasts until erased, consumed or its Upkeep ends. You may instead Link Technique Mark to a Basic Attack: Unarmed (+5 Chakra, +3 Speed). Use the attack’s own Accuracy and calculate damage with its original Speed and half your PDB. On a hit, mark the target and begin Upkeep. The attack cannot inflict Wounds."
   },
   {
-    "title": "Hiraishin no Jutsu — Flying Thunder God Strike",
+    "title": "( 飛雷神の術 ) Hiraishin no Jutsu - Flying Thunder God Strike",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#namikaze-hiraishin-no-jutsu-flying-thunder-god-strike",
     "text": "D-Rank Link You appear beside the person you marked and strike. Type: Clan Sealing Ninjutsu, Rank D Chakra: +5 Basic/E, +10 D, +15 C, +20 B, +25 A, +30 S Range: CHA yards Speed: +2 Tags: Link Effects Link to a Basic Melee Attack, Melee Taijutsu Attack or Melee Ninjutsu Attack against a creature bearing your Technique Mark. Immediately before the attack resolves, teleport within melee reach and within 1 yard of the target. Spend the mark on arrival. If the mark is gone or there is no legal landing space within CHA yards of you, the attack fails. Use the attack’s original Speed for damage and its linked Speed for your next action. You may use Prepare Sneak Attack against the marked target in plain sight. Prepare for the linked attack’s full modified Speed. If the target can see you, beat its Awareness with Espionage to gain the Sneak Attack."
   },
   {
-    "title": "Hiraishin Ni no Dan — Flying Thunder God Second Step",
+    "title": "( 飛雷神・二の段 ) Hiraishin Ni no Dan - Flying Thunder God Second Step",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#namikaze-hiraishin-ni-no-dan-flying-thunder-god-second-step",
     "text": "C-Rank Link Projectile Weapon You throw your kunai past an opponent, then follow it. Type: Clan Sealing Ninjutsu, Rank C Chakra: 15 Stamina and Range: As thrown weapon Speed: As thrown weapon +2 Delay: As thrown weapon Seal Speed: 0 Tags: Link, Projectile, Weapon Effects Link to a Basic Attack: Weapon with one of your keyed kunai. Choose a creature or a visible, unoccupied space within throwing range. Use the weapon’s original Speed for damage. On a hit, the blade lodges in the target. On a miss, the defender places it within 1 yard of where they defended. A throw at an open space plants the blade there. When the throw resolves after its Delay, you may follow the blade even if it has passed out of sight. Land within 1 yard of it and within the kunai’s throwing range of your current space (normally 5 + STR/4 yards). You land on the same IC as the kunai. Your next action is due at the IC you threw it + the linked throw’s final Speed."
   },
   {
-    "title": "Jikūkan Kekkai — Guiding Thunder",
+    "title": "( 時空間結界 ) Jikūkan Kekkai - Guiding Thunder",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#namikaze-jikukan-kekkai-guiding-thunder",
@@ -1512,14 +1512,14 @@
     "text": "Each Link costs 72 XP and requires Rasengan and Chakra Control 40. When you release your Rasengan, you may apply one of these Links. Keep the IC already charged. Replace Rasengan’s X/5 release cost with X/2 (round down), then add the Link’s Chakra cost. The linked Rasengan cannot take Sokuton Conversion."
   },
   {
-    "title": "Raiton: Kieru Rasengan — Vanishing Rasengan",
+    "title": "( 雷遁・消える螺旋丸 ) Raiton: Kieru Rasengan - Vanishing Rasengan",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#namikaze-raiton-kieru-rasengan-vanishing-rasengan",
     "text": "S-Rank Link The sphere disappears in flight. Type: Raiton Ninjutsu, Rank S Chakra: +20 Range: CHA yards Speed: +0, Delay 10 Tags: Link Effects Throw your Rasengan at one target within Range. It becomes a Raiton Projectile and deals Energy damage. When the Delay ends, roll Espionage against the target’s Awareness. If you win, resolve a Surprise Attack. On a full hit, add CHA/2 yards to Rasengan’s Knockback."
   },
   {
-    "title": "Fūton: Rasenshuriken — Wind Release Spiralling Shuriken",
+    "title": "( 風遁・螺旋手裏剣 ) Fūton: Rasenshuriken - Wind Release Spiralling Shuriken",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#namikaze-futon-rasenshuriken-wind-release-spiralling-shuriken",
@@ -3955,7 +3955,7 @@
     "text": ""
   },
   {
-    "title": "Forked Bolt",
+    "title": "( 黒雷遁・二股の稲妻 ) Kokuraiton: Futamata no Inazuma - Forked Bolt",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#narukami-forked-bolt",
@@ -3969,14 +3969,14 @@
     "text": ""
   },
   {
-    "title": "Kuchiyose no Jutsu: Kuroinu — Black Hound Summoning",
+    "title": "( 口寄せの術・黒犬 ) Kuchiyose no Jutsu: Kuroinu - Black Hound Summoning",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#narukami-kuchiyose-no-jutsu-kuroinu-black-hound-summoning",
     "text": "C-Rank Utility Creation A black hound shakes sparks from its coat and comes to heel. Type: Kokuraiton Ninjutsu, Rank C Chakra: 24 Range: 10 yards Upkeep: 4 Speed: 10 Seal Speed: 12 Tags: Utility, Creation Effects Call a hound of black lightning into an open space within Range. It has HP equal to your CHA, 0 Vitality and 0 DR. It disperses at 0 HP, when its Upkeep ends, when you call another hound or when it is more than CHA yards from you. Commands. The hound first acts on the IC after it appears and keeps its own Initiative Count. It can Move, Wait, Search, Fetch, Bite or Grapple. It can Dodge and Take the Hit for you or an ally. Use your Attributes and Skill ranks for its rolls and movement. In combat, each action or Interrupt costs you 1 AP per 5 final Speed, rounded up. Wait and basic Dodge have no command cost. Pay any normal costs as well. The action’s final Speed advances the hound’s IC. Bite (Speed 8, Melee, Energy). Attack one creature within 1 yard of the hound using your Ninjutsu Accuracy. On a hit, deal 3d6 × 1d4 Energy damage. Add 1d6 to the first roll per full 400 XP you have, to a maximum of 10d6. Add your normal NDB damage after multiplying. The hound may Move with this Attack. Grapple. On its IC, the hound may use Grab against a creature within 1 yard. Use your Taijutsu Accuracy and Grapple modifiers. On a hit, the hound and the target enter a Clinch and roll for starting Control. The hound uses its jaws and four legs for the hold. It may use Arm Pin, Single Leg Takedown and Escape Grapple if you know them, along with the normal Clinch, Pin and escape actions. Pay each move’s Stamina cost as Chakra. Use its listed Speed, Delay and Control cost. Thunder Jaw. While grappling, the hound may use Bite as a Pummel (Delay 1) against its opponent and keep its grip. If the Bite deals damage, it may Arc from the target using the Bite’s Accuracy and damage roll. Alternatively, when your own attack with Arc damages the hound’s opponent as its first target, you may forgo the jump to give the hound 3 Control. Grip. A Latch can become a Clinch with a successful Grab. End the Immobilization from Latch when the Clinch begins. The grapple ends if the hound disperses. While it holds its opponent, its jaws are occupied. Fetch (Speed 3, Utility). The hound picks up one unattended object within 1 yard that it can carry in its jaws, or gives the object to a willing creature within 1 yard. It can drop the object at +0 Speed. It drops whatever it carries when it Bites, uses Grab or Latch, or disperses. Search. Roll your Awareness from the hound’s space using its hearing or sense of smell. Resolve the Search normally. If you are within earshot, the hound barks and points you toward whatever it finds. Hunt. When you declare a single-target Kokuraiton Projectile Attack against a creature you can see, you may fire it from the hound. Use your IC and pay the jutsu’s normal costs. Measure Range, cover and the bolt’s path from the hound when the attack resolves. If the hound has dispersed, the attack fails. Latch. When your Arc damages a creature within 1 yard of the hound, the hound may seize it (+0 Speed, no command cost). Apply Immobilization 2 for 10 IC. The hold ends early if the hound disperses, moves more than 1 yard from the target or uses its jaws for something else."
   },
   {
-    "title": "Running Fang",
+    "title": "( 黒雷遁・疾走の牙 ) Kokuraiton: Shissō no Kiba - Running Fang",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#narukami-running-fang",
@@ -3990,7 +3990,7 @@
     "text": ""
   },
   {
-    "title": "Recall Fang",
+    "title": "( 黒雷遁・呼び戻しの牙 ) Kokuraiton: Yobimodoshi no Kiba - Recall Fang",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#narukami-recall-fang",
@@ -5572,14 +5572,14 @@
     "text": ""
   },
   {
-    "title": "Hōshaton: Kōsen — Pale Ray",
+    "title": "( 放射遁・光線 ) Hōshaton: Kōsen - Pale Ray",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-kosen-pale-ray",
     "text": "D-Rank Attack Projectile Energy A narrow ray of white light leaves a pinprick burn where it strikes. Type: Hōshaton Ninjutsu, Rank D Chakra: 12 Damage: 8d10!o>10 Range: 20 Speed: 9 Seal Speed: 8 Special: Exposure 1 Tags: Attack, Projectile, Energy Effects Make a ranged Attack against one target."
   },
   {
-    "title": "Hōshaton: Tōshi — Radiograph",
+    "title": "( 放射遁・透視 ) Hōshaton: Tōshi - Radiograph",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-toshi-radiograph",
@@ -5593,21 +5593,21 @@
     "text": ""
   },
   {
-    "title": "Hōshaton: Zanzō — Afterimage",
+    "title": "( 放射遁・残像 ) Hōshaton: Zanzō - Afterimage",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-zanzo-afterimage",
     "text": "C-Rank Interrupt You catch an incoming projectile in a flash of pale chakra. Type: Hōshaton Ninjutsu, Rank C Chakra: 18 Range: Self Speed: 5 Seal Speed: 0 Tags: Interrupt Effects Make a Ninjutsu Parry against a single-target Projectile Attack. On success, if the attacker is taking Exposure from one of your techniques, you may increase that Exposure by 2."
   },
   {
-    "title": "Hōshaton: Kōmaku — Fallout Veil",
+    "title": "( 放射遁・光幕 ) Hōshaton: Kōmaku - Fallout Veil",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-komaku-fallout-veil",
     "text": "C-Rank Attack Projectile AoE Energy A sheet of light sweeps across the ground. For an instant, the shadows it casts stay where they fell. Type: Hōshaton Ninjutsu, Rank C Chakra: 22 Damage: 18d10 Range: 20 Area: 8 Speed: 15 Seal Speed: 14 Special: Exposure 3 Tags: Attack, Projectile, AoE, Energy Effects After dealing damage, a lingering cloud remains for NDB10 IC. Whenever a creature within this cloud would take damage from Exposure, it gains 2 additional Ranks of Exposure, and increases the total Impact by 10%, stacking. This damage increase remains through their Exposure Chain, but only applies to the damage it actually increased. If a creature has an Impact of 100, and steps into this cloud before taking damage, their pulse damage would increase to 110, but if they then stepped out, and took 50 more damage from another jutsu with Exposure, they don’t go to 165, they simply go to 110 + 50 = 160. Even if they were inside the cloud when taking that damage. This cloud cannot stack with itself, it can however be layered to increase the total area covered, and reset the cooldown."
   },
   {
-    "title": "Hōshaton: Shakōmaku — Dark Screen",
+    "title": "( 放射遁・遮光幕 ) Hōshaton: Shakōmaku - Dark Screen",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-shakomaku-dark-screen",
@@ -5621,14 +5621,14 @@
     "text": ""
   },
   {
-    "title": "Hōshaton: Netsuin — Fever Brand",
+    "title": "( 放射遁・熱印 ) Hōshaton: Netsuin - Fever Brand",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-netsuin-fever-brand",
     "text": "B-Rank Attack Melee Energy You press two fingers to the target. A handprint rises around them, hot enough to feel through cloth. Type: Hōshaton Ninjutsu, Rank B Chakra: 30 Damage: 28d10 Range: Touch Speed: 16 Seal Speed: 16 Special: Exposure 5 Tags: Attack, Melee, Energy Effects If Fever Brand adds Exposure, the next sickness check in that chain inflicts Burn 5 on a failed Resistance roll. This benefit is spent on that check. Once per scene per target, if the Brand hit without Partial Defense and inflicts Burn 5, the target must spend 1 Willpower or advance one Fatigue level before applying the Burn."
   },
   {
-    "title": "Hōshaton: Kōchoku — Rigor",
+    "title": "( 放射遁・硬直 ) Hōshaton: Kōchoku - Rigor",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-kochoku-rigor",
@@ -5642,7 +5642,7 @@
     "text": ""
   },
   {
-    "title": "Hōshaton: Hakuei — White Shadow",
+    "title": "( 放射遁・白影 ) Hōshaton: Hakuei - White Shadow",
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara-hoshaton-hakuei-white-shadow",
@@ -18575,14 +18575,14 @@
     "volume": "Chakra atlas",
     "number": "",
     "url": "/rules/jutsu/atlas/#chakra-chart-title",
-    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu Scorch beats Radiation. Weak against Dust. Scorch Shakuton Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Swift beats Boil. Weak against Ice. Swift Sokuton Radiation beats Void. Weak against Scorch. Radiation Hosaton Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Boil beats Ice. Weak against Swift. Boil Futton Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Fire beats Wind. Weak against Water. Fire Katon Cinder beats Wood. Weak against Storm. Cinder Kaiton Wind beats Lightning. Weak against Fire. Wind Fūton Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Lightning beats Earth. Weak against Wind. Lightning Raiton Storm beats Cinder. Weak against Wood. Storm Ranton Earth beats Water. Weak against Lightning. Earth Doton Glass beats Vacuum. Weak against Explosion. Glass Garasuton Water beats Fire. Weak against Earth. Water Suiton Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Non-elemental Muzokusei Void beats Dust. Weak against Radiation. Void Kyoton Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra beats parent nature Senjutsu → All Ninjutsu Advanced release components"
+    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu Scorch beats Radiation. Weak against Dust. Scorch Shakuton Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Swift beats Boil. Weak against Ice. Swift Sokuton Radiation beats Void. Weak against Scorch. Radiation Hōshaton Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Boil beats Ice. Weak against Swift. Boil Futton Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Fire beats Wind. Weak against Water. Fire Katon Cinder beats Wood. Weak against Storm. Cinder Kaiton Wind beats Lightning. Weak against Fire. Wind Fūton Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Lightning beats Earth. Weak against Wind. Lightning Raiton Storm beats Cinder. Weak against Wood. Storm Ranton Earth beats Water. Weak against Lightning. Earth Doton Glass beats Vacuum. Weak against Explosion. Glass Garasuton Water beats Fire. Weak against Earth. Water Suiton Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Non-elemental Muzokusei Void beats Dust. Weak against Radiation. Void Kyoton Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra beats parent nature Senjutsu → All Ninjutsu Advanced release components"
   },
   {
     "title": "Hosaton Radiation",
     "volume": "Chakra atlas",
     "number": "",
     "url": "/rules/jutsu/atlas/#hosaton-radiation",
-    "text": "Hosaton · Radiation Release Fire + Lightning · Haibara"
+    "text": "Hōshaton · Radiation Release Fire + Lightning · Haibara jutsu"
   },
   {
     "title": "Sokuton Swift",
@@ -18596,7 +18596,7 @@
     "volume": "Chakra atlas",
     "number": "",
     "url": "/rules/jutsu/atlas/#jinton-swift",
-    "text": "Sokuton (速遁) · Swift Release Wind + Lightning · Namikaze"
+    "text": "Sokuton (速遁) · Swift Release Wind + Lightning · Namikaze jutsu"
   },
   {
     "title": "Kokuraiton Black Lightning",
@@ -18610,7 +18610,7 @@
     "volume": "Chakra atlas",
     "number": "",
     "url": "/rules/jutsu/atlas/#ranton-storm",
-    "text": "Kokuraiton (黒雷遁) · Black Lightning Release Lightning + Water · Narukami"
+    "text": "Kokuraiton (黒雷遁) · Black Lightning Release Lightning + Water · Narukami jutsu"
   },
   {
     "title": "Jutsu Compendium",
@@ -18624,7 +18624,7 @@
     "volume": "Jutsu Compendium",
     "number": "IV",
     "url": "/rules/jutsu/#chakra-chart-title",
-    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu Scorch beats Radiation. Weak against Dust. Scorch Shakuton Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Swift beats Boil. Weak against Ice. Swift Sokuton Radiation beats Void. Weak against Scorch. Radiation Hosaton Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Boil beats Ice. Weak against Swift. Boil Futton Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Fire beats Wind. Weak against Water. Fire Katon Cinder beats Wood. Weak against Storm. Cinder Kaiton Wind beats Lightning. Weak against Fire. Wind Fūton Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Lightning beats Earth. Weak against Wind. Lightning Raiton Storm beats Cinder. Weak against Wood. Storm Ranton Earth beats Water. Weak against Lightning. Earth Doton Glass beats Vacuum. Weak against Explosion. Glass Garasuton Water beats Fire. Weak against Earth. Water Suiton Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Non-elemental Muzokusei Void beats Dust. Weak against Radiation. Void Kyoton Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra beats parent nature Senjutsu → All Ninjutsu GETTING STARTED 04 ENTRIES Jutsu Rules ↗ The Eight Gates ↗ Shadow Clones ↗ Natural Chakra & Sage Mode ↗"
+    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu Scorch beats Radiation. Weak against Dust. Scorch Shakuton Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Swift beats Boil. Weak against Ice. Swift Sokuton Radiation beats Void. Weak against Scorch. Radiation Hōshaton Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Boil beats Ice. Weak against Swift. Boil Futton Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Fire beats Wind. Weak against Water. Fire Katon Cinder beats Wood. Weak against Storm. Cinder Kaiton Wind beats Lightning. Weak against Fire. Wind Fūton Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Lightning beats Earth. Weak against Wind. Lightning Raiton Storm beats Cinder. Weak against Wood. Storm Ranton Earth beats Water. Weak against Lightning. Earth Doton Glass beats Vacuum. Weak against Explosion. Glass Garasuton Water beats Fire. Weak against Earth. Water Suiton Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Non-elemental Muzokusei Void beats Dust. Weak against Radiation. Void Kyoton Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra beats parent nature Senjutsu → All Ninjutsu GETTING STARTED 04 ENTRIES Jutsu Rules ↗ The Eight Gates ↗ Shadow Clones ↗ Natural Chakra & Sage Mode ↗"
   },
   {
     "title": "TAIJUTSU",

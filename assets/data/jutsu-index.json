@@ -166,7 +166,7 @@
   {
     "english": "Afterimage",
     "japanese": "Hōshaton: Zanzō",
-    "script": "",
+    "script": "放射遁・残像",
     "school": "Haibara",
     "rank": "C-Rank",
     "tags": [
@@ -741,7 +741,7 @@
   {
     "english": "Black Hound Summoning",
     "japanese": "Kuchiyose no Jutsu: Kuroinu",
-    "script": "",
+    "script": "口寄せの術・黒犬",
     "school": "Narukami",
     "rank": "C-Rank",
     "tags": [
@@ -2765,7 +2765,7 @@
   {
     "english": "Dark Screen",
     "japanese": "Hōshaton: Shakōmaku",
-    "script": "",
+    "script": "放射遁・遮光幕",
     "school": "Haibara",
     "rank": "C-Rank",
     "tags": [
@@ -4348,7 +4348,7 @@
   {
     "english": "Fallout Veil",
     "japanese": "Hōshaton: Kōmaku",
-    "script": "",
+    "script": "放射遁・光幕",
     "school": "Haibara",
     "rank": "C-Rank",
     "tags": [
@@ -4516,7 +4516,7 @@
   {
     "english": "Fever Brand",
     "japanese": "Hōshaton: Netsuin",
-    "script": "",
+    "script": "放射遁・熱印",
     "school": "Haibara",
     "rank": "B-Rank",
     "tags": [
@@ -4995,7 +4995,7 @@
   {
     "english": "Flying Thunder God Second Step",
     "japanese": "Hiraishin Ni no Dan",
-    "script": "",
+    "script": "飛雷神・二の段",
     "school": "Namikaze",
     "rank": "C-Rank",
     "tags": [
@@ -5014,7 +5014,7 @@
   {
     "english": "Flying Thunder God Strike",
     "japanese": "Hiraishin no Jutsu",
-    "script": "",
+    "script": "飛雷神の術",
     "school": "Namikaze",
     "rank": "D-Rank",
     "tags": [
@@ -5102,8 +5102,8 @@
   },
   {
     "english": "Forked Bolt",
-    "japanese": "",
-    "script": "",
+    "japanese": "Kokuraiton: Futamata no Inazuma",
+    "script": "黒雷遁・二股の稲妻",
     "school": "Narukami",
     "rank": "D-Rank",
     "tags": [
@@ -5992,7 +5992,7 @@
   {
     "english": "Guiding Thunder",
     "japanese": "Jikūkan Kekkai",
-    "script": "",
+    "script": "時空間結界",
     "school": "Namikaze",
     "rank": "B-Rank",
     "tags": [
@@ -8823,7 +8823,7 @@
   {
     "english": "Pale Ray",
     "japanese": "Hōshaton: Kōsen",
-    "script": "",
+    "script": "放射遁・光線",
     "school": "Haibara",
     "rank": "D-Rank",
     "tags": [
@@ -9516,7 +9516,7 @@
   {
     "english": "Radiograph",
     "japanese": "Hōshaton: Tōshi",
-    "script": "",
+    "script": "放射遁・透視",
     "school": "Haibara",
     "rank": "D-Rank",
     "tags": [
@@ -9565,8 +9565,8 @@
   },
   {
     "english": "Recall Fang",
-    "japanese": "",
-    "script": "",
+    "japanese": "Kokuraiton: Yobimodoshi no Kiba",
+    "script": "黒雷遁・呼び戻しの牙",
     "school": "Narukami",
     "rank": "B-Rank",
     "tags": [
@@ -9973,7 +9973,7 @@
   {
     "english": "Rigor",
     "japanese": "Hōshaton: Kōchoku",
-    "script": "",
+    "script": "放射遁・硬直",
     "school": "Haibara",
     "rank": "B-Rank",
     "tags": [
@@ -10279,8 +10279,8 @@
   },
   {
     "english": "Running Fang",
-    "japanese": "",
-    "script": "",
+    "japanese": "Kokuraiton: Shissō no Kiba",
+    "script": "黒雷遁・疾走の牙",
     "school": "Narukami",
     "rank": "C-Rank",
     "tags": [
@@ -12266,7 +12266,7 @@
   {
     "english": "Technique Mark",
     "japanese": "Jutsu-Shiki",
-    "script": "",
+    "script": "術式",
     "school": "Namikaze",
     "rank": "E-Rank",
     "tags": [
@@ -13140,7 +13140,7 @@
   {
     "english": "Vanishing Rasengan",
     "japanese": "Raiton: Kieru Rasengan",
-    "script": "",
+    "script": "雷遁・消える螺旋丸",
     "school": "Namikaze",
     "rank": "S-Rank",
     "tags": [
@@ -14087,7 +14087,7 @@
   {
     "english": "White Shadow",
     "japanese": "Hōshaton: Hakuei",
-    "script": "",
+    "script": "放射遁・白影",
     "school": "Haibara",
     "rank": "A-Rank",
     "tags": [
@@ -14145,7 +14145,7 @@
   {
     "english": "Wind Release Spiralling Shuriken",
     "japanese": "Fūton: Rasenshuriken",
-    "script": "",
+    "script": "風遁・螺旋手裏剣",
     "school": "Namikaze",
     "rank": "S-Rank",
     "tags": [

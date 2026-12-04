@@ -1667,8 +1667,8 @@ As a Speed 3, Chakra 8 Utility action, touch a willing or unconscious ally and c
 ## Clan Jutsu
 {:#namikaze-clan-jutsu}
 
-### Jutsu-Shiki — Technique Mark
-{:#namikaze-jutsu-shiki-technique-mark .source-name .jutsu-technique}
+### ( <span lang="ja">術式</span> ) Jutsu-Shiki - Technique Mark
+{:#namikaze-jutsu-shiki-technique-mark .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">E-Rank</span> <span class="jutsu-keyword">Mark</span> <span class="jutsu-keyword">Link</span></span>
 
@@ -1690,8 +1690,8 @@ Once found, a mark can be erased by touch (Speed 10, Chakra 10, Utility). You ca
 
 You may instead Link Technique Mark to a Basic Attack: Unarmed (+5 Chakra, +3 Speed). Use the attack’s own Accuracy and calculate damage with its original Speed and half your PDB. On a hit, mark the target and begin Upkeep. The attack cannot inflict Wounds.
 
-### Hiraishin no Jutsu — Flying Thunder God Strike
-{:#namikaze-hiraishin-no-jutsu-flying-thunder-god-strike .source-name .jutsu-technique}
+### ( <span lang="ja">飛雷神の術</span> ) Hiraishin no Jutsu - Flying Thunder God Strike
+{:#namikaze-hiraishin-no-jutsu-flying-thunder-god-strike .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">D-Rank</span> <span class="jutsu-keyword">Link</span></span>
 
@@ -1709,8 +1709,8 @@ Link to a Basic Melee Attack, Melee Taijutsu Attack or Melee Ninjutsu Attack aga
 
 You may use Prepare Sneak Attack against the marked target in plain sight. Prepare for the linked attack’s full modified Speed. If the target can see you, beat its Awareness with Espionage to gain the Sneak Attack.
 
-### Hiraishin Ni no Dan — Flying Thunder God Second Step
-{:#namikaze-hiraishin-ni-no-dan-flying-thunder-god-second-step .source-name .jutsu-technique}
+### ( <span lang="ja">飛雷神・二の段</span> ) Hiraishin Ni no Dan - Flying Thunder God Second Step
+{:#namikaze-hiraishin-ni-no-dan-flying-thunder-god-second-step .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Link</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">Weapon</span></span>
 
@@ -1730,8 +1730,8 @@ Link to a Basic Attack: Weapon with one of your keyed kunai. Choose a creature o
 
 When the throw resolves after its Delay, you may follow the blade even if it has passed out of sight. Land within 1 yard of it and within the kunai’s throwing range of your current space (normally 5 + STR/4 yards). You land on the same IC as the kunai. Your next action is due at the IC you threw it + the linked throw’s final Speed.
 
-### Jikūkan Kekkai — Guiding Thunder
-{:#namikaze-jikukan-kekkai-guiding-thunder .source-name .jutsu-technique}
+### ( <span lang="ja">時空間結界</span> ) Jikūkan Kekkai - Guiding Thunder
+{:#namikaze-jikukan-kekkai-guiding-thunder .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">B-Rank</span> <span class="jutsu-keyword">Utility</span> <span class="jutsu-keyword">Barrier</span> <span class="jutsu-keyword">Seals 4</span></span>
 
@@ -1758,8 +1758,8 @@ The barrier lasts up to NDB IC (round down, minimum 1) while you maintain Upkeep
 
 Each Link costs 72 XP and requires Rasengan and Chakra Control 40. When you release your Rasengan, you may apply one of these Links. Keep the IC already charged. Replace Rasengan’s X/5 release cost with X/2 (round down), then add the Link’s Chakra cost. The linked Rasengan cannot take Sokuton Conversion.
 
-### Raiton: Kieru Rasengan — Vanishing Rasengan
-{:#namikaze-raiton-kieru-rasengan-vanishing-rasengan .source-name .jutsu-technique}
+### ( <span lang="ja">雷遁・消える螺旋丸</span> ) Raiton: Kieru Rasengan - Vanishing Rasengan
+{:#namikaze-raiton-kieru-rasengan-vanishing-rasengan .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">S-Rank</span> <span class="jutsu-keyword">Link</span></span>
 
@@ -1775,8 +1775,8 @@ The sphere disappears in flight.
 
 Throw your Rasengan at one target within Range. It becomes a Raiton Projectile and deals Energy damage. When the Delay ends, roll Espionage against the target’s Awareness. If you win, resolve a Surprise Attack. On a full hit, add CHA/2 yards to Rasengan’s Knockback.
 
-### Fūton: Rasenshuriken — Wind Release Spiralling Shuriken
-{:#namikaze-futon-rasenshuriken-wind-release-spiralling-shuriken .source-name .jutsu-technique}
+### ( <span lang="ja">風遁・螺旋手裏剣</span> ) Fūton: Rasenshuriken - Wind Release Spiralling Shuriken
+{:#namikaze-futon-rasenshuriken-wind-release-spiralling-shuriken .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">S-Rank</span> <span class="jutsu-keyword">Link</span></span>
 
@@ -6033,8 +6033,8 @@ Your Kuroinu gains 1 Hound Action Point (HAP) per rank of this ability per every
 ### D-Rank
 {:#narukami-d-rank}
 
-#### Forked Bolt
-{:#narukami-forked-bolt .source-name .jutsu-technique}
+#### ( <span lang="ja">黒雷遁・二股の稲妻</span> ) Kokuraiton: Futamata no Inazuma - Forked Bolt
+{:#narukami-forked-bolt .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">D-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">Energy</span> <span class="jutsu-keyword">Arc</span></span>
 
@@ -6051,8 +6051,8 @@ For an instant, everyone the bolt strikes casts a white shadow.
 ### C-Rank
 {:#narukami-c-rank}
 
-#### Kuchiyose no Jutsu: Kuroinu — Black Hound Summoning
-{:#narukami-kuchiyose-no-jutsu-kuroinu-black-hound-summoning .source-name .jutsu-technique}
+#### ( <span lang="ja">口寄せの術・黒犬</span> ) Kuchiyose no Jutsu: Kuroinu - Black Hound Summoning
+{:#narukami-kuchiyose-no-jutsu-kuroinu-black-hound-summoning .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Utility</span> <span class="jutsu-keyword">Creation</span></span>
 
@@ -6088,8 +6088,8 @@ Hunt. When you declare a single-target Kokuraiton Projectile Attack against a cr
 
 Latch. When your Arc damages a creature within 1 yard of the hound, the hound may seize it (+0 Speed, no command cost). Apply Immobilization 2 for 10 IC. The hold ends early if the hound disperses, moves more than 1 yard from the target or uses its jaws for something else.
 
-#### Running Fang
-{:#narukami-running-fang .source-name .jutsu-technique}
+#### ( <span lang="ja">黒雷遁・疾走の牙</span> ) Kokuraiton: Shissō no Kiba - Running Fang
+{:#narukami-running-fang .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">Energy</span> <span class="jutsu-keyword">Arc</span></span>
 
@@ -6113,8 +6113,8 @@ The hound rides the bolt. After each damaging hit, you may place it in an open s
 ### B-Rank
 {:#narukami-b-rank}
 
-#### Recall Fang
-{:#narukami-recall-fang .source-name .jutsu-technique}
+#### ( <span lang="ja">黒雷遁・呼び戻しの牙</span> ) Kokuraiton: Yobimodoshi no Kiba - Recall Fang
+{:#narukami-recall-fang .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">B-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">Energy</span></span>
 
@@ -8667,8 +8667,8 @@ A marked creature may take a Speed 5 Utility action and roll Resistance against 
 ### D-Rank
 {:#haibara-d-rank}
 
-#### Hōshaton: Kōsen — Pale Ray
-{:#haibara-hoshaton-kosen-pale-ray .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・光線</span> ) Hōshaton: Kōsen - Pale Ray
+{:#haibara-hoshaton-kosen-pale-ray .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">D-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">Energy</span></span>
 
@@ -8687,8 +8687,8 @@ A narrow ray of white light leaves a pinprick burn where it strikes.
 
 Make a ranged Attack against one target.
 
-#### Hōshaton: Tōshi — Radiograph
-{:#haibara-hoshaton-toshi-radiograph .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・透視</span> ) Hōshaton: Tōshi - Radiograph
+{:#haibara-hoshaton-toshi-radiograph .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">D-Rank</span> <span class="jutsu-keyword">Utility</span></span>
 
@@ -8712,8 +8712,8 @@ This can be used to scan for anything that would be visible to an X-Ray or MRI m
 ### C-Rank
 {:#haibara-c-rank}
 
-#### Hōshaton: Zanzō — Afterimage
-{:#haibara-hoshaton-zanzo-afterimage .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・残像</span> ) Hōshaton: Zanzō - Afterimage
+{:#haibara-hoshaton-zanzo-afterimage .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Interrupt</span></span>
 
@@ -8730,8 +8730,8 @@ You catch an incoming projectile in a flash of pale chakra.
 
 Make a Ninjutsu Parry against a single-target Projectile Attack. On success, if the attacker is taking Exposure from one of your techniques, you may increase that Exposure by 2.
 
-#### Hōshaton: Kōmaku — Fallout Veil
-{:#haibara-hoshaton-komaku-fallout-veil .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・光幕</span> ) Hōshaton: Kōmaku - Fallout Veil
+{:#haibara-hoshaton-komaku-fallout-veil .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">AoE</span> <span class="jutsu-keyword">Energy</span></span>
 
@@ -8753,8 +8753,8 @@ After dealing damage, a lingering cloud remains for NDB*10 IC. Whenever a creatu
 
 This cloud cannot stack with itself, it can however be layered to increase the total area covered, and reset the cooldown.
 
-#### Hōshaton: Shakōmaku — Dark Screen
-{:#haibara-hoshaton-shakomaku-dark-screen .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・遮光幕</span> ) Hōshaton: Shakōmaku - Dark Screen
+{:#haibara-hoshaton-shakomaku-dark-screen .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Interrupt</span> <span class="jutsu-keyword">Defence</span></span>
 
@@ -8774,8 +8774,8 @@ When a single-target or AoE Ninjutsu Attack targets you or a creature within Ran
 ### B-Rank
 {:#haibara-b-rank}
 
-#### Hōshaton: Netsuin — Fever Brand
-{:#haibara-hoshaton-netsuin-fever-brand .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・熱印</span> ) Hōshaton: Netsuin - Fever Brand
+{:#haibara-hoshaton-netsuin-fever-brand .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">B-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Melee</span> <span class="jutsu-keyword">Energy</span></span>
 
@@ -8794,8 +8794,8 @@ You press two fingers to the target. A handprint rises around them, hot enough t
 
 If Fever Brand adds Exposure, the next sickness check in that chain inflicts Burn 5 on a failed Resistance roll. This benefit is spent on that check. Once per scene per target, if the Brand hit without Partial Defense and inflicts Burn 5, the target must spend 1 Willpower or advance one Fatigue level before applying the Burn.
 
-#### Hōshaton: Kōchoku — Rigor
-{:#haibara-hoshaton-kochoku-rigor .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・硬直</span> ) Hōshaton: Kōchoku - Rigor
+{:#haibara-hoshaton-kochoku-rigor .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">B-Rank</span> <span class="jutsu-keyword">Utility</span></span>
 
@@ -8817,8 +8817,8 @@ Remove the ranks without triggering a pulse.
 ### A-Rank
 {:#haibara-a-rank}
 
-#### Hōshaton: Hakuei — White Shadow
-{:#haibara-hoshaton-hakuei-white-shadow .source-name .jutsu-technique}
+#### ( <span lang="ja">放射遁・白影</span> ) Hōshaton: Hakuei - White Shadow
+{:#haibara-hoshaton-hakuei-white-shadow .jutsu-technique}
 
 <span class="jutsu-badges"><span class="jutsu-rank-badge">A-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">Energy</span></span>
 
