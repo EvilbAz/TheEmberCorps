@@ -6,7 +6,7 @@
     <div class="clan-card-grid">
       {% for clan in group.items %}
         <a class="clan-card" href="#{{ clan.anchor }}">
-          <svg class="clan-crest" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="{{ '/assets/img/clan-crests.svg' | relative_url }}#{{ clan.anchor }}"></use></svg>
+          <svg class="clan-crest" aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="{{ '/assets/img/clan-crests.svg' | relative_url }}?v=atlas-seals#{{ clan.anchor }}"></use></svg>
           <strong>{{ clan.name | escape }}</strong>
           <span>{{ clan.summary | escape }}</span>
         </a>
