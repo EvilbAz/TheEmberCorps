@@ -395,14 +395,22 @@
   </symbol>
   <symbol id="narukami" viewBox="0 0 60 60">
     <polygon points="59 42 42 59 18 59 1 42 1 18 18 1 42 1 59 18" fill="#a6a2ba" stroke="currentColor" stroke-width="2" />
-    <path fill="#171b20" fill-rule="evenodd" d="M9 14l11 6 10-8 10 8 11-6-5 21-10 7-6 10-6-10-10-7z M32 19L20 33h10l-4 10 14-17H30z" />
+    <!-- A hound in profile with a fork of lightning cut into its coat. -->
+    <path fill="#171b20" fill-rule="evenodd" d="M9 42l9-13-3-17 11 8 8-11 1 12 7 4 2 5 9 3-4 8-11 2-8 9-8-4 9-11-11 6 4-9z M24 26l-5 10 10-6-3 7 11-13-11 5 3-7z M35 27l5 1-3 3z" />
   </symbol>
   <symbol id="namikaze" viewBox="0 0 60 60">
     <polygon points="59 42 42 59 18 59 1 42 1 18 18 1 42 1 59 18" fill="#ebca72" stroke="currentColor" stroke-width="2" />
-    <path fill="#171b20" fill-rule="evenodd" d="M30 6l8 20-6 12h-4l-6-12z M13 19l10 9 2 10-9-5z M47 19l-3 14-9 5 2-10z M27 39h6v9h-6z M30 47a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" />
+    <!-- A three-pronged marked kunai, with an open ring in the grip. -->
+    <path fill="#171b20" fill-rule="evenodd" d="M30 6l6 16-4 9v3l9-7 4-10 1 15-14 9v3a6 6 0 1 1-4 0v-3l-14-9 1-15 4 10 9 7v-3l-4-9z M30 47a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z" />
   </symbol>
   <symbol id="haibara" viewBox="0 0 60 60">
     <polygon points="59 42 42 59 18 59 1 42 1 18 18 1 42 1 59 18" fill="#b1cb91" stroke="currentColor" stroke-width="2" />
-    <path fill="#171b20" fill-rule="evenodd" d="M26 25l-7-12q11-7 22 0l-7 12q-4-3-8 0z M36 31h14q0 13-12 19l-7-13q4-1 5-6z M24 31q1 5 5 6l-7 13Q10 44 10 31z M30 26a5 5 0 1 0 0 10 5 5 0 0 0 0-10z" />
+    <!-- Three spearheads radiate from a single point. -->
+    <g fill="#171b20" fill-rule="evenodd">
+      <path d="M30 7l9 14-9 4-9-4z M30 13l-2 7 4-1z" />
+      <path transform="rotate(120 30 30)" d="M30 7l9 14-9 4-9-4z M30 13l-2 7 4-1z" />
+      <path transform="rotate(240 30 30)" d="M30 7l9 14-9 4-9-4z M30 13l-2 7 4-1z" />
+      <circle cx="30" cy="30" r="3.5" />
+    </g>
   </symbol>
 </svg>
