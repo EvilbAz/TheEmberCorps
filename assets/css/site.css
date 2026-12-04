@@ -763,12 +763,13 @@ body[data-volume="uniques"] .reading-rail { scrollbar-width: thin; overscroll-be
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
 }
 .clan-card {
-  display: grid; grid-template-columns: 22px 1fr; gap: .6rem .6rem;
+  --crest-size: clamp(48px, 5vw, 56px);
+  display: grid; grid-template-columns: var(--crest-size) minmax(0, 1fr); gap: .6rem .8rem;
   align-content: start; align-items: center; padding: 1rem;
   background: var(--surface); border: 1px solid var(--line); border-radius: .35rem;
 }
 .clan-card .clan-crest {
-  display: block; width: 22px; height: 22px; color: var(--text);
+  display: block; width: var(--crest-size); height: var(--crest-size); color: var(--text);
 }
 .clan-card strong { color: var(--text); font-size: 1.3rem; line-height: 1.15; }
 .clan-card span { grid-column: 1 / -1; color: var(--muted); font-size: 1rem; line-height: 1.45; }
