@@ -6,39 +6,48 @@
       "items": [
         {
           "name": "Clanless",
-          "anchor": "clanless"
+          "anchor": "clanless",
+          "summary": "A self-taught Hunter starts with extra funds and stat points, then retrains techniques during rest to prepare for the next hunt."
         },
         {
           "name": "Fūma",
-          "anchor": "fuma"
+          "anchor": "fuma",
+          "summary": "Giant shuriken are the family trade. Throw from distant sightlines and disguise a second blade behind the first."
         },
         {
           "name": "Funato",
-          "anchor": "funato"
+          "anchor": "funato",
+          "summary": "Maritime hunters keep their footing on a pitching deck, navigate strong currents and use Water Release to open a route through the surf."
         },
         {
           "name": "Iburi",
-          "anchor": "iburi"
+          "anchor": "iburi",
+          "summary": "Turn your body into smoke to slip through gaps, hide your approach and reform when you need a solid hand."
         },
         {
           "name": "Karatachi Family",
-          "anchor": "karatachi-family"
+          "anchor": "karatachi-family",
+          "summary": "Heirs to the old Mist’s bodyguard discipline hold their ground. Stay put to brace, strengthen blocks and parries, and resist forced movement."
         },
         {
           "name": "Ouyoku",
-          "anchor": "ouyoku"
+          "anchor": "ouyoku",
+          "summary": "Observatory families pass down the Junsugan. Scout across long sightlines and pick out details in darkness."
         },
         {
           "name": "Sarutobi",
-          "anchor": "sarutobi"
+          "anchor": "sarutobi",
+          "summary": "A broad shinobi education pairs Fire Release with weapon work. Extend a blade with chakra or lay burning ash across the battlefield."
         },
         {
           "name": "Shiin",
-          "anchor": "shiin"
+          "anchor": "shiin",
+          "summary": "The old Sound’s memory readers borrow voices, project memories and use genjutsu to shape what a witness recalls."
         },
         {
           "name": "Yotsuki",
-          "anchor": "yotsuki"
+          "anchor": "yotsuki",
+          "summary": "Old Cloud bodyguards intercept attacks aimed at their allies. Close the gap with Thunder Intercept and cover a teammate with Thunder Guard."
         }
       ]
     },
@@ -48,47 +57,58 @@
       "items": [
         {
           "name": "Hokori",
-          "anchor": "hokori"
+          "anchor": "hokori",
+          "summary": "Dust Release specialists calibrate Fire, Wind and Earth techniques before shaping a disintegration field’s reach, area or stability."
         },
         {
           "name": "Hoshigaki",
-          "anchor": "hoshigaki"
+          "anchor": "hoshigaki",
+          "summary": "Shark-like aquatic hunters close on bleeding prey. Keep a wounded opponent in melee to recover AP and inflict deeper wounds."
         },
         {
           "name": "Insect Glaive Corps",
-          "anchor": "insect-glaive-corps"
+          "anchor": "insect-glaive-corps",
+          "summary": "Vault with a glaive while your bonded Kinsect harvests extracts. Choose which part of the quarry to target for the boost you need."
         },
         {
           "name": "Jashin Worshipper",
-          "anchor": "jashin-worshipper"
+          "anchor": "jashin-worshipper",
+          "summary": "Jashin’s devotees draw an enemy’s blood and consecrate a ritual circle. Set up a sympathetic curse that makes the target share your pain."
         },
         {
           "name": "Jinrō",
-          "anchor": "jinro"
+          "anchor": "jinro",
+          "summary": "A cursed hunter takes beast form to pounce, bite and hold prey in their jaws. Keeping the beast’s hunger in check is part of the fight."
         },
         {
           "name": "Kamizuru",
-          "anchor": "kamizuru"
+          "anchor": "kamizuru",
+          "summary": "Combat beekeepers slow enemies in honey, send explosive bees after them and use beeswax clones to draw out an attack."
         },
         {
           "name": "Nara",
-          "anchor": "nara"
+          "anchor": "nara",
+          "summary": "Catch an opponent’s shadow and make them mirror your movements. A well-placed bind holds the target still for the rest of your squad."
         },
         {
           "name": "Samsara",
-          "anchor": "samsara"
+          "anchor": "samsara",
+          "summary": "An ocular lineage wields creation and destruction through the same eye. Prepare a Soul Anchor to return after a fatal mission."
         },
         {
           "name": "Silverhand",
-          "anchor": "silverhand"
+          "anchor": "silverhand",
+          "summary": "Chakra musicians fight through their performances. Rally the crew with an anthem or interrupt an enemy with a burst of feedback."
         },
         {
           "name": "Vanguard Corps",
-          "anchor": "vanguard-corps"
+          "anchor": "vanguard-corps",
+          "summary": "Front-line hunters master a signature weapon. Read a monster’s commitment, claim a Hunter’s Opening and punish it with your weapon discipline."
         },
         {
           "name": "Yamanaka",
-          "anchor": "yamanaka"
+          "anchor": "yamanaka",
+          "summary": "Link squadmates through a silent mind network. When an opening appears, disrupt an opponent’s movements or take control of their body."
         }
       ]
     },
@@ -98,59 +118,73 @@
       "items": [
         {
           "name": "Aburame",
-          "anchor": "aburame"
+          "anchor": "aburame",
+          "summary": "Host a living colony of chakra-feeding insects. Send kikaichū to track a quarry, drain an opponent or control an area from a distance."
         },
         {
           "name": "Akimichi",
-          "anchor": "akimichi"
+          "anchor": "akimichi",
+          "summary": "Turn stored calories into strength and size. Enlarge a limb for a heavy strike or commit your reserves to a full-body transformation."
         },
         {
           "name": "Ballistic Corps",
-          "anchor": "ballistic-corps"
+          "anchor": "ballistic-corps",
+          "summary": "Corps gunners carry a customised Hunter Arm. Choose ammunition for the quarry and manage your shots as the fight changes range."
         },
         {
           "name": "Futton",
-          "anchor": "futton"
+          "anchor": "futton",
+          "summary": "Boil Release mixes Fire and Water. Build steam pressure inside your body for a physical assault or vent corrosive mist to eat through protection."
         },
         {
           "name": "Hōzuki",
-          "anchor": "hozuki"
+          "anchor": "hozuki",
+          "summary": "Liquefy part or all of your body to evade blows and slip through tight spaces. Manage your water reserve to keep fighting in liquid form."
         },
         {
           "name": "Hyūga",
-          "anchor": "hyuga"
+          "anchor": "hyuga",
+          "summary": "Read an opponent’s chakra network with the Byakugan. Move into striking distance and use Gentle Fist to close their tenketsu."
         },
         {
           "name": "Inuzuka",
-          "anchor": "inuzuka"
+          "anchor": "inuzuka",
+          "summary": "Hunt alongside a ninken trained from puppyhood. Follow scent trails together, flank your quarry and launch coordinated fang attacks."
         },
         {
           "name": "Jūgo's Bloodline",
-          "anchor": "jugo-s-bloodline"
+          "anchor": "jugo-s-bloodline",
+          "summary": "Absorb natural energy through your body and grow the mutation the fight calls for, from armour to a weapon. Stress can trigger an instinct surge."
         },
         {
           "name": "Kazekage Clan / Jiton",
-          "anchor": "kazekage-clan-jiton"
+          "anchor": "kazekage-clan-jiton",
+          "summary": "Heirs to the old Kazekage use Magnet Release to steer sand and metal. Shape a mobile defence or bind an enemy in your magnetic field."
         },
         {
           "name": "Senju",
-          "anchor": "senju"
+          "anchor": "senju",
+          "summary": "Wood Release turns the ground into living cover. Raise a wooden dome for the squad, entangle a foe or send a wood clone ahead."
         },
         {
           "name": "Shakuton",
-          "anchor": "shakuton"
+          "anchor": "shakuton",
+          "summary": "Scorch Release orbs draw moisture from their targets. Keep the heat on a foe to build Dehydration and wear down their defences."
         },
         {
           "name": "Uzumaki",
-          "anchor": "uzumaki"
+          "anchor": "uzumaki",
+          "summary": "Sealing specialists draw on deep chakra reserves. Hold a dangerous target with adamantine chains or contain it behind a barrier."
         },
         {
           "name": "Yōton",
-          "anchor": "yoton"
+          "anchor": "yoton",
+          "summary": "Lava Release hunters shape molten stone and volcanic pressure. Reshape a route through the battlefield or drive heat through an enemy’s cover."
         },
         {
           "name": "Yuki",
-          "anchor": "yuki"
+          "anchor": "yuki",
+          "summary": "Turn Water and Wind into ice mirrors, needles and weapons. Travel between mirrors to attack from angles your opponent struggles to cover."
         }
       ]
     },
@@ -160,19 +194,23 @@
       "items": [
         {
           "name": "Bakuton",
-          "anchor": "bakuton"
+          "anchor": "bakuton",
+          "summary": "Explosion Release can turn your own body or shaped clay into a blast source. Place detonation marks and choose when to set them off."
         },
         {
           "name": "Kaguya",
-          "anchor": "kaguya"
+          "anchor": "kaguya",
+          "summary": "Grow weapons and armour from your own skeleton. Chain bone dances in close combat or spread a field of bones under your quarry."
         },
         {
           "name": "Uchiha",
-          "anchor": "uchiha"
+          "anchor": "uchiha",
+          "summary": "Read movement and copy techniques with the Sharingan. Anticipate a strike, catch a foe in genjutsu or pressure them with Fire Release."
         },
         {
           "name": "Karashi (Puppets)",
-          "anchor": "karashi-puppets"
+          "anchor": "karashi-puppets",
+          "summary": "Workshop puppeteers fight through chakra strings. Outfit a collection of puppets with concealed mechanisms and choose which ones to control in the field."
         }
       ]
     }

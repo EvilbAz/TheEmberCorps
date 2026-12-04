@@ -1,0 +1,16 @@
+<section id="clan-catalogue" class="clan-catalogue" aria-labelledby="clan-catalogue-title">
+  <h2 id="clan-catalogue-title">Clan Catalogue</h2>
+  <p>Choose one Primary Heritage. Its cost comes from your 6 starting Unique Points.</p>
+  {% for group in site.data.clan_navigation.groups %}
+    <h3>{{ group.cost }} UP heritages</h3>
+    <div class="clan-card-grid">
+      {% for clan in group.items %}
+        <a class="clan-card" href="#{{ clan.anchor }}">
+          <svg class="clan-crest" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><use href="{{ '/assets/img/clan-crests.svg' | relative_url }}#{{ clan.anchor }}"></use></svg>
+          <strong>{{ clan.name | escape }}</strong>
+          <span>{{ clan.summary | escape }}</span>
+        </a>
+      {% endfor %}
+    </div>
+  {% endfor %}
+</section>

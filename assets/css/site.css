@@ -747,3 +747,31 @@ body[data-volume="uniques"] .reading-rail { scrollbar-width: thin; overscroll-be
   76%, 100% { opacity: 0; transform: translate(calc(var(--drift, -5px) * 2), calc(var(--rise, -9px) * 1.7)); }
 }
 @keyframes card-radiance { 0%, 78%, 100% { opacity: 0; } 20% { opacity: .65; } }
+
+.clan-catalogue { margin-block: 2rem 3rem; scroll-margin-top: 5rem; }
+.clan-catalogue h2, .clan-catalogue h3, .clan-card strong {
+  font-family: 'Barlow Condensed', Impact, sans-serif;
+}
+.clan-catalogue h2 { font-size: 2rem; margin: 0; }
+.clan-catalogue p { color: var(--muted); margin: .25rem 0 1.5rem; }
+.clan-catalogue h3 {
+  font-size: 1.125rem; text-transform: uppercase; letter-spacing: .06em;
+  margin: 1.5rem 0 .65rem; color: var(--accent);
+}
+.clan-card-grid {
+  display: grid; gap: .7rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+.clan-card {
+  display: grid; grid-template-columns: 2.5rem 1fr; gap: .6rem .75rem;
+  align-content: start; align-items: center; padding: 1rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: .35rem;
+}
+.clan-crest {
+  width: 2.5rem; height: 2.5rem; padding: .45rem; border-radius: 50%;
+  background: var(--surface2); color: var(--accent);
+}
+.clan-card strong { color: var(--text); font-size: 1.3rem; line-height: 1.15; }
+.clan-card span { grid-column: 1 / -1; color: var(--muted); font-size: 1rem; line-height: 1.45; }
+.clan-card:hover, .clan-card:focus-visible { border-color: var(--accent); }
+.clan-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }

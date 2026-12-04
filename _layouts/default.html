@@ -123,6 +123,10 @@
           <a class="equipment-catalogue-link" href="{{ route | relative_url }}"{% if page.permalink == route %} aria-current="page"{% endif %}><strong>{{ parts[1] | upcase }} CATALOGUE</strong></a>
         {% endfor %}
       </nav>
+    {% elsif page.volume_slug == 'clans' %}
+      <nav class="equipment-catalogue-slot" aria-label="Clan catalogue">
+        <a class="equipment-catalogue-link" href="#clan-catalogue"><strong>CLAN CATALOGUE</strong></a>
+      </nav>
     {% endif %}
     <div class="sidebar-bottom"><div class="side-line"></div><a href="{{ '/guide/' | relative_url }}">New Player Guide <span>↗</span></a><a href="{{ '/minecraft/' | relative_url }}">Minecraft Server <span>↗</span></a><a href="{{ '/start/' | relative_url }}">Character Creation <span>↗</span></a><a href="https://discord.com/channels/1538632131402793080/1542862638663344289" target="_blank" rel="noopener noreferrer">Rules updates on Discord <span>↗</span></a></div>
   </aside>
@@ -164,6 +168,7 @@
             {% endfor %}
           </nav>
         {% endif %}
+        {% if page.volume_slug == 'clans' %}{% include clan-catalogue.html %}{% endif %}
         <div class="reading-layout {% if page.jutsu_index %}catalog-reading{% endif %}"><article class="prose rulebook-content" id="rule-content">{{ content }}</article><aside class="reading-rail"><div class="rail-label">ON THIS PAGE</div><nav id="rail-toc" aria-label="Contents on this page"></nav><a class="back-top" href="#">↑ BACK TO TOP</a></aside></div>
         <div class="book-bottom"><a href="{{ '/' | relative_url }}">Return to the archive →</a></div>
       </div>
