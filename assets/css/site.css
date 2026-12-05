@@ -714,6 +714,8 @@ body[data-volume="uniques"] .reading-rail { scrollbar-width: thin; overscroll-be
 .atlas-preview { overflow-x: auto; }
 .atlas-preview .chakra-chart { min-width: 58rem; }
 .chakra-chart { shape-rendering: geometricPrecision; text-rendering: optimizeLegibility; }
+.chakra-chart.is-tracing .atlas-connections > g { opacity: .08; }
+.chakra-chart.is-tracing .atlas-connections > .is-related { opacity: 1; }
 .chakra-chart .atlas-seal { cursor: pointer; text-decoration: none; }
 .atlas-seal:is(:hover, :focus-visible, :active) text { text-decoration: underline; }
 .seal-aura { fill: none; stroke: var(--tint); stroke-linejoin: round; stroke-width: 4; opacity: 0; pointer-events: none; }

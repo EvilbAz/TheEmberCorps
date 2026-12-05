@@ -32,7 +32,7 @@ def export():
             if filename == 'elemental-matchups':
                 # The detail ends at the last elemental seal, above the combat schools.
                 for child in list(root):
-                    if child.get('d') == 'M1000 665 V1480':
+                    if child.get('d') == 'M1000 615 V1480':
                         root.remove(child)
                     if child.tag == SVG+'path' and child.get('d', '').startswith('M 1000.0 1480.0'):
                         start = list(root).index(child)
