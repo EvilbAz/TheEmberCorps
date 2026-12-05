@@ -197,6 +197,22 @@
 
 /* Use the same vector chart for the overview and each enlarged school. */
 function setupAtlasFocus() {
+  for (const chart of document.querySelectorAll('.chakra-chart')) {
+    const edges = chart.querySelectorAll('.atlas-connections > g');
+    function highlight() {
+      const seal = chart.querySelector('[data-nature]:hover') || chart.querySelector('[data-nature]:focus');
+      for (const edge of edges) {
+        const related = seal && [edge.dataset.from, edge.dataset.to].includes(seal.dataset.nature);
+        edge.classList.toggle('is-related', Boolean(related));
+      }
+      chart.classList.toggle('is-tracing', Boolean(seal));
+    }
+    for (const seal of chart.querySelectorAll('[data-nature]')) {
+      for (const event of ['pointerenter', 'pointerleave', 'focus', 'blur']) {
+        seal.addEventListener(event, highlight);
+      }
+    }
+  }
   const preview = document.querySelector('.atlas-preview');
   if (preview) preview.scrollLeft = (preview.scrollWidth - preview.clientWidth) / 2;
   const control = document.querySelector('.atlas-focus[hidden]');
