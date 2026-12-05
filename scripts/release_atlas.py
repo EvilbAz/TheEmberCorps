@@ -27,19 +27,10 @@ def export():
                 child.attrib.pop('href', None)
     with tempfile.TemporaryDirectory() as temp:
         path = Path(temp) / 'atlas.svg'
-        for filename, view, width in [('jutsu-atlas', '0 0 2000 2040', 4000),
-                                      ('elemental-matchups', '100 0 1800 1310', 2800)]:
+        for filename, view, width in [('jutsu-atlas', '0 0 2000 2490', 4000),
+                                      ('elemental-matchups', '0 0 2000 1670', 2800)]:
             if filename == 'elemental-matchups':
-                # The detail ends at the last elemental seal, above the combat schools.
-                for child in list(root):
-                    if child.get('d') == 'M1000 615 V1480':
-                        root.remove(child)
-                    if child.tag == SVG+'path' and child.get('d', '').startswith('M 1000.0 1480.0'):
-                        start = list(root).index(child)
-                        legend = next(i for i, item in enumerate(root) if item.get('points', '').startswith('815.0 45.0'))
-                        for item in list(root)[start:legend]:
-                            root.remove(item)
-                        break
+                root.remove(root.find(f"{SVG}g[@id='chakra-schools']"))
             root.set('viewBox', view)
             root.set('width', view.split()[2])
             root.set('height', view.split()[3])
