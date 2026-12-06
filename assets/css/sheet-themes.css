@@ -278,3 +278,40 @@
     --bg:#e7f2f5;--panel:#f3fafb;--ink:#152f40;--muted:#314f5b;--line:#809faa;--ember:#175474;--gold:#384e83
   }
 }
+
+:root[data-palette="shardwild"] {
+  --bg: #fbefd8;
+  --text: #302419;
+  --side: #f2e0bc;
+  --surface: #ead3a7;
+  --line: #a17c50;
+  --header: #c59a62;
+  --accent: #744321;
+  --accent2: #28564f;
+}
+:root:not([data-palette="shardwild"]) .shardwild-brand,
+:root[data-palette="shardwild"] .ember-brand {display:none}
+.brand-copy strong {text-transform:uppercase}
+:root[data-emblem="shardwild"] .mark-shardwild {display:inline}
+:root[data-palette="shardwild"] .home-v2 .hero {
+  background:linear-gradient(112deg,#fbefd8 18%,#f4dfb6 60%,#d3ad79);
+}
+:root[data-palette="shardwild"] .home-v2 .hero-sun {
+  background:repeating-conic-gradient(from -7deg,
+    #fff1cc 0deg 6deg,#b47f47 6deg 12deg,#604531 12deg 17deg,
+    #71958a 17deg 21deg,#d9b782 21deg 26deg,#a07b52 26deg 30deg);
+  mask-image:radial-gradient(circle,transparent 13%,black 15% 36%,transparent 37% 40%,black 41% 47%,transparent 48%);
+  opacity:.85;
+}
+:root[data-palette="shardwild"] .home-v2 .hero-atmosphere::after {
+  background:repeating-conic-gradient(#664933 0deg 4deg,#faf1d5 4deg 7deg,transparent 7deg 15deg);
+  mask-image:radial-gradient(circle,transparent 47%,black 48% 53%,transparent 54% 58%,black 59% 61%,transparent 62%);
+  opacity:.7;
+}
+:root[data-palette="shardwild"] .home-v2 .hero-ruins,
+:root[data-palette="shardwild"] .home-v2 .hero-embers {display:none}
+:root[data-palette="shardwild"] .home-v2 .hero-content {
+  z-index:2;
+}
+:root[data-palette="shardwild"] .brand-mark {background:#151313}
+:root[data-palette="shardwild"] .hero-kicker .shardwild-brand {border-radius:7px}

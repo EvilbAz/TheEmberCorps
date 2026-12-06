@@ -165,6 +165,26 @@ window.drawThemeScene = function drawThemeScene(layer, theme) {
         move(petal,[{opacity:0},{transform:'translate(8px,13px)',opacity:.9,offset:.2},{transform:'translate('+ (24+fraction(i+18)*55)+'px,'+(45+fraction(i+2)*70)+'px)',opacity:0}],650+i*7,i*5);
       }
     },
+    shardwild() {
+      const outer = actor(0, 0, 1, stage);
+      const inner = actor(0, 0, 1, stage);
+      ring(outer, 111, '#a27648', 5);
+      ring(outer, 101, '#f9e2b0', 2);
+      ring(inner, 35, '#744321', 4);
+      for (let i = 0; i < 12; i++) {
+        const tooth = shape(outer, 'g', {transform: 'rotate(' + i * 30 + ')'});
+        path(tooth, 'M-7 -109 -9 -122 9 -122 7 -109Z', '#ba8f5f', '#674b32', 1.5);
+        shape(tooth, 'circle', {cy:-96, r:2.5, fill:'#69492e'});
+        const petal = actor(0, 0, 1, shape(inner, 'g', {transform: 'rotate(' + i * 30 + ')'}));
+        path(petal, 'M0 -36 -19 -70 0 -94 19 -70Z',
+          i % 2 ? '#87a398' : '#e5bc7d', '#725034', 1.6);
+        path(petal, 'M0 -94 0 -36 19 -70Z', '#f7e7bf');
+        move(petal, [{transform:'scale(.4)',opacity:0},{transform:'scale(1)',opacity:1}], 420, (i % 3) * 38);
+      }
+      move(outer, [{transform:'rotate(-45deg) scale(.72)',opacity:0},{transform:'rotate(15deg) scale(1)',opacity:1}], 660);
+      move(inner, [{transform:'rotate(65deg)'},{transform:'rotate(-20deg)'}], 720);
+      sparks(stage, 20, '#bc8950', 145, 310);
+    },
     iron() {
       const anvil=actor(0,0,1,stage);
       path(anvil,'M-74 16 H-27 V7 H63 V25 Q28 26 20 47 V54 L38 61 V67 H-38 V61 L-20 54 V41 Q-57 38 -74 16Z','#66757b','#c7d2d1',2);

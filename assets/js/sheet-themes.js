@@ -1,8 +1,18 @@
 // Read the original theme keys before first paint so returning readers keep their colours.
 (() => {
   const root = document.documentElement;
-  const schemes = {code:'dark', nw:'light', ember:'dark', scroll:'light', sakura:'light', iron:'dark'};
+  const schemes = {code:'dark', nw:'light', ember:'dark', scroll:'light', sakura:'light', iron:'dark', shardwild:'light'};
   let selected;
+  let pageTitle = document.title;
+  function updateTitle() {
+    document.title = selected === 'shardwild'
+      ? pageTitle.replace(/Ember Corps(?=\s*(?:[\d.]+)?$)/i, 'The Shardwild')
+      : pageTitle;
+  }
+  document.addEventListener('ember:page', () => {
+    pageTitle = document.title;
+    updateTitle();
+  });
   function apply(value, appearance) {
     // Retired ocean palettes use the original dark Abyss appearance.
     if (value === 'deepwater' || value === 'sheet-abyss') {
@@ -20,6 +30,7 @@
     root.dataset.appearance = mode;
     selected = isPalette ? palette : ['primal','abyss'].includes(theme) ? theme + '-' + mode : theme;
     root.dataset.emblem = selected;
+    updateTitle();
     const picker = document.getElementById('sheet-theme');
     if (picker) picker.value = selected;
     const bg = getComputedStyle(root).getPropertyValue('--bg').trim();
