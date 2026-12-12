@@ -5468,9 +5468,9 @@
       "Opener"
     ],
     "stats": {
-      "chakra": "8",
+      "chakra": "10",
       "damage": "(CHA/8+4)d4",
-      "speed": "6"
+      "speed": "8"
     },
     "url": "/rules/clans/#jyuuken-gentle-fist"
   },

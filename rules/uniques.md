@@ -227,383 +227,382 @@ For example, at 2,000 XP you have 100 base Skill Points plus 25 bonus Skill Poin
 
 These Uniques require the listed Primary Heritage. They cost 1 UP, may only be taken during character creation, and count toward the normal maximum of two Creation Uniques.
 
-### Sarutobi — A Thousand Lessons
-{:#sarutobi-a-thousand-lessons}
+If you already had a Clan Creation Unique before this update, you may swap it for your Primary Heritage’s new Unique for free. Keep any upgrades you bought.
 
-*Requires: Primary Heritage: Sarutobi*
+### Clanless — Dog-Eared Field Manual
+{:#clanless-creation-unique}
 
-*Choose two different broad disciplines from Weapon, Taijutsu, Ninjutsu, and Genjutsu. For every 200 XP that you earn, you may learn 1 technique from your chosen discipline with a Rank equal to your Maxumum Known Rank \- 1, at no cost.. Whenever your previous hostile Action used a different broad discipline from the hostile Action you are declaring, gain \+2 Accuracy and \+2 on its Stamina or Chakra Exhaustion roll.*
+*Requires: Primary Heritage: [Clanless]({{ '/rules/clans/#clanless' | relative_url }})*
 
-### Fūma — Demon-Wind Savant
-{:#fuma-demon-wind-savant}
+Your manual is full of your crewmates’ sketches and corrections. A folded corner marks the play you’ve been drilling together.
 
-*Requires: Primary Heritage: Fūma*
+During hunt preparation or as a Downtime Action, rehearse one set play with a willing crewmate. Each of you records one non-Interrupt technique you know. Choose who opens and who follows. You can keep one play ready and may rewrite it during a Week’s Rest.
 
-*Thrown Weapon Attacks gain \+2 Accuracy and \+20 yards maximum Range. After a thrown weapon misses or is Dodged, redirect one projectile to a second legal target within 10 yards at \-1 Accuracy; it deals 75% Final Damage. If there is no second target, curve it back toward the original target for a second Defense at \-3 Accuracy and 50% Final Damage.*
+Once per battle, the follower may use Prepare Combo (Speed 4, Utility). If they see the opener’s recorded technique resolve before their next non-Interrupt Action, they may immediately begin theirs as an Interrupt against the same target, hit or miss. For an attack pair, use the higher of the two Accuracy modifiers for both attacks and roll each separately. The follow-up attack counts as a Surprise Attack. Both hunters pay normal costs, Speed, handseals and Delay. Preparing spends the battle’s use. After performing the play, rehearse another before using this Unique again.
 
-### Yotsuki — Thunder Bodyguard
-{:#yotsuki-thunder-bodyguard}
+### Fūma — Shinobi’s Armory
+{:#fuma-creation-unique}
 
-*Requires: Primary Heritage: Yotsuki*
+*Requires: Primary Heritage: [Fūma]({{ '/rules/clans/#fuma' | relative_url }})*
 
-*Take the Hit may include up to 4+(XP/100) yards of movement toward the protected creature. After a successful interception, gain \+3 on the roll for your first valid Defensive Interrupt against the intercepted Attack and reduce Final Damage that reaches you by 15%. If you fully defend, the protected ally may immediately move up to 3 yards without increasing IC.*
+You have always been a unique individual, and while your allies have focused on the art of the Shuriken, you have always had another idea in mind.
 
-### Ouyoku — Star-Sight Prodigy
-{:#ouyoku-star-sight-prodigy}
+Kunai and shuriken-like weapons each qualify for effects that name the other, including attaching explosive tags. You may also wield shuriken as melee kunai, including dual wielding. Use the melee kunai profile when you do.
 
-*Requires: Primary Heritage: Ouyoku*
+When you declare a Multi-Throw, you may declare a separate Multi-Throw against each of several targets in Range, up to your normal Multi-Throw limit in targets. Declare all targets and loads together. Each throw follows the normal weapon limit, uses its own weapons, costs, roll and defense, and resolves on the same IC. Add the final Speeds of all the throws to your IC.
 
-*Junsugan activation is Speed 0 and its Upkeep is reduced by 2, minimum 0\. Ignore the Visibility penalty from distance, darkness, smoke, or weather in addition to Junsugan's normal benefits. Search through Junsugan at Speed 0; on success, that creature cannot become Hidden from you by mundane means until the end of your next Action.*
+### Funato — Sea Dragon Wake
+{:#funato-creation-unique}
 
-### Karatachi Family — Mist Commander
-{:#karatachi-family-mist-commander}
+*Requires: Primary Heritage: [Funato]({{ '/rules/clans/#funato' | relative_url }})*
 
-*Requires: Primary Heritage: Karatachi Family*
+When you move through water, including the area of a maintained Suiton Environmental effect, you may leave a Wake along your exact path for 10 IC. Anyone following it can breathe, move at normal ground speed with a further 25% movement increase, and ignore that Suiton’s environmental effects along the route. You can use your own Wake once you have made it.
 
-*Reduce Visibility penalties from mist, smoke, darkness, and weather by 4 for Awareness, Attack, and defensive rolls. Allies within 10 yards who can hear you reduce those same penalties by 2\. Once per battle while inside mist or smoke, issue a Speed 3 command; up to two willing allies may immediately Search or move up to 3 yards without increasing IC.*
+Close a Wake as a Speed 2 Utility Action, or spend Speed 2 to maintain it beyond its normal duration. Each Wake you keep open adds 1 Upkeep. Enemies can follow an open Wake too.
 
-### Funato — Child of Open Water
-{:#funato-child-of-open-water}
+### Iburi — Breath of Smoke
+{:#iburi-creation-unique}
 
-*Requires: Primary Heritage: Funato*
+*Requires: Primary Heritage: [Iburi]({{ '/rules/clans/#iburi' | relative_url }})*
 
-*While in a natural body of water, gain \+2 Accuracy, \+2 Dodge, \+30% Movement, and \+3 on Chakra Exhaustion rolls for Suiton. You may fight, make seals, and use ordinary equipment underwater without penalties caused solely by being submerged. A Suiton using at least 20 gallons of natural water reduces final Speed by 3 and Chakra cost by 5, minimum 1\.*
+While Smoke Body is active, Hide in a willing ally’s clothing, armour or equipment as a Speed 5 action. Add +10 to your Stealth TN. The ally carries you as they move. Their movement preserves your Stealth and lets you continue Prepare Sneak Attack. A creature that saw you hide can Search normally. Anyone else must first inspect the ally (Speed 3, Espionage opposed by your Espionage +5). Success allows a Search. Each consecutive inspection after the first gains a cumulative +2 until the inspector takes another non-Interrupt Action.
 
-### Iburi — Cohesive Smoke
-{:#iburi-cohesive-smoke}
+### Karatachi Family — Draw the Line
+{:#karatachi-family-creation-unique}
 
-*Requires: Primary Heritage: Iburi*
+*Requires: Primary Heritage: [Karatachi Family]({{ '/rules/clans/#karatachi-family' | relative_url }})*
 
-*Smoke Body's Upkeep is reduced by 3, minimum 0\. While active, ordinary forced movement against you is quartered, and you may pass through bars, mundane restraints, narrow openings, and gaps that smoke could reasonably traverse as ordinary movement. A Fūton Attack must fully hit to forcibly end Smoke Body.*
+Whenever you become Braced, you may name a creature within your melee weapon’s Reach and tell it to stay put. If it willingly tries to leave your Reach, you may give up Braced to meet it with a Basic Melee Attack as an Interrupt. Pay the attack’s normal costs and Speed. On a full hit, choose whether to deal damage and let it pass, or deal no damage and stop its movement at the edge of your Reach. On any other result it finishes moving normally.
 
-### Shiin — Memory Needle
-{:#shiin-memory-needle}
+You can hold one creature this way at a time. Moving you, breaking Braced or forcing the creature back clears the challenge. The creature can also stay where it is and fight you.
 
-*Requires: Primary Heritage: Shiin*
+### Ouyoku — Spotter
+{:#ouyoku-creation-unique}
 
-*Kioku Sōshitsu gains \+3 Accuracy and reduces final Speed by 2\. On a full hit, you may block one memory as normal, two closely linked details from the same event, or the target's memory of one creature's current position and most recent Action for 10 IC. A target gains no cumulative bonus to recovery merely from having attempted recovery before.*
+*Requires: Primary Heritage: [Ouyoku]({{ '/rules/clans/#ouyoku' | relative_url }})*
 
-### Kodon — Perfect Metabolizer
-{:#kodon-perfect-metabolizer}
+With Junsugan active, you may Search for yourself and one ally who can hear you. Roll once from your position with your normal modifiers. On success, both of you find the creature. The ally may act on your call immediately when choosing a target, but still measures Range, cover and the attack’s path from their own position.
 
-*Requires: Primary Heritage: Kodon*
+When you find a hidden creature with Search, you may immediately Observe it at Speed 0. Whenever you successfully Observe a creature, you may call out one detail you learned to an ally within earshot. That ally counts as having Observed the creature for their next Action against it.
 
-*The first Drug you take each combat has its Crash reduced by 75% instead of 25%, and beneficial Drug durations on you increase by 25%. Ignore the first ordinary interaction penalty each battle from having two different Drugs active at once. Once per combat when a Drug's Crash begins, delay the Crash by 20 IC; the Drug's benefit still ends normally.*
+### Sarutobi — Weapon Kata
+{:#sarutobi-creation-unique}
 
-### Nara — Long Shadow
-{:#nara-long-shadow}
+*Requires: Primary Heritage: [Sarutobi]({{ '/rules/clans/#sarutobi' | relative_url }})*
 
-*Requires: Primary Heritage: Nara*
+Choose a kind of melee weapon during hunt preparation or at the start of a scene. For that scene, you may form handseals through weapon movements while wielding that kind of weapon. Use the jutsu’s normal Seal Speed. You must keep the weapon in hand through the cast. If you attack, Block or Parry with it before the seals are complete, you abort the cast.
 
-*Increase the Range of Nara shadow techniques by CHA/5 yards and reduce their final Speed by 2\. A shadow technique may bend around up to two obstacles or corners you can see, provided a continuous path of connected shadow plausibly reaches the target.*
+### Shiin — Borrowed Face
+{:#shiin-creation-unique}
 
-### Yamanaka — Open Channel
-{:#yamanaka-open-channel}
+*Requires: Primary Heritage: [Shiin]({{ '/rules/clans/#shiin' | relative_url }})*
 
-*Requires: Primary Heritage: Yamanaka*
+Whenever Read Memory succeeds, you may keep one person from the memory as a reference for Henge and Borrowed Voice. You can wear a face the witness saw, speak in a voice they heard, and repeat anything that person said in the memory. Use the normal costs and disguise rolls. You may keep one reference at a time.
 
-*Mind Network has no Upkeep for up to CHA/5 willing creatures, and linked creatures may communicate silently with you at conversational speed. When a linked ally declares a Defense, Search, or opposed Skill roll, spend 5 AP to grant \+3 to that roll. Originate one non-damaging Yamanaka Clan Jutsu from the position of a willing linked ally within Network range; you pay all normal costs and make all rolls.*
+While disguised as that person, you may turn the interrogation around. Ask the original witness one question in character and use Read Memory at speaking distance if they answer you. Pay its normal costs. An unwilling witness defends normally and recognises your voice as an imitation if they fully defend. Each witness can be questioned this way once per scene.
 
-### Kamizuru — Royal Hive
-{:#kamizuru-royal-hive}
+### Yotsuki — Cloud Escort
+{:#yotsuki-creation-unique}
 
-*Requires: Primary Heritage: Kamizuru*
+*Requires: Primary Heritage: [Yotsuki]({{ '/rules/clans/#yotsuki' | relative_url }})*
 
-*Increase Swarm Pool by CHA\*2. Clan Jutsu that spend Swarm Pool cost 8 fewer Pool, minimum 0\. After the Hive fully affects a hostile creature, restore 5 Swarm Pool and move the Hive up to CHA/20 yards without increasing IC.*
+Whenever Bodyguard’s Instinct brings you within reach of a willing ally and Take the Hit succeeds, you may trade places before the attack lands. Resolve the attack against you and use the ally’s new position to determine whether an Area still catches them. Each creature resolves the attack once.
 
-### Hokori — Steady Triangle
-{:#hokori-steady-triangle}
+If you take damage from the intercepted attack, you may stay shoulder to shoulder with that ally. The next time they Move before your next non-Interrupt Action, you may follow their path up to the distance of a Speed 5 Move as a Speed 3 Movement Interrupt. You must both be free to move. This lets you cover the retreat even if the ally acts before you do.
 
-*Requires: Primary Heritage: Hokori*
+### Hokori — Particle Style Savant
+{:#hokori-creation-unique}
 
-*Gain \+3 Accuracy with Jinton and \+5 on checks to maintain it while interrupted. When declaring Jinton, reduce either Seal Speed or Delay by 6; this cannot reduce Seal Speed below the lineage's normal minimum or Delay below 1\.*
+*Requires: Primary Heritage: [Hokori]({{ '/rules/clans/#hokori' | relative_url }})*
+
+Effects that reduce or remove Seal Speed can reduce Jinton’s Seal Speed to 0, ignoring its usual minimum. You may use Jinton for a Sneak Attack whenever you meet the ordinary requirements. You also gain access to Jinton Conversion, detailed below.
+
+**Jinton Conversion — Particle Style (塵遁)**
+
+Fire compresses the boundary, Wind gives it shape, and Earth holds it together. When the boundary closes, everything caught inside begins to crumble into dust.
+
+If you have Three-Nature Equilibrium, you may convert a damaging Katon, Fuuton, or Doton Ninjutsu Attack to Jinton when you declare it. The attack must deal all its damage when it resolves.
+
++10 Chakra and +5 IC Delay. The boundary is visible during the Delay. If you suffer a Major or worse Wound during that time, make a Chakra Control check at TN 20. On failure, the attack collapses and fails.
+
+The attack becomes Jinton, deals Energy Damage, and ignores Armor and DR. Double its Final Damage against unattended objects and created barriers. You may spend Calibration on it normally.
+
+If the technique is a single target attack, reduce its final damage and effects by 30%, and give it an Area equal to its Rank × 10 yards. If it already has an Area, increase that area by 10%.
+
+Katon — Compression. Replace Burn and Ignite with a +25% wounding bonus.
+
+Fuuton — Expansion. Replace the attack’s inherent Wounding bonus with +10 yards of Range. If it already has an Area, increase that Area by 50%, rounding down.
+
+Doton — Collapse. Replace the attack’s Stun and forced movement with making it unable to be blocked. If it destroys cover or a barrier that intercepted the attack, carry the excess damage through to the original target, who may defend normally.
 
 ### Hoshigaki — Blood in the Water
-{:#hoshigaki-blood-in-the-water}
+{:#hoshigaki-creation-unique}
 
-*Requires: Primary Heritage: Hoshigaki*
+*Requires: Primary Heritage: [Hoshigaki]({{ '/rules/clans/#hoshigaki' | relative_url }})*
 
-*While submerged or standing in water, gain \+2 Accuracy, \+2 Dodge, and \+30% Movement against a creature suffering Bleed or a Major+ Wound. You can sense the direction of such a creature within CHA yards through scent or taste in the water even without sight. When Feeding Pressure would grant AP after damaging such a creature in melee, gain 2 additional AP.*
+You may Search for or track a creature by scent if it suffers Bleed or has less than full HP. Use Survival in place of Awareness for a scent Search. In the same connected body of water, the scent can reach you from up to 5 miles away, even in darkness. Treat a creature suffering Bleed as one Stealth level lower when you hunt it by scent. An attack relying on that scent takes −2 Accuracy and still needs normal Range and a legal path. Whenever a creature you can see takes Bleed damage, gain 1 AP.
 
-### Silverhand — Headliner
-{:#silverhand-headliner}
+### Insect Glaive Corps — Extract Exchange
+{:#insect-glaive-corps-creation-unique}
 
-*Requires: Primary Heritage: Silverhand*
+*Requires: Primary Heritage: [Insect Glaive Corps]({{ '/rules/clans/#insect-glaive-corps' | relative_url }})*
 
-*Your Rocker Soul expression is unusually intense. Violence: after you take damage, your next qualifying Attack gains \+3 Accuracy, \+15% Final Damage, and \-2 final Speed. Melody: when your normal trigger occurs, the ally regains 4 AP and you gain 4 AP. Once per battle, switch between Violence and Melody at Speed 0; otherwise follow the normal Rocker Soul rules.*
+When you Recall your Kinsect, it can deliver its Extract to a willing ally within Dispatch Range. They carry one colour for 30 IC. Red applies to their attacks with one weapon they wield, Orange applies to Parries with that weapon and to forced movement as usual, and White grants its normal movement benefits. Giving a colour away does not refresh your own Extracts.
 
-### Samsara — Balanced Samsara
-{:#samsara-balanced-samsara}
+Whenever you Vault within arm’s reach of that ally, you may exchange one colour you hold for theirs as you pass. Each colour keeps its remaining duration. If the exchange gives you all three colours, resolve Triple Up immediately. Only you can form Triple Up.
 
-*Requires: Primary Heritage: Samsara*
+### Jashin Worshipper — Blood Covenant
+{:#jashin-worshipper-creation-unique}
 
-*Switch Samsara modes as a Speed 2 Action. For 20 IC after switching, retain half of the numerical bonuses from the previous mode while gaining the new mode's normal benefits. Creation HP and Destruction damage bonuses do not stack with themselves. Use one non-ultimate numerical benefit of the opposite mode for a single Action without switching.*
+*Requires: Primary Heritage: [Jashin Worshipper]({{ '/rules/clans/#jashin-worshipper' | relative_url }})*
 
-### Jinrō — Leashed Hunger
-{:#jinro-leashed-hunger}
+When you use Invocation, you may invite one willing ally within earshot to swear the Offering with you. Either of you can collect the Offering’s blood with Sacramental Blood. If you are standing inside your Consecrated Circle when your partner draws it, you may receive the fresh sample in your own hand. You share the usual collection limit.
 
-*Requires: Primary Heritage: Jinrō*
+While your Blood Rite Link is active, your partner may perform a sacrifice in your place as a Speed 5 Utility Action. They choose how much HP to lose, up to 10% of their maximum HP, rounded down. The loss cannot be reduced. Resolve it once through your link under its normal damage cap and DR. It grants neither of you Devotion. The covenant ends when you change Offerings or either of you withdraws.
 
-*Increase maximum Hunger to 8\. Spend 1 Hunger to ignore one Bloodlust or urge restriction for the current Action and gain \+3 on a Resistance or Genjutsu Defense against rage, appetite, or forced aggression involved in that Action. At Hunger 5+, Beast Form Physical Attacks gain \+2 Accuracy and \+15% Final Damage. Once per combat when you would be forced into uncontrolled aggression, gain 2 Hunger instead and remain self-directed until the end of your next Action.*
+### Jinrō — Packbreaker
+{:#jinro-creation-unique}
 
-### Jashin Worshipper — Ritual Scar
-{:#jashin-worshipper-ritual-scar}
+*Requires: Primary Heritage: [Jinrō]({{ '/rules/clans/#jinro' | relative_url }})*
 
-*Requires: Primary Heritage: Jashin Worshipper*
+When you have Control and your Bite hits the creature you are Grappling, you may give up the Bite’s damage to drag it with you. Move up to the distance you would cover with a Move of Speed (5 + your current Control). Both of you must finish on supporting ground. You keep your grip and gain the usual Control on a full hit. The drag deals no Bite damage and cannot trigger Hunger or Wounds from damage.
 
-*Self-inflicted HP damage paid to fuel Jashin techniques is reduced by 50%, minimum 1, but counts at its original value for effects that measure the sacrifice. After willingly paying HP for a Jashin effect, your next Jashin Attack before the end of your next Action gains \+2 Accuracy and \+10% Final Damage. The first time each combat you willingly reduce yourself below half HP, gain 5 AP.*
+At the end of the drag, you may give up all your Control and release the Grapple to throw your victim a further 2 yards per point of Control spent. This is forced movement. The victim lands Prone.
 
-### Aburame — Queen-Bred Colony
-{:#aburame-queen-bred-colony}
+### Kamizuru — Hive Memory
+{:#kamizuru-creation-unique}
 
-*Requires: Primary Heritage: Aburame*
+*Requires: Primary Heritage: [Kamizuru]({{ '/rules/clans/#kamizuru' | relative_url }})*
 
-*Increase Kikaichū Swarm maximum HP by CHA × 4\. When you place a female insect, restore CHA × 2 Swarm HP and move the Swarm up to CHA/15 yards at Speed 0\. Once per battle when the Swarm would fall to 0 HP, it remains at CHA HP instead; this does not protect it from an effect that explicitly annihilates the colony.*
+When your bees damage a creature or Honey Mire Immobilizes it, you may leave bees on it. The creature may brush them off as a Speed 4 Utility Action once free of your Honey Mire. While the bees remain, you may Search for it through the Hive using Survival +5. On success, you may direct your bee techniques at it within their normal Range through an open path, even if you’ve lost sight of it.
 
-### Aburame — Silent Host
-{:#aburame-silent-host}
+### Namikaze — Flying Thunder Formula: Marking Throw
+{:#namikaze-creation-unique}
 
-*Requires: Primary Heritage: Aburame*
+*Requires: Primary Heritage: [Namikaze]({{ '/rules/clans/#namikaze' | relative_url }})*
 
-*Kikaichū used for scouting gain \+5 Stealth and Awareness and may Search from their own position using your Awareness. Clan Ninjutsu originating from a Swarm in Stealth do not reveal your body unless the technique requires your visible position. Hostile Clan Jutsu originating from a Swarm in Stealth gain \+3 Accuracy.*
+Link Technique Mark to a Basic Attack with one thrown kunai (+5 Chakra, +3 Speed). A hit marks the creature, even if it pulls the blade free. On a miss, the defender places the blade on a surface within 1 yard of where they defended. You may mark that surface if one is available. Calculate damage with the throw’s original Speed and half your PDB. The throw cannot Wound. Apply normal mark concealment and Upkeep. Pay for any subsequent jump separately.
 
-### Akimichi — Heavyweight Prodigy
-{:#akimichi-heavyweight-prodigy}
+### Nara — Borrowed Shadow
+{:#nara-creation-unique}
 
-*Requires: Primary Heritage: Akimichi*
+*Requires: Primary Heritage: [Nara]({{ '/rules/clans/#nara' | relative_url }})*
 
-*While Baika or Cho Baika is active, every full 5 points of X grants \+5% Final Damage to melee Taijutsu and \+1 yard Reach, maximum \+25% and \+5 yards. Reduce forced movement against you by X/2 yards. After moving at least 5 yards in one direction, your next Akimichi melee Attack gains \+2 Accuracy, \-3 final Speed, and Knockback \+2.*
+When you declare Shadow Imitation, choose a willing ally you can see within its Range. Your shadow may extend from theirs to one target you both see. Measure the usual surface path and casting Range from the ally. Roll your own attack, pay the costs and direct the victim normally. While the bind lasts, measure its breaking distance from the ally. Moving the ally changes the path but does not make the victim copy their movements.
 
-### Akimichi — Pill-Hardened
-{:#akimichi-pill-hardened}
+### Samsara — The Life I Left Behind
+{:#samsara-creation-unique}
 
-*Requires: Primary Heritage: Akimichi*
+*Requires: Primary Heritage: [Samsara]({{ '/rules/clans/#samsara' | relative_url }})*
 
-*Reduce Fatigue and Poison caused by Three-Coloured Pill drawbacks by 2, minimum 0\. The first Pill you consume each mission is Speed 0\. Once per Pill colour after its benefit ends, recover CP equal to RES/5, minimum 2\. This cannot reduce a drawback or cost explicitly marked as unreducible.*
+During hunt preparation, choose one non-Heritage technique you know. Give it to one of your Past Life Echoes and write down who you were when you learned it. In its place, prepare one non-Heritage technique of the same discipline, of equal or lower rank and XP cost, for which you meet all prerequisites.
 
-### Hyūga — Pure Byakugan
-{:#hyuga-pure-byakugan}
+With Samsara Eye closed or a different Echo active, you know the original technique. While the chosen Echo is active, you know the prepared technique instead. You may switch Echoes normally. You must remain in the right Echo to finish a cast or pay its Upkeep. Neither version grants permanent purchases or refreshes limited uses. Choose a new pair during a Week’s Rest.
 
-*Requires: Primary Heritage: Hyūga*
+### Silverhand — Encore
+{:#silverhand-creation-unique}
 
-*While Byakugan is active, double its visual range and gain \+3 Dodge against visible single-target Attacks. Ignore 3 points of penalties caused by smoke, darkness, distance, or partial visual obstruction when Byakugan can plausibly see through or around the interference. When a creature within Byakugan range becomes Hidden, make the reactive Search at Speed 0 with \+4.*
+*Requires: Primary Heritage: [Silverhand]({{ '/rules/clans/#silverhand' | relative_url }})*
 
-### Hyūga — Gentle Fist Prodigy
-{:#hyuga-gentle-fist-prodigy}
+Whenever an ally within earshot finishes an action that triggers your Rocker Soul, or you take damage that triggers Violence, you may hold the benefit as an Encore. Write down the triggering ally for Melody or the attacker for Violence. You can hold one Encore. The next trigger makes you choose whether to keep the old one or take the new one.
 
-*Requires: Primary Heritage: Hyūga*
+When you next complete a Silverhand jutsu this battle, release the Encore. With Melody, divide the stored AP from that trigger between willing allies who can hear the performance, including yourself. With Violence, choose one willing hunter who can hear you. They may immediately make a Basic Melee Attack against the recorded attacker as an Interrupt if it is within Reach, paying its full costs and Speed. That attack uses the stored Violence benefit. Taking an Encore spends the original trigger, and an Encore cannot start another.
 
-*Gentle Fist hits apply \+2 additional Sealed Tenketsu. Against Sealed Tenketsu 4+, Gentle Fist gains \+2 Accuracy. Against Sealed Tenketsu 6+, it also counts as \+15% higher for Wounding and costs 2 less Chakra, minimum 1\.*
+### Vanguard Corps — Second Draw
+{:#vanguard-corps-creation-unique}
 
-### Inuzuka — Twin-Born Bond
-{:#inuzuka-twin-born-bond}
+*Requires: Primary Heritage: [Vanguard Corps]({{ '/rules/clans/#vanguard-corps' | relative_url }})*
 
-*Requires: Primary Heritage: Inuzuka*
+You begin with two Vanguard Arms bound to the same arsenal seal. Build each under the normal starting Arm rules and choose a qualifying Hunting Discipline for each. Draw either at the start of a scene. The other stays sealed. Only the drawn Arm and its Discipline are active.
 
-*Begin combat with a shared 6 AP Bond pool. Only you or your Ninken may spend Bond AP, and only on Ninken command costs or paired Clan Jutsu. Ninken commands cost 2 fewer AP, minimum 0\. When you and your Ninken both damage the same creature before your next Action, the second hit gains \+2 Accuracy and \+15% Final Damage.*
+Whenever you gain a Hunter’s Opening, you may seal the Arm in your hands and draw the other at Speed 0. The Opening carries over. You can spend it normally on your next Melee Weapon Attack against that enemy, using the new Arm and its Discipline. You must be able to wield the new Arm when you draw it.
 
-### Inuzuka — Alpha Scent
-{:#inuzuka-alpha-scent}
+Each Arm keeps its own Durability and receives its own Corps Refit. Changing Disciplines clears stored resources as usual. Drawing an Arm never repairs it, reloads it or repeats a start-of-scene benefit. If you know Adaptive Arsenal, its once-per-scene Speed 5 switch can also draw the other Arm without an Opening.
 
-*Requires: Primary Heritage: Inuzuka*
+### Yamanaka — Mind the Body
+{:#yamanaka-creation-unique}
 
-*You and your Ninken gain \+6 Awareness and Survival to track by scent. A creature either of you has smelled during the current scene cannot become Hidden from both of you through mundane Stealth within AGI × 5 yards unless its scent is specifically masked.*
+*Requires: Primary Heritage: [Yamanaka]({{ '/rules/clans/#yamanaka' | relative_url }})*
 
-*Mark Scent — Speed 2: mark a creature within 3 yards that either of you can smell. For 20 IC, you and your Ninken gain \+2 Accuracy and \+20% Movement when moving directly toward it.*
+Whenever your Mind Body Switch succeeds, you may leave one willing member of your Mind Network in charge of your own body. They decide whether to accept when you declare the technique. Until you return, they may spend their own Move actions to move your body instead of theirs and may use their own IC to Dodge an attack against it. Use your body’s movement and Dodge modifiers. A single Dodge defends one body.
 
-### Senju — Deep Roots
-{:#senju-deep-roots}
+The caretaker stays conscious in their own body and chooses which body acts each time. They cannot use your jutsu, spend your resources, speak for you or make your body attack. Severing the Mind Network ends their control immediately. All consequences of the enemy breaking Mind Body Switch still apply.
 
-*Requires: Primary Heritage: Senju*
+### Aburame — Field Colony
+{:#aburame-creation-unique}
 
-*Your Mokuton terrain and created objects gain \+50% HP and \+10 DR. When a hostile creature moves at least 3 yards through Mokuton terrain you created, increase its Immobilization by 2 after the movement resolves.*
+*Requires: Primary Heritage: [Aburame]({{ '/rules/clans/#aburame' | relative_url }})*
 
-*Root Surge — Speed 3 Interrupt: when a hostile creature enters or begins an Action inside your Mokuton terrain, move it up to 3 yards within that terrain or apply Immobilization 2\. This cannot move it outside the Mokuton area.*
+Whenever you touch a willing creature, you may leave a field colony in their clothes as a Speed 4 Utility Action. You can maintain one field colony within Living Colony’s normal working range. While it remains there, your insects can examine the carrier, perform Stabilise or administer a dose you left with them. Use your Medicine and IC. Supply the normal First Aid Kit or spend active Swarm HP equal to Stabilise’s final Speed, leaving at least 1 HP.
 
-### Senju — Senju Vitality
-{:#senju-senju-vitality}
+When the carrier enters your active Swarm, you may transfer the field colony and any unused dose to another willing creature inside it. Anyone who discovers the insects may brush them off as a Speed 4 Utility Action. The medicine stays with the insects.
 
-*Requires: Primary Heritage: Senju*
+### Akimichi — Wrecking Ball
+{:#akimichi-creation-unique}
 
-*Increase maximum Vitality by RES × 2 and maximum HP by RES. Gain \+2 on Stamina and Chakra Exhaustion rolls. When you take the Rest action while touching Mokuton you created, recover an additional RES × 2 Vitality and reduce Stun by 3\.*
+*Requires: Primary Heritage: [Akimichi]({{ '/rules/clans/#akimichi' | relative_url }})*
 
-### Uzumaki — Adamantine Soul
-{:#uzumaki-adamantine-soul}
+While Baika is active, whenever Mass Is Momentum makes a target choose Brace or Yield, you may follow a target that Yields for the distance it actually moves. You finish within Reach and stop at the same obstacles. The movement costs no additional IC and cannot itself trigger Mass Is Momentum.
 
-*Requires: Primary Heritage: Uzumaki*
+If the target Braces instead, you may give up the increased Wounding to lift one willing adjacent ally of smaller size and launch them past it. Place the ally on clear ground within your enlarged melee Reach. They must be free to move. Resolve your attack’s ordinary damage. The defender chooses whether to give ground, but you decide what to do with the space.
 
-*Adamantine Sealing Chains gain \+3 on Grapple, Restrain, and sealing rolls and \+50% effective durability for barriers and defensive uses. Successful restraints with your Adamantine Sealing Chains increase Immobilization by 2 after resolving. Reduce final Speed of Chain and Fūinjutsu Actions against a creature currently restrained by your Chains by 2\.*
+### Ballistic Corps — Covering Fire
+{:#ballistic-corps-creation-unique}
 
-### Uzumaki — Red-Haired Vitality
-{:#uzumaki-red-haired-vitality}
+*Requires: Primary Heritage: [Ballistic Corps]({{ '/rules/clans/#ballistic-corps' | relative_url }})*
 
-*Requires: Primary Heritage: Uzumaki*
+Whenever you Reload your Hunter Arm, you may reserve one loaded round for a covering shot. Choose a visible creature within the normal Range of a Basic Ballistic Attack and declare whether you are covering its approach or its retreat. If it willingly finishes movement closer to you on an approach, or farther away on a retreat, you may spend the round to make that attack as an Interrupt. Use its normal Accuracy, Speed, costs, Range and cover from the creature’s new position.
 
-*Increase maximum HP by CHA × 2 and maximum Vitality by RES. Gain \+2 on Chakra Exhaustion rolls. Once per combat when a Chakra Exhaustion failure would increase Fatigue, spend HP equal to CHA/2 to reduce that Fatigue increase by 1 and Chakra Exhaustion penalty increase by 1\. The first time each battle you fall below half HP without being incapacitated, recover CHA HP.*
+Until you fire or stand down, that round is unavailable for any other shot. Changing magazines, losing sight of the creature or voluntarily moving ends your watch and releases the round. A covering shot grants no Loaded for the Hunt choice. A gunner who wants to move can stand down freely.
 
-### Kazekage Clan / Jiton — Iron Sand Heir
-{:#kazekage-clan-jiton-iron-sand-heir}
+### Futton — Pressure Cooker
+{:#futton-creation-unique}
 
-*Requires: Primary Heritage: Kazekage Clan / Jiton*
+*Requires: Primary Heritage: [Futton]({{ '/rules/clans/#futton' | relative_url }})*
 
-*Increase Prepared Sand Reserve by 20 \+ CHA gallons. Drawing up to half your Reserve is Speed 0\. When Sand successfully Parries an Attack, retain all material and gain \+3 Accuracy on your next Jiton Attack against that attacker. Once per battle, if at least 5 gallons of prepared Sand are within 3 yards when an Attack is declared against you, spend 3 AP to attempt a Sand Parry even if you had not prepared one.*
+When you Link Critical Pressure to a declaration, you may vent only part of the engine. Choose how much Steam to release, at least 1, and use that number as X. Pay Critical Pressure’s full Speed increase and keep the remaining Steam.
 
-### Kazekage Clan / Jiton — Polarity Savant
-{:#kazekage-clan-jiton-polarity-savant}
+After the action resolves, you may spend 1 of the Steam you kept to switch Boil Modes immediately. A hunter in Pressure Mode can use a short burst of Propulsion to get into the room and arrive in Corrosion Mode with Steam still in reserve. Steam gained from that action is available normally afterward, but cannot pay for this switch.
 
-*Requires: Primary Heritage: Kazekage Clan / Jiton*
+### Hōzuki — Undertow
+{:#hozuki-creation-unique}
 
-*Increase the maximum Magnetize severity of effects you apply to 5\. Opposite charges at combined severity 4+ grant both Magnetic Pressure benefits instead of one: \+3 forced movement and \+10% Wounding. At combined severity 6+, improve those benefits to \+5 forced movement and \+15% Wounding. After charged creatures or objects interact, shift 1 severity of one charge you applied to another legal target within 5 yards.*
+*Requires: Primary Heritage: [Hōzuki]({{ '/rules/clans/#hozuki' | relative_url }})*
 
-### Shakuton — Sun-Blooded
-{:#shakuton-sun-blooded}
+Whenever True Hydrification lets you flow after a hit, you may spend the gallon to leave a puddle where you started. The next time you flow this scene, you may return to that puddle through connected battlefield water instead of taking the usual movement. The water path must be clear and no longer than your remaining Water Reserve in yards, measured before paying for that flow.
 
-*Requires: Primary Heritage: Shakuton*
+As a Speed 4 Utility Action, you may pour up to 5 gallons from your reserve to lay a continuous trail on the ground, 1 yard per gallon. An enemy can break the route by removing the water from any stretch. You may keep one return puddle at a time. Returning consumes it. Raiton and attacks that do not trigger True Hydrification still cannot start a flow.
 
-*You are immune to environmental heat created by your own Shakuton. Increase maximum Scorch Orbs by 2 and begin combat with two additional Orbs. When spending an Orb, gain \+3 on the associated Chakra Exhaustion roll and reduce that Action's final Speed by 1\. Once per combat when you would reach 0 Orbs, regain 1 Orb after the current Action resolves.*
+### Hyūga — Pale Fist Imitation
+{:#hyuga-creation-unique}
 
-### Shakuton — Desert Executioner
-{:#shakuton-desert-executioner}
+*Requires: Primary Heritage: [Hyūga]({{ '/rules/clans/#hyuga' | relative_url }})*
 
-*Requires: Primary Heritage: Shakuton*
+While Byakugan is active, use Chakra Control in place of Medicine when you diagnose or Stabilise a living creature you touch. After you successfully Stabilise them, you may reopen as many Sealed Tenketsu as one full Gentle Fist hit would close. Pay the normal Speed and consume the kit.
 
-*Against Dehydration 3+, damaging Shakuton gains \+2 Accuracy and counts as \+20% higher for determining Wounds instead of the lineage's normal \+10%. When you Wound a creature at Dehydration 3+, increase its Dehydration by 1 after the Wound resolves. Against Dehydration 5+, damaging Shakuton ignores 10 DR and treats Armor Absorption as 10% lower.*
+Whenever you would apply Sealed Tenketsu with Gentle Fist, you may instead close the flow around one Bleeding Wound you can reach on a willing patient. Pay for the strike normally and deal no damage. Its Bleed stops dealing damage while those points remain closed, but the patient takes the full Sealed Tenketsu severity. Proper treatment ends the Bleed normally. Reopening the points early allows the untreated Bleed to resume.
 
-### Yōton — Volcanic Body
-{:#yoton-volcanic-body}
+Finally, whenever you would apply Sealed Tenketsu with a Taijutsu or attack using the Gentle Fist, you may instead apply that many ranks of Bleed + 1. Your Unarmed damage can be either Energy, Blunt or Slashing while using Jyuken, or Hyuga Clan Jutsu.
 
-*Requires: Primary Heritage: Yōton*
+### Inuzuka — Pack Pursuit
+{:#inuzuka-creation-unique}
 
-*Gain 3 additional ranks of Heat Resistance at no XP cost. While Lava Armour or another self-coating Yōton effect is active, gain \+8 DR and reduce forced movement against you by 4 yards. A creature that damages you with an adjacent unarmed or melee Physical Attack takes Yōton damage equal to CHA/5 after its Attack resolves.*
+*Requires: Primary Heritage: [Inuzuka]({{ '/rules/clans/#inuzuka' | relative_url }})*
 
-### Yōton — Expression Prodigy
-{:#yoton-expression-prodigy}
+A creature found by your joint Search or marked by your Ninken’s Dynamic Marking becomes your quarry. For a joint Search, one partner Searches normally and signals a successful finding to the other within sight or earshot. Once per 10 IC, after the quarry voluntarily moves, either partner who saw it move may follow up to half the distance as a Speed 3 Movement Interrupt. End closer along a legal path. Pay the normal command cost if the Ninken follows. Choose one quarry at a time. Losing its trail ends the pursuit.
 
-*Requires: Primary Heritage: Yōton*
+### Jūgo's Bloodline — Moult
+{:#jugo-s-bloodline-creation-unique}
 
-*Choose the Volcanic Expression selected by your Heritage.*
+*Requires: Primary Heritage: [Jūgo's Bloodline]({{ '/rules/clans/#jugo-s-bloodline' | relative_url }})*
 
-*Magma: \+15% Wounding against targets in your Magma.*
+Whenever a hostile action triggers Adaptive Mutation or successfully Grapples one of your mutated regions, you may shed the affected region’s ordinary mutation before you reshape it. Leave the shed part in your space and free its assigned Mutation Ranks. If a physical Grapple or restraint held you solely by that region, it keeps the shed part. Other holds and effects still apply. If Adaptive Mutation triggered, resolve its usual one-region Shape Change. A Grab alone only lets you shed the region. You may shed once per 10 IC.
 
-*Quicklime: each application gains \+2 Immobilization, and breaking free from your Quicklime costs \+2 final Speed.*
+Once during the scene, you may touch one of your shed parts and use Shape Change to grow its former mutation on a matching region. Reassign your own available ranks as usual. If it was a primed Combat Morph, it returns primed. Shed parts have no passive benefits of their own and decay at scene end.
 
-*Rubber: defensive barriers gain \+20% effectiveness and forced movement gains \+3 yards; you may redirect that forced movement by up to 90 degrees.*
+### Kazekage Clan / Jiton — Magnetic Crossfire
+{:#kazekage-clan-jiton-creation-unique}
 
-### Hōzuki — Living Water
-{:#hozuki-living-water}
+*Requires: Primary Heritage: [Kazekage Clan / Jiton]({{ '/rules/clans/#kazekage-clan-jiton' | relative_url }})*
 
-*Requires: Primary Heritage: Hōzuki*
+Whenever you disarm a creature of a metal weapon with Electromagnetic Dominance, or retrieve an unattended metal weapon with it, you may suspend one such weapon inside your controlled sand instead of bringing it to hand. Keep up to two suspended weapons. Their owners can take them back by picking them up normally if they reach the sand.
 
-*Suika no Jutsu reduces ordinary non-Energy Physical damage to 10% after defenses instead of 20%. While hydrated, gain \+2 Dodge against non-Raiton Physical Attacks and may escape ordinary Grapples, restraints, bars, or gaps that liquid could pass through as Speed 3\. Raiton retains all normal hard-counter effects.*
+When you declare a Basic Thrown Weapon Attack, you may launch one suspended weapon from its actual position if you can see it. You must be able to throw that weapon normally. Use its Range, your Accuracy, and the usual Speed and costs. If the target carries a Magnetize charge, choose the weapon’s charge as Positive 1 or Negative 1 before rolling and apply the normal polarity rules. The weapon leaves the sand when fired.
 
-### Hōzuki — Water Gunner
-{:#hozuki-water-gunner}
+### Narukami — Ground Wire
+{:#narukami-creation-unique}
 
-*Requires: Primary Heritage: Hōzuki*
+*Requires: Primary Heritage: [Narukami]({{ '/rules/clans/#narukami' | relative_url }})*
 
-*Hōzuki projectile and Water Gun-style Attacks, ignore 15 DR, and increase maximum Range by 25%. After using internal Water Reserve for an Attack, recover 3 gallons. When a Water Gun-style Attack fully hits, ricochet or split the shot toward a second legal target within 10 yards at \-2 Accuracy for 50% Final Damage without paying the technique's Action Speed again.*
+When a damaging hit from your Kokuraiton would grant an Arc, you may spend the jump to take the hound’s place. Your Black Lightning Hound must be visible and within Arc range of the creature struck, with a clear path for the bolt between them. You and the hound exchange spaces and the chain ends. You must be within normal hound control distance of each other. Both must be free to move and both spaces legal. The hound releases anything it holds before the swap and must finish within its control distance.
 
-### Yuki — Mirror-Born
-{:#yuki-mirror-born}
+### Senju — Graftwalker
+{:#senju-creation-unique}
 
-*Requires: Primary Heritage: Yuki*
+*Requires: Primary Heritage: [Senju]({{ '/rules/clans/#senju' | relative_url }})*
 
-*While at least two Demonic Ice Mirrors are active, gain \+3 Dodge and \+2 Accuracy with Hyōton and Senbon. Moving from one piece of created Ice or Mirror to another within your normal Living Ice movement allowance does not increase IC. After doing so, your next Hyōton Attack gains \-3 final Speed and \+25% Range.*
+When you Move while touching a wall, dome or tree you created with Mokuton, you may pass through its wood and emerge anywhere on the same continuous structure that you can reach with that Move. Measure the full distance through the wood. You may take one willing creature touching you at half movement. When travelling together, both of you must emerge into open space before the action ends. Separate roots or trees need a physical connection to count.
 
-### Yuki — Winter Child
-{:#yuki-winter-child}
+When travelling alone, you may end your Move inside the wood and Hide using the normal Stealth rules. You cannot attack or perform handseals while concealed this way. If that section is destroyed, you lose Stealth and emerge in the nearest open space.
 
-*Requires: Primary Heritage: Yuki*
+### Shakuton — Satellite Sun
+{:#shakuton-creation-unique}
 
-*Hyōton Immobilization you apply to a creature increases by 1, to the normal maximum, and your created Ice gains \+25% HP. When a creature reaches Immobilization 5+ from your Ice, your next Hyōton against it gains \+3 Accuracy and \-2 final Speed. Against Immobilization 7+, damaging Hyōton counts as \+10% higher for Wounding.*
+*Requires: Primary Heritage: [Shakuton]({{ '/rules/clans/#shakuton' | relative_url }})*
 
-### Futton — Pressure Prodigy
-{:#futton-pressure-prodigy}
+As a Speed 4 Utility Action, station one of your Scorch Orbs at a visible point within 10 yards or give it to a willing ally there. When you declare a single-target Shakuton Projectile, you may spend that orb to fire from its position. You must see the target, and the shot needs a clear path and normal Range from the orb. A bearer may spend it first on Heat Shield. Only one orb can be stationed at a time and it counts toward your cap.
 
-*Requires: Primary Heritage: Futton*
+Whenever you would gain a Scorch Orb at your cap, you may instead move your stationed Orb up to 10 yards to a visible point along a clear path, or pass it to a willing creature within that distance.
 
-*Begin combat with 3 additional Steam and increase maximum Steam by 3\. When you spend 3+ Steam on one declaration, regain 1 Steam after it resolves and gain \+2 Accuracy or \+2 on the Chakra Exhaustion roll for that declaration. Spend up to 2 Steam as though each point were 1 AP on an Futton Action or Defensive Interrupt.*
+### Uzumaki — Chain of Custody
+{:#uzumaki-creation-unique}
 
-### Futton — Acid Breath
-{:#futton-acid-breath}
+*Requires: Primary Heritage: [Uzumaki]({{ '/rules/clans/#uzumaki' | relative_url }})*
 
-*Requires: Primary Heritage: Futton*
+Whenever you Restrain a creature with your Bonded Chain, you may fasten the free end to solid terrain within Chain Range as a Speed 4 Utility Action. Record the length of chain between captive and anchor. The captive may move within that length as far as the existing restraint permits and escapes under its usual rules. A successful Escape, destruction of the anchor or your release ends the hold.
 
-*While in Corrosion Mode, damaging Futton ignores an additional 20% Armor Absorption and deals \+50% damage to created barriers and equipment. After Futton damages Armor, reduce its Absorption by another 10% for 20 IC; repeated applications refresh the duration instead of stacking. When Corrosion destroys a barrier, Armor piece, or significant equipment, gain 1 Steam.*
+While anchored, that chain remains committed to the restraint. It gains Tension normally when the captive attempts to Escape or spends Chakra. While touching the chain, you may spend 1 Tension as a Speed 4 Utility Action to reel up to 5 yards of chain toward the anchor along a clear path. You may step away and leave the captive tethered, but cannot spend Tension or control the chain remotely.
 
-### Jūgo's Bloodline — Mutation Savant
-{:#jugo-s-bloodline-mutation-savant}
+### Yōton — Faultworks
+{:#yoton-creation-unique}
 
-*Requires: Primary Heritage: Jūgo's Bloodline*
+*Requires: Primary Heritage: [Yōton]({{ '/rules/clans/#yoton' | relative_url }})*
 
-*Gain two additional Shape Change ranks at no XP cost. You may change two different body regions with one Shape Change Action, and changing one region is Speed 2\. The first Action after changing form that materially uses the new anatomy gains \+3 Accuracy or \+3 on its relevant Defensive roll, and \-2 final Speed.*
+When a Yōton Area resolves, you may shape a continuous strip 1 yard wide inside it into safe footing for the rest of the scene. The strip is spared that casting’s damage and terrain effects. Magma cools into a stone causeway. Quicklime sets into steps that climb up to 3 yards. Rubber forms a springboard that lets a creature taking a Move launch up to 3 yards across or upward as part of its normal movement. Anyone may use the route. A new strip replaces the last.
 
-### Jūgo's Bloodline — Calm Sage Blood
-{:#jugo-s-bloodline-calm-sage-blood}
+### Yuki — Through the Looking Glass
+{:#yuki-creation-unique}
 
-*Requires: Primary Heritage: Jūgo's Bloodline*
+*Requires: Primary Heritage: [Yuki]({{ '/rules/clans/#yuki' | relative_url }})*
 
-*Increase maximum Sage Charges by 3\. When Senninka would force Bloodlust because you reached 0 WP, spend 2 SC instead to remain fully self-directed for 20 IC. When you gain SC, restore RES Vitality and reduce Stun by 1\. Once per battle when you would lose control while you still have SC, spend all remaining SC to remain self-directed until the end of your next Action.*
+Whenever you enter one of your Demonic Ice Mirrors, you may pull one willing creature touching you through to another mirror, or send them through while you remain at the entrance. Pay the usual movement, use a clear landing beside the exit, and respect all restrictions on moving either creature.
 
-### Karashi (Puppets) — Master Strings
-{:#karashi-puppets-master-strings}
+Additionally, when you take Observe from your mirrors, choose two mirrors you can use and describe the view through one appearing on the face of the other. Until you next Move or the connection breaks, anyone looking into that glass can see what the first mirror sees. You may lead a partner to the entrance by sight, show them the landing, then send them through. The image grants no attack origin. In a mirror cage, choose two points on its boundary.
 
-*Requires: Primary Heritage: Karashi (Puppets)*
+### Karashi (Puppets) — Matryoshka
+{:#karashi-puppets-creation-unique}
 
-*Once per IC, after your Primary fully hits or successfully defends, you may exchange it with an Active Support within legal Frame Range without increasing your IC. Your new Primary's next Puppet Action gains \-2 Final Speed, to its normal minimum, provided it is a different action from the one that triggered the exchange.*
+*Requires: Primary Heritage: [Karashi (Puppets)]({{ '/rules/clans/#karashi-puppets' | relative_url }})*
 
-*While using Concentrated Control instead, you may Strain one Heavy Thread to activate one compatible Routine your Primary knows for its next Action. This does not let the Routine exceed its normal maximum.*
+During hunt preparation, fit one Small puppet from your Collection inside a larger puppet. Both must be frames you actually own. The inner puppet starts Inactive, occupies no Thread Limit while packed, and cannot contribute Routines, equipment or actions from inside the shell.
 
-### Karashi (Puppets) — Hidden Arsenal
-{:#karashi-puppets-hidden-arsenal}
+Whenever the outer puppet is your Primary, you may split its shell as a Speed 3 Puppet Action. Place the inner frame in an open space beside it and make it your Primary. The outer frame becomes Inactive. If a hostile attack Disabled the outer Primary, you may open it immediately after that attack resolves at Speed 0 instead. The inner frame must be intact, within its own Frame Range and legal under your Thread Limit. Each frame keeps its own HP, equipment and Malfunctions. Once opened, the pair must be repacked during hunt preparation.
 
-*Requires: Primary Heritage: Karashi (Puppets)*
+### Bakuton — Backblast
+{:#bakuton-creation-unique}
 
-*During construction, designate two installed Weapon Mounts, Mechanisms or compatible Attachments as concealed systems. The first Attack made by each concealed weapon or Mechanism after its reveal gains \+3 Accuracy and \-2 Final Speed. Once per battle, when your Primary fully defends an Attack, you may immediately reveal and activate one unspent concealed defensive Attachment as a Speed 0 Interrupt, paying all its normal resource costs. This attack uses its base speed for its damage calculations, and is considered a surprise attack.*
+*Requires: Primary Heritage: [Bakuton]({{ '/rules/clans/#bakuton' | relative_url }})*
 
-### Uchiha — Mirror-Eyed Prodigy
-{:#uchiha-mirror-eyed-prodigy}
+Whenever you use Blast Step, you may bank the Recoil in a Detonation Mark on the surface beneath you instead of moving. Mark the spot openly. You may keep one Backblast mark and it counts against your normal mark limit. It deals no damage. Anyone who identifies it may remove it under the normal Detonation Mark rules.
 
-*Requires: Primary Heritage: Uchiha*
+Whenever you or a willing ally steps on that mark, you may detonate it for the usual 5 Chakra to launch that creature the full distance of your Blast Step in a direction they choose. The traveller must be free to move. You paid the Recoil when you planted it. Once the mark fires it is spent. You may still use an ordinary Blast Step when you need to move immediately.
 
-*While Sharingan is active, increase maximum Reads on a creature by 2\. After gaining a Read, choose \+2 Accuracy on your next Attack against that creature, \+2 on your next Defensive roll against it, or \-2 final Speed on your next Observe or copied technique involving it. At 3+ Reads, a successful Defense against that creature restores 1 Read if you spent any during that exchange.*
+### Haibara — Half-Life
+{:#haibara-creation-unique}
 
-### Uchiha — Flameheart
-{:#uchiha-flameheart}
+*Requires: Primary Heritage: [Haibara]({{ '/rules/clans/#haibara' | relative_url }})*
 
-*Requires: Primary Heritage: Uchiha*
+Whenever you would add Exposure to a living target, you may leave those ranks dormant. Record that hit’s Impact and ranks beside the target. Deal the opening Impact normally. A dormant dose has no pulses, grants no Burn checks and never adds its damage to another chain while dormant. You can keep one dormant dose at a time. Replacing it or ending the scene clears it.
 
-*Improve the Chakra cost reduction from Uchiha Fire Doctrine by 1 per Sharingan Stage. At Stage 3, damaging Katon gains \+10% Final Damage. When Katon fully hits a creature with at least 2 Reads, increase Ignite or Burn by 2\. When a creature with 3+ Reads Dodges one of your Katon projectiles or lines, bend or redirect the effect by up to 45 degrees if its geometry allows it; this cannot hit the same creature twice.*
+When the bearer declares Rest, or when you hit them again with Hōshaton, you may wake the dose. Add its recorded ranks and Impact to their Exposure once, before resolving the trigger. A Rest then brings the next pulse forward normally. You may also dismiss the dose freely. Whenever you apply the dose, the bearer knows they have it and which actions can wake it.
 
-### Bakuton — Blast-Rider
-{:#bakuton-blast-rider}
+### Kaguya — Bone Scabbard
+{:#kaguya-creation-unique}
 
-*Requires: Primary Heritage: Bakuton*
+*Requires: Primary Heritage: [Kaguya]({{ '/rules/clans/#kaguya' | relative_url }})*
 
-*Blast Step may move up to 10 yards and its Recoil may be redirected once by up to 180 degrees. Reduce Stun or self-inflicted forced movement caused by your own Bakuton by 2\. After Recoil or Blast Step moves you at least 5 yards, your next Bakuton melee Attack gains \+3 Accuracy, \+15% Final Damage, and \-2 final Speed. On a full hit, Recoil up to 3 yards without increasing IC.*
+Whenever you would gain a Skeletal Modification, you may choose the Modification you would have gained and grow it into a basic melee or thrown bone weapon you can wield instead. Record the Modification on the weapon. Use its ordinary weapon profile. While you wield it, it also counts as a bone weapon for your clan techniques. Anyone else can wield it as the ordinary weapon. It carries no crafted features or special materials.
 
-### Bakuton — Shaped-Charge Savant
-{:#bakuton-shaped-charge-savant}
+Whenever a Kaguya technique calls for you to expend Skeletal Modifications, you may break a bone weapon you are touching to pay its recorded Modification toward that cost. You lose the weapon as part of the declaration. Each weapon pays once, and only for the Modification recorded when you grew it. A weapon destroyed earlier or lost when the scene ends returns nothing.
 
-*Requires: Primary Heritage: Bakuton*
+### Uchiha — A Feint Within a Feint
+{:#uchiha-creation-unique}
 
-*Controlled Demolition: Shaped Charge deals another \+50% Final Damage to structures, terrain, created barriers, and unattended objects. Increase total Detonation Mark limit by 2\. Detonation Marks on one target may be detonated as part of declaring a Bakuton Attack against it, adding their damage after that Attack resolves. When two or more Marks detonate together, choose \+2 Accuracy for the triggering Attack, \+2 Knockback per Mark, or \+15% Wounding for the combined detonation.*
+*Requires: Primary Heritage: [Uchiha]({{ '/rules/clans/#uchiha' | relative_url }})*
 
-### Kaguya — War Skeleton
-{:#kaguya-war-skeleton}
+While Sharingan is active, whenever a creature you have Reads on declares a Defense against your single-target attack, you may spend 1 Read before it rolls and predict its next defense. Name Dodge, Block or Parry and tell the defender what you are watching for.
 
-*Requires: Primary Heritage: Kaguya*
-
-*Begin each combat with 3 additional Skeletal Modifications beyond Battle-Born Skeleton's normal amount. When you suffer a Wound, gain one additional Modification beyond the lineage's normal Wound trigger and \+3 on your next Resistance or Defensive roll. While you have at least 3 Ossification ranks, gain another RES/10 DR. Once per battle when a Wound reduces you below half HP, immediately perform Skeletal Realignment after that Wound resolves, paying its normal Modification cost.*
-
-### Kaguya — Dance-Born
-{:#kaguya-dance-born}
-
-*Requires: Primary Heritage: Kaguya*
-
-*Kaguya Clan Jutsu with “Dance” in the technique's name cost 4 less Chakra or Stamina, minimum 1, and gain \+2 Accuracy. When a Dance expends 3+ Skeletal Modifications, regain one Modification of a different type and reduce final Speed of your next Dance by 3\.*
-
-*After a Dance fully hits or fully defends, immediately transition into a different known Kaguya Dance of final Speed 6 or less by paying its normal Chakra or Stamina. Instead of taking that Action's Speed now, add half its final Speed to your next non-Interrupt Action.*
+The next time that creature defends against a single-target attack from you this battle, reveal the prediction. If it chose the named defense, you may abandon your attack before either side rolls and immediately use a single-target Genjutsu you know against it, provided you meet its Range and requirements. Begin any handseals or Delay normally. Pay the Genjutsu’s full costs and IC in addition to the abandoned attack. The target defends against the Genjutsu normally. Either result clears the prediction. You can read one creature this way at a time, and replacing the prediction drops the old one.
 
 ## 1 Point Uniques
 {:#1-point-uniques}

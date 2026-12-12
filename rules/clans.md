@@ -31,6 +31,8 @@ Heritage Cost is paid from the 6 Unique Points granted at character creation. It
 # Clanless
 {:#clanless}
 
+**Clan Creation Unique** · [Dog-Eared Field Manual]({{ '/rules/uniques/#clanless-creation-unique' | relative_url }})
+
 **HERITAGE — SELF-MADE**
 
 Clanless Hunters come from families without a surviving bloodline or secret technique. Some are refugees or settlers; others have lost their ancestral teachings or chosen a different path. They build their skills through practice, shared instruction and experience in the Wastes.
@@ -68,6 +70,8 @@ You cannot use Dig Deep if advancing Fatigue would Incapacitate you.
 # Fūma
 {:#fuma}
 
+**Clan Creation Unique** · [Shinobi’s Armory]({{ '/rules/uniques/#fuma-creation-unique' | relative_url }})
+
 ***CANON CLAN***
 
 *Fūma descendants preserve a weapon tradition built around giant shuriken, wire and deceptive trajectories. Haven Ember employs them in ranged combat and pursuit.*
@@ -88,7 +92,7 @@ Whenever you would throw a Shuriken of any kind or size, or any shuriken-like ob
 ### Fūma Mastery
 {:#fuma-mastery}
 
-Your thrown weapons have no need for ranges. You can hit anything you can physically see, regardless of range. If used in combat, or to attack, the attack gets a \-1 to it’s ACC for every 3 yards outside the weapon’s normal range the target is.
+Increase the Range of all thrown weapons by 5% per full 500 XP earned. These increases are additive. You may throw up to 50 yards beyond that Range at −2 Accuracy per 5 yards or part thereof beyond it.
 
 ## Abilities
 {:#abilities-11}
@@ -157,6 +161,8 @@ After the Attack resolves, the weapon returns along the same path if that route 
 
 # Funato
 {:#funato}
+
+**Clan Creation Unique** · [Sea Dragon Wake]({{ '/rules/uniques/#funato-creation-unique' | relative_url }})
 
 ***CANON ANIME CLAN \- RARE***
 
@@ -228,6 +234,8 @@ Requires at least 20 gallons of water in the affected line. On a full hit, choos
 
 # Iburi
 {:#iburi}
+
+**Clan Creation Unique** · [Breath of Smoke]({{ '/rules/uniques/#iburi-creation-unique' | relative_url }})
 
 ***CANON ANIME CLAN \- RARE***
 
@@ -323,6 +331,8 @@ On failure, resolve the attack normally and Smoke Body remains subject to its us
 # Karatachi Family
 {:#karatachi-family}
 
+**Clan Creation Unique** · [Draw the Line]({{ '/rules/uniques/#karatachi-family-creation-unique' | relative_url }})
+
 ***CANON FAMILY***
 
 *Descendants of old Mist leadership, the Karatachi preserve a tradition of discipline and public service. Their family name grants no office in Haven Ember.*
@@ -371,6 +381,8 @@ Once per combat, after rolling one of the above rolls or a roll to avoid Abortin
 
 # Ouyoku
 {:#ouyoku}
+
+**Clan Creation Unique** · [Spotter]({{ '/rules/uniques/#ouyoku-creation-unique' | relative_url }})
 
 ***RARE LINEAGE \- SETTING ORIGINAL***
 
@@ -426,6 +438,8 @@ This movement cannot pass through barriers, creatures, or sealed space. If used 
 # Sarutobi
 {:#sarutobi}
 
+**Clan Creation Unique** · [Weapon Kata]({{ '/rules/uniques/#sarutobi-creation-unique' | relative_url }})
+
 *Sarutobi families preserve fire techniques, weapon training and generations of teaching. Their broad training serves Haven Ember’s patrols and instructors.*
 
 ## Passives
@@ -448,9 +462,9 @@ This movement cannot pass through barriers, creatures, or sealed space. If used 
 
 Rank 1: Choose Accuracy, Dodge, Parry, or Chakra Exhaustion. Gain \+1 to the chosen value, this increases by \+1 for each rank you gain in this ability.
 
-Rank 2: Gain Elemental Affinity: Jutsu. This special Affinity applies to all Ninjutsu, Genjutsu and Taijutsu, following the normal rules for Affinity. Your ranks in this Affinity are equal to your XP/200, with a Maximum of 10\. This does not grant Aptitudes you don’t normally have access to, even if you have Affinity for Lightning, you may not learn Lightning Jutsu without the appropriate Aptitude.
+Rank 2: Gain Elemental Affinity: Jutsu. This special Affinity applies to all Ninjutsu, Genjutsu and Taijutsu, following the normal rules for Affinity. Your ranks in this Affinity are equal to your XP/500, with a Maximum of 10. This does not grant Aptitudes you don’t normally have access to, even if you have Affinity for Lightning, you may not learn Lightning Jutsu without the appropriate Aptitude. Additionally, this special Affinity only applies half as much to the CE / STM bonuses that normal affinity would grant, but applies fully to the learning requirements based on normal Affinity rules.
 
-Rank 3: Using the **Mentor** downtime action, you can learn any Jutsu that you have witnessed, without the help of a teacher. This includes Jutsu that are limited to certain clans, and speciality jutsu that you would normally not apply for. For each rank above your normal limit this Jutsu is, increase it’s costs by 50% (including seal speed), and if that clan would require a special Clan feature that you don’t possess, such as a Sharingan, or a Kekkei Genkai that you don’t have, you also double any CE/STM penalties that Jutsu would give you.
+Rank 3: Using the Mentor downtime action, you can learn any Jutsu that you have witnessed, without the help of a teacher, up to 1 rank below your normal maximum. This includes Jutsu that are limited to certain clans, and speciality jutsu you would not normally qualify for. For each rank above your normal limit this Jutsu is, increase its costs by 50% (including seal speed), and if that clan would require a special Clan feature that you don’t possess, such as a Sharingan, or a Kekkei Genkai that you don’t have, you also double any CE/STM penalties that Jutsu would give you.
 
 ## Jutsu
 {:#jutsu-10}
@@ -501,6 +515,8 @@ You can detonate the cloud with any damaging Katon that touches it. When detonat
 
 # Shiin
 {:#shiin}
+
+**Clan Creation Unique** · [Borrowed Face]({{ '/rules/uniques/#shiin-creation-unique' | relative_url }})
 
 ***CANON ANIME CLAN \- OLD SOUND***
 
@@ -645,6 +661,8 @@ On a full hit, choose one specific event, face, place, or piece of information t
 # Yotsuki
 {:#yotsuki}
 
+**Clan Creation Unique** · [Cloud Escort]({{ '/rules/uniques/#yotsuki-creation-unique' | relative_url }})
+
 ***CANON CLAN***
 
 *The Yotsuki preserve the bodyguard training of the old Cloud. They specialise in physical conditioning and protecting their companions from incoming attacks.*
@@ -728,6 +746,8 @@ Reduce the Final Damage you take by NDB × 4, counting after all other reduction
 
 # Hokori
 {:#hokori}
+
+**Clan Creation Unique** · [Particle Style Savant]({{ '/rules/uniques/#hokori-creation-unique' | relative_url }})
 
 ***RARE LINEAGE \- DUST RELEASE***
 
@@ -868,6 +888,8 @@ If this attack wounds a limb, that limb is destroyed. If this attack inflicts a 
 # Hoshigaki
 {:#hoshigaki}
 
+**Clan Creation Unique** · [Blood in the Water]({{ '/rules/uniques/#hoshigaki-creation-unique' | relative_url }})
+
 ***CANON CLAN***
 
 *Hoshigaki descendants retain the shark-like physiology and water techniques of their Water Country ancestors. They serve in boarding crews, underwater recovery and aquatic hunts.*
@@ -941,6 +963,8 @@ While both you and a damaged target are inside, gain \+2 Accuracy against that t
 
 # Insect Glaive Corps
 {:#insect-glaive-corps}
+
+**Clan Creation Unique** · [Extract Exchange]({{ '/rules/uniques/#insect-glaive-corps-creation-unique' | relative_url }})
 
 **WEAPON TRADITION \- SETTING ORIGINAL**
 
@@ -1224,6 +1248,8 @@ Threefold Ascension consumes Triple Up even if the Attack misses. Predator's Tri
 # Jashin Worshipper
 {:#jashin-worshipper}
 
+**Clan Creation Unique** · [Blood Covenant]({{ '/rules/uniques/#jashin-worshipper-creation-unique' | relative_url }})
+
 RARE CULT PATH
 
 Jashinism is a faith, not a bloodline, and it sits uneasily inside Haven Ember. A playable worshipper is still bound by Ember Corps law and squad responsibility; the heritage represents ritual pain, profane vitality, and sympathetic blood curses without granting a licence to murder comrades, civilians, or anyone else the cult would rather call an offering.
@@ -1349,6 +1375,8 @@ Leaving the circle, losing the blood sample, or becoming unable to act ends the 
 
 # Jinrō
 {:#jinro}
+
+**Clan Creation Unique** · [Packbreaker]({{ '/rules/uniques/#jinro-creation-unique' | relative_url }})
 
 ***RARE CURSED BLOODLINE***
 
@@ -1481,6 +1509,8 @@ While Beast Form is active, Bite attacks gain \+1 Accuracy, and the first Hunger
 # Kamizuru
 {:#kamizuru}
 
+**Clan Creation Unique** · [Hive Memory]({{ '/rules/uniques/#kamizuru-creation-unique' | relative_url }})
+
 ***CANON ANIME CLAN***
 
 *The Kamizuru preserve a bee-keeping combat tradition. They breed swarms and prepare wax, honey and explosives for territory control and support.*
@@ -1584,6 +1614,8 @@ Only one Beeswax Clone may exist at a time.
 
 # Namikaze
 {:#namikaze}
+
+**Clan Creation Unique** · [Flying Thunder Formula: Marking Throw]({{ '/rules/uniques/#namikaze-creation-unique' | relative_url }})
 
 **SWIFT RELEASE · SOKUTON · 1 UP**
 
@@ -1796,6 +1828,8 @@ Throw your Rasengan at one creature within Range. It becomes a Fūton Projectile
 # Nara
 {:#nara}
 
+**Clan Creation Unique** · [Borrowed Shadow]({{ '/rules/uniques/#nara-creation-unique' | relative_url }})
+
 *Nara families preserve shadow techniques and tactical training. They restrain opponents and create openings for their crews.*
 
 **Starting Features**
@@ -1976,6 +2010,8 @@ Tendrils have no separate HP; physical damage can hit held weapons but not the s
 # Samsara
 {:#samsara}
 
+**Clan Creation Unique** · [The Life I Left Behind]({{ '/rules/uniques/#samsara-creation-unique' | relative_url }})
+
 ***RARE DŌJUTSU \- SETTING ORIGINAL***
 
 *Samsara is a rare ocular lineage documented in scattered Haven records. Its bearers wield opposing powers of creation and destruction; the eye is distinct from the Rinnegan.*
@@ -2121,6 +2157,8 @@ A barrier that negates or reduces an Attack without using HP resolves that effec
 # Silverhand
 {:#silverhand}
 
+**Clan Creation Unique** · [Encore]({{ '/rules/uniques/#silverhand-creation-unique' | relative_url }})
+
 ***RARE TRADITION \- SETTING ORIGINAL***
 
 *Silverhand is a tradition of performers, musicians and agitators whose chakra resonates through sound and crowds. Corps practitioners use it for communication, morale and disruption.*
@@ -2198,6 +2236,8 @@ Each ally can benefit from only one Anthem at a time. If you are silenced, uncon
 
 # Vanguard Corps
 {:#vanguard-corps}
+
+**Clan Creation Unique** · [Second Draw]({{ '/rules/uniques/#vanguard-corps-creation-unique' | relative_url }})
 
 **WEAPON TRADITION \- SETTING ORIGINAL**
 
@@ -2631,6 +2671,8 @@ After Vanguard Execution resolves, all stored resources from your current Vangua
 # Yamanaka
 {:#yamanaka}
 
+**Clan Creation Unique** · [Mind the Body]({{ '/rules/uniques/#yamanaka-creation-unique' | relative_url }})
+
 *Yamanaka families serve in intelligence and command. Their mind techniques allow silent communication, coordinated missions and dangerous intrusions into an opponent’s thoughts.*
 
 ## Passives
@@ -2732,6 +2774,8 @@ At the start of each of their turns they may spend 1 Willpower to ignore this ef
 
 # Aburame
 {:#aburame}
+
+**Clan Creation Unique** · [Field Colony]({{ '/rules/uniques/#aburame-creation-unique' | relative_url }})
 
 *Aburame families preserve their bond with kikaichū. The insects share the host’s chakra and serve in reconnaissance, tracking and battlefield control.*
 
@@ -2973,6 +3017,8 @@ This is a variable Speed defensive action declared like a Block. You can declare
 
 # Akimichi
 {:#akimichi}
+
+**Clan Creation Unique** · [Wrecking Ball]({{ '/rules/uniques/#akimichi-creation-unique' | relative_url }})
 
 *Akimichi families preserve techniques that turn stored calories into strength and enlarged bodies. They serve as shock troops and protectors.*
 
@@ -3220,6 +3266,8 @@ Chakra vents from your back like wings. Your movement increases by 50%, your una
 
 # Ballistic Corps
 {:#ballistic-corps}
+
+**Clan Creation Unique** · [Covering Fire]({{ '/rules/uniques/#ballistic-corps-creation-unique' | relative_url }})
 
 **WEAPON TRADITION \- SETTING ORIGINAL**
 
@@ -4494,6 +4542,8 @@ If the target currently has a Major Wound, destroyed Armor, or a destroyed monst
 # Futton
 {:#futton}
 
+**Clan Creation Unique** · [Pressure Cooker]({{ '/rules/uniques/#futton-creation-unique' | relative_url }})
+
 ***RARE KEKKEI GENKAI***
 
 *Boil Release mixes Fire and Water into corrosive vapour, pressure, and superheated mist. Futton users either drive that heat inward as violent pressure or turn it outward as acid capable of eating through protection.*
@@ -4722,6 +4772,8 @@ You cannot use Steam Engine on a Jutsu that used Critical Pressure as part of th
 # Hōzuki
 {:#hozuki}
 
+**Clan Creation Unique** · [Undertow]({{ '/rules/uniques/#hozuki-creation-unique' | relative_url }})
+
 ***CANON CLAN***
 
 *Hōzuki inherit the ability to turn their bodies into water. This aids escape, infiltration and aquatic combat, though electricity and dehydration remain dangerous.*
@@ -4914,6 +4966,8 @@ Make a Ninjutsu Parry with +1 per full 2 gallons spent. On full success, negate 
 # Hyūga
 {:#hyuga}
 
+**Clan Creation Unique** · [Pale Fist Imitation]({{ '/rules/uniques/#hyuga-creation-unique' | relative_url }})
+
 *Hyūga families preserve the Byakugan and Gentle Fist. Their training combines close-range chakra strikes with the eye’s exceptional perception, while older clan customs vary between households.*
 
 ## Passives
@@ -4968,9 +5022,9 @@ Whenever you successfully apply Sealed Tenketsu to a target, increase the applie
 <span class="jutsu-badges"><span class="jutsu-rank-badge">E-Rank</span> <span class="jutsu-keyword">Melee</span> <span class="jutsu-keyword">Link</span> <span class="jutsu-keyword">Piercing</span> <span class="jutsu-keyword">Opener</span></span>
 
 **Type:** Clan Unarmed Taijutsu, Rank E  
-**Chakra:** 8  
+**Chakra:** 10  
 **Damage:** (CHA/8+4)d4  
-**Speed:** 6  
+**Speed:** 8  
 **Requires:** Byakugan Active  
 **Tags:** Melee, Link, Piercing, Opener
 
@@ -4978,7 +5032,7 @@ Whenever you successfully apply Sealed Tenketsu to a target, increase the applie
 
 This uses Ninjutsu Damage Bonus, instead of your Physical Damage Bonus, but all damage dealt is reduced by 20%. This technique reduces blocking’s effectiveness by 25%. If you strike an opponent wearing armor this attack cannot wound unless it was a called shot. Every time you hit someone with Jyuuken, you inflict Sealed Tenketsu 1\. Half of Jyuuken’s damage is dealt directly to an opponent’s HP while the rest is dealt to their vitality as normal (or HP once their Vitality runs out). Compare the total damage to the opponent’s HP Wound thresholds.
 
-This may also be added to any Unarmed Taijutsu, Melee Taijutsu Attack, Combo Attack or Finisher providing all of the above effects with the following changes: Stamina Cost is replaced with a Chakra Cost, \+8 (if it has both, add them together as a singular Chakra cost, without adding the normal \+8), and increasing its Speed by +4. If used as part of an Unarmed Taijutsu, reduce all damage die by 2 steps, to a minimum of d4.
+This may also be added to any Unarmed Taijutsu, Melee Taijutsu Attack, Combo Attack or Finisher providing all of the above effects with the following changes: Stamina Cost is replaced with a Chakra Cost, \+10 (if it has both, add them together as a singular Chakra cost, without adding the normal \+10), and increasing its Speed by +5. If used as part of an Unarmed Taijutsu, reduce all damage die by 2 steps, to a minimum of d4.
 
 Momentum: The combo jutsu gains all above effects of Jyuuken with the additions below
 
@@ -5173,6 +5227,8 @@ When you land a hit with this technique, you may “activate” their Tenketsu p
 
 # Inuzuka
 {:#inuzuka}
+
+**Clan Creation Unique** · [Pack Pursuit]({{ '/rules/uniques/#inuzuka-creation-unique' | relative_url }})
 
 *Inuzuka Hunters and their ninken train together from an early age. Their partnership combines scent tracking, mobility and coordinated attacks.*
 
@@ -5455,6 +5511,8 @@ Your combined form gains a third chakra-formed head. Increase movement by 50%, g
 
 # Jūgo's Bloodline
 {:#jugo-s-bloodline}
+
+**Clan Creation Unique** · [Moult]({{ '/rules/uniques/#jugo-s-bloodline-creation-unique' | relative_url }})
 
 ***CANON BLOODLINE - RARE***
 
@@ -5756,6 +5814,8 @@ Your next non-Interrupt Action is scheduled **5 + 5L IC** after declaration, plu
 # Kazekage Clan / Jiton
 {:#kazekage-clan-jiton}
 
+**Clan Creation Unique** · [Magnetic Crossfire]({{ '/rules/uniques/#kazekage-clan-jiton-creation-unique' | relative_url }})
+
 ***CANON CLAN / JITON***
 
 *Families descended from the old Kazekage preserve Magnet Release. Their name grants no current office; their controlled sand and metal remain powerful tools of defence and restraint.*
@@ -5962,6 +6022,8 @@ Consume 12 gallons of Sand and attack the entire area with needle-like metal gra
 # Narukami
 {:#narukami}
 
+**Clan Creation Unique** · [Ground Wire]({{ '/rules/uniques/#narukami-creation-unique' | relative_url }})
+
 **KEKKEI GENKAI · KOKURAITON (BLACK LIGHTNING RELEASE) · 2 UP**
 
 The Narukami kept hounds in the flooded workings beneath Haven Ember. A dog could follow a missing miner as far as the water. A black hound could cross it, find the next pocket of air and bark until someone answered. Narukami apprentices still learn to call the hound home before they teach it to bite.
@@ -6142,6 +6204,8 @@ After resolving either effect, place the hound in its landing space and end any 
 # Senju
 {:#senju}
 
+**Clan Creation Unique** · [Graftwalker]({{ '/rules/uniques/#senju-creation-unique' | relative_url }})
+
 *Scattered Senju families preserve resilient chakra and broad shinobi training. Rare descendants manifest Mokuton, shaping living wood into structures, restraints and cover.*
 
 **Starting Features**
@@ -6315,6 +6379,8 @@ Create a flowering forest. It counts as your Mokuton for Body of the Forest and 
 # Shakuton
 {:#shakuton}
 
+**Clan Creation Unique** · [Satellite Sun]({{ '/rules/uniques/#shakuton-creation-unique' | relative_url }})
+
 ***RARE KEKKEI GENKAI***
 
 *Scorch Release combines Fire and Wind into intense, drying heat. Its rare inheritors use it to penetrate defences and dehydrate opponents.*
@@ -6475,6 +6541,8 @@ Consume all Scorch Orbs. Deal 10d12 Energy damage plus 4d12 per Orb consumed. Ap
 
 # Uzumaki
 {:#uzumaki}
+
+**Clan Creation Unique** · [Chain of Custody]({{ '/rules/uniques/#uzumaki-creation-unique' | relative_url }})
 
 *Uzumaki descendants preserve strong vitality, chakra reserves and sealing traditions. Haven Ember relies on them for barriers, containment and rescue work.*
 
@@ -6644,6 +6712,8 @@ Four chains anchor around the area and form a barrier with HP equal to CHA x 8 \
 
 # Yōton
 {:#yoton}
+
+**Clan Creation Unique** · [Faultworks]({{ '/rules/uniques/#yoton-creation-unique' | relative_url }})
 
 ***RARE KEKKEI GENKAI***
 
@@ -6872,6 +6942,8 @@ When declaring a later Yōton Ninjutsu with a numeric Range, you may choose a vi
 # Yuki
 {:#yuki}
 
+**Clan Creation Unique** · [Through the Looking Glass]({{ '/rules/uniques/#yuki-creation-unique' | relative_url }})
+
 ***CANON CLAN \- RARE***
 
 *Yuki families preserve Hyōton, the fusion of Water and Wind. Their techniques form ice mirrors, weapons and structures used for movement, concealment and attack.*
@@ -6888,15 +6960,17 @@ When declaring a later Yōton Ninjutsu with a numeric Range, you may choose a vi
 
 Yuki have the ability to use one of the coolest advanced chakra natures: ice release. This is obtained through a combination of water chakra and wind chakra. Ice Release combines the flexibility of water with the penetrating power of wind. You can convert any Suiton or Fuuton technique into a Hyouton technique, with the following effects:
 
-* \+8 Chakra cost.
+* Add 9 Chakra to the cost.
 
-* Blocking reduces the damage from Hyouton techniques by 25%
+* Add 1 + Rank to the Delay.
+
+* Hyouton damage reduces the effectiveness of all Blocking by 50%.
 
 * Unless an individual jutsu specifies otherwise, Hyouton inflicts Piercing wounds.
 
-* Hyouton's damage for the purpose of wounding is considered 15% higher, which stacks additively with any existing increases on converted jutsu (50%+15% \= 65%).
+* Hyouton’s damage for the purpose of wounding is considered 15% higher.
 
-* When you would inflict a wound with a Hyouton technique, you may instead decide not to, and inflict a “Permanent” Freeze to the limb the wound affected. Each leg affected this way can hold up to Immob 3, each Hand may hold up to Immob 3, for a total of 12 Immob applied to a target. Applied to the head or torso, this applies Suffocation without a limit. When the wound is applied, compared the location to the relevant Freeze effect (Immob for Legs and Arms, Suffocation for Torso and Head), and apply a severity equal to the wound category (Major=1,Severe=2,Critical=3). The Legs can only ever give a total of 6 Immob, as well as the arms. The Suffocation applied this way can fade naturally, but the Frozen Arms and Leg immob remains until the creature spends atleast an hour in a hot area thawing.
+* When you would inflict a wound with a Hyouton technique, you may instead decide not to, and inflict a “Permanent” Freeze to the limb the wound affected. Each leg affected this way can hold up to Immob 3, each Hand may hold up to Immob 3, for a total of 12 Immob applied to a target. Applied to the head or torso, this applies Suffocation without a limit. When the wound is applied, compare the location to the relevant Freeze effect (Immob for Legs and Arms, Suffocation for Torso and Head), and apply a severity equal to the wound category (Major=1,Severe=2,Critical=3). The Legs can only ever give a total of 6 Immob, as well as the arms. The Suffocation applied this way can fade naturally, but the Frozen Arms and Leg immob remains until the creature spends at least an hour in a hot area thawing.
 
 * You can forgo rolling any or all damage dice when using a Hyouton Technique. Instead, treat those dice as though they rolled their average result, rounded down (IE; a d4 would be a 2, a D6 a 3…). You must make the decision of how many dice to convert before you roll damage.
 
@@ -6906,9 +6980,9 @@ Yuki have the ability to use one of the coolest advanced chakra natures: ice rel
 
 * Anything that creates Gallons of Water instead creates Gallons of Ice.
 
-* Hyouton that use Ice to pay for its cost, or that create Ice, that hit an opponent apply an Immobilize penalty based on its Rank (E \= 1, D \= 2, C \= 3, B \= 4, A \= 5). This penalty fades at a rate of 1 per 10 IC since the opponent was last hit with a Hyouton Jutsu. This only applies once per casting, even on persistent damage effects.
+* Hyouton that use Ice to pay for its cost, or that create Ice, that hit an opponent apply an Immobilize penalty based on its Rank (E = 1, D = 2, C = 3, B = 4, A = 5). This penalty fades at a rate of 1 per 10 IC since the opponent was last hit with a Hyouton Jutsu. This only applies once per casting, even on persistent damage effects.
 
-* If "Water-Cutting Blade" or “Fan of Wind” is turned into a Hyouton Jutsu, then it gains the following Upgrade: (3) Your weapon attacks count as Hyouton Jutsu for the purpose of fading Immobilize penalties.
+* If “Water-Cutting Blade” or “Fan of Wind” is turned into a Hyouton Jutsu, then it gains the following Upgrade: (3) Your weapon attacks count as Hyouton Jutsu for the purpose of fading Immobilize penalties.
 
 ### Living Ice
 {:#living-ice}
@@ -7077,6 +7151,8 @@ When targeted by an Attack, move instantly from your current position into or ad
 
 # Karashi (Puppets)
 {:#karashi-puppets}
+
+**Clan Creation Unique** · [Matryoshka]({{ '/rules/uniques/#karashi-puppets-creation-unique' | relative_url }})
 
 ***PUPPET HERITAGE***
 
@@ -8135,6 +8211,8 @@ Choose one mounted thrown weapon used with Ninja Wire. Once per 10 IC after an A
 # Bakuton
 {:#bakuton}
 
+**Clan Creation Unique** · [Backblast]({{ '/rules/uniques/#bakuton-creation-unique' | relative_url }})
+
 ***RARE KEKKEI GENKAI***
 
 *Bakuton inheritors turn chakra into explosive pressure. Corps demolition teams train them to direct blasts and breach defences without endangering their crews.*
@@ -8576,6 +8654,8 @@ Fill the area with microscopic explosive clay. Creatures that remain in or enter
 # Haibara
 {:#haibara}
 
+**Clan Creation Unique** · [Half-Life]({{ '/rules/uniques/#haibara-creation-unique' | relative_url }})
+
 **RARE KEKKEI GENKAI · HŌSHATON (RADIATION RELEASE) · 3 UP**
 
 The Haibara family came to Haven Ember with a salvage crew. In the Wastes they had earned their share by finding cracks in bridge piers and buried cisterns. Their bloodline, Hōshaton, combines Fire and Lightning. Under a Haibara’s palm, a flaw in stone shows up as a dark line in a field of pale light. The Corps first hired them to inspect the gate hinges. The infirmary started sending for them when a Hunter came home with a piece of broken spearhead still in her shoulder.
@@ -8839,6 +8919,8 @@ This technique cannot be blocked or parried. If this attack inflicts Exposure, i
 
 # Kaguya
 {:#kaguya}
+
+**Clan Creation Unique** · [Bone Scabbard]({{ '/rules/uniques/#kaguya-creation-unique' | relative_url }})
 
 ***CANON CLAN***
 
@@ -9153,6 +9235,8 @@ Skeletal Modifications: Any three.
 
 # Uchiha
 {:#uchiha}
+
+**Clan Creation Unique** · [A Feint Within a Feint]({{ '/rules/uniques/#uchiha-creation-unique' | relative_url }})
 
 ***CANON CLAN — 3 UP***
 

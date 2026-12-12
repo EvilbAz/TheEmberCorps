@@ -1989,7 +1989,7 @@ Ino goes next, and begins forming handseals for a potent ninjutsu technique. It 
 
 Shikamaru goes again, and uses a simple taijutsu technique with a speed of 12\. Choji tries to dodge again, this time evading successfully. Shikamaru's next action will be on IC 20 (8+12), and Choji's on IC 14 (12+2, because he dodged).
 
-Choji's taking a bit of a beating, but Shikamaru's not hitting hard. He's worried about what Ino might be planning, though (she only had to declare that she was using a Perform Handseals action, not what jutsu it was for), so he disengages and rushes his other teammate, unleashing a powerful taijutsu technique with a speed of 20\. Not wanting to take that kind of hit, Ino tries to dodge, and fails.
+Choji's taking a bit of a beating, but Shikamaru's not hitting hard. He's worried about what Ino might be planning, though (he knows the discipline, element, core Tag and Seal Speed, but she hasn’t named the jutsu), so he disengages and rushes his other teammate, unleashing a powerful taijutsu technique with a speed of 20\. Not wanting to take that kind of hit, Ino tries to dodge, and fails.
 
 Ino has to make a Chakra Control skill check against the damage of Choji's attack divided by 10, plus an additional 10\. She rolls very well, and manages to succeed; had she failed, she would've automatically aborted her handseals action, meaning her next action would be on IC 15 (the attack happened on IC 14, \+1 \= 15), and if she wanted to use that technique she'd need to start over.
 
@@ -2072,13 +2072,13 @@ The Base Speed or Speed of the Rest action cannot be reduced or increased in any
 
 (Speed Variable, Utility, Abort)
 
-Most ninjutsu and genjutsu techniques require the use of handseals, specialized hand signs that direct and mold the flow of chakra. Representing this, those jutsu have a Seal Speed listed in their description. That number, minus your DEX/10, gives you the modified seal speed, which is the Speed of your Perform Handseals action. However, other Speed-reducing effects do not apply to Perform Handseals. A Seal Speed of 0 means that while handseals are required, you can perform them so fast that the time required is negligible.
+Declare the **discipline** (Ninjutsu, Genjutsu, Sealing or Medical), **element** (including Non-Elemental), **core Tag** (Attack, Defence or Utility) and **listed Seal Speed** you’re preparing. For a conversion, declare the resulting element. You may keep the exact jutsu to yourself.
 
-Perform Handseals actions are necessary to perform most Ninjutsu and Genjutsu. You may forgo part, or all, of your DEX/10 reduction of Seal Speed if you wish (for example, with 40 DEX you could use Perform Handseals action for a Seal Speed 10 jutsu at anywhere between Speed 6 and Speed 10, as you pleased).
+Subtract up to DEX/10 from the listed Seal Speed, to a minimum of 0. Other Speed reductions do not apply to Perform Handseals. At Speed 0 you still form the seals.
 
-Handseals require the use of both hands, and if they're interrupted for any reason you have to start over again.
+You may hold the seals or cast any jutsu matching all three categories with a listed Seal Speed no higher than the one prepared. For a slower jutsu, spend the difference in Seal Speed first. Apply DEX/10 only once.
 
-You can Dodge and perform any actions that do not require hands while performing handseals. If you take damage while forming handseals (between the declaration of your Perform Handseals action and when you actually use the jutsu), you must exceed 10 \+ (damage dealt / 10\) on a Chakra Control skill roll to continue. Failure means you automatically Abort your Perform Handseals action.
+Handseals require both hands. You may Dodge or take actions that leave your hands free. If you take damage before casting, roll Chakra Control. You must beat 10 + (damage dealt / 10) or automatically Abort. If your seals are interrupted, start over.
 
 #### Perform Jutsu
 {:#perform-jutsu}

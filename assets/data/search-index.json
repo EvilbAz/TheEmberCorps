@@ -235,14 +235,14 @@
     "volume": "The Rulebook",
     "number": "",
     "url": "/",
-    "text": "NARUTO WORLD · RULEBOOK 1.0 THE EMBER CORPS A Naruto World tabletop campaign. Hunters take jobs in Haven Ember and track monsters into the Wastes. JOIN THE DISCORD ↗ GET STARTED ↗ SEARCH THE RULES ⌕ ↓ RULEBOOK VOLUMES NEW PLAYER GUIDE THE JUTSU ARCHIVE WORLD & LORE TIMELINE OF EVENTS MINECRAFT SERVER"
+    "text": "NARUTO WORLD · RULEBOOK 1.0 THE EMBER CORPS SHARDWILD A Naruto World tabletop campaign. Hunters take jobs in Haven Ember and track monsters into the Wastes. Bellwardens take contracts in Haven Homura and track beasts across the glass dunes of old Sunagakure. JOIN THE DISCORD ↗ GET STARTED ↗ SEARCH THE RULES ⌕ ↓ RULEBOOK VOLUMES NEW PLAYER GUIDE THE JUTSU ARCHIVE WORLD & LORE TIMELINE OF EVENTS MINECRAFT SERVER"
   },
   {
     "title": "RULEBOOK VOLUMES",
     "volume": "The Rulebook",
     "number": "",
     "url": "/#volumes",
-    "text": "RULEBOOK VOLUMES VOLUME I ↗ I CORE RULES Character creation, attributes, skills, combat, wounds and downtime. OPEN VOLUME → VOLUME II ↗ II UNIQUES OPEN VOLUME → VOLUME III ↗ III CLANS & LINEAGES OPEN VOLUME → VOLUME IV ↗ IV JUTSU COMPENDIUM OPEN VOLUME → VOLUME V ↗ V TALENTS, RANKS & HUNTER CLASSES OPEN VOLUME → VOLUME VI ↗ VI EQUIPMENT & CRAFTING OPEN VOLUME → HAVEN EMBER & THE WASTES Read about the Bloom, Haven Ember and its Hunters. EXPLORE WORLD & LORE ↗"
+    "text": "RULEBOOK VOLUMES VOLUME I ↗ I CORE RULES Character creation, attributes, skills, combat, wounds and downtime. OPEN VOLUME → VOLUME II ↗ II UNIQUES OPEN VOLUME → VOLUME III ↗ III CLANS & LINEAGES OPEN VOLUME → VOLUME IV ↗ IV JUTSU COMPENDIUM OPEN VOLUME → VOLUME V ↗ V TALENTS, RANKS & HUNTER CLASSES OPEN VOLUME → VOLUME VI ↗ VI EQUIPMENT & CRAFTING OPEN VOLUME → HAVEN EMBER & THE WASTES HAVEN HOMURA & THE GLASS DUNES Read about the Bloom, Haven Ember and its Hunters. Explore the world and the Bloom behind the Shardwild’s beasts. EXPLORE WORLD & LORE ↗"
   },
   {
     "title": "EMBER CORPS DISCORD",
@@ -487,7 +487,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#clanless",
-    "text": "HERITAGE — SELF-MADE Clanless Hunters come from families without a surviving bloodline or secret technique. Some are refugees or settlers; others have lost their ancestral teachings or chosen a different path. They build their skills through practice, shared instruction and experience in the Wastes."
+    "text": "Clan Creation Unique · Dog-Eared Field Manual HERITAGE — SELF-MADE Clanless Hunters come from families without a surviving bloodline or secret technique. Some are refugees or settlers; others have lost their ancestral teachings or chosen a different path. They build their skills through practice, shared instruction and experience in the Wastes."
   },
   {
     "title": "Passives",
@@ -529,7 +529,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#fuma",
-    "text": "CANON CLAN Fūma descendants preserve a weapon tradition built around giant shuriken, wire and deceptive trajectories. Haven Ember employs them in ranged combat and pursuit."
+    "text": "Clan Creation Unique · Shinobi’s Armory CANON CLAN Fūma descendants preserve a weapon tradition built around giant shuriken, wire and deceptive trajectories. Haven Ember employs them in ranged combat and pursuit."
   },
   {
     "title": "Passives",
@@ -557,7 +557,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#fuma-mastery",
-    "text": "Your thrown weapons have no need for ranges. You can hit anything you can physically see, regardless of range. If used in combat, or to attack, the attack gets a -1 to it’s ACC for every 3 yards outside the weapon’s normal range the target is."
+    "text": "Increase the Range of all thrown weapons by 5% per full 500 XP earned. These increases are additive. You may throw up to 50 yards beyond that Range at −2 Accuracy per 5 yards or part thereof beyond it."
   },
   {
     "title": "Abilities",
@@ -599,7 +599,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#funato",
-    "text": "CANON ANIME CLAN - RARE Funato descendants retain the gill-like markings and maritime techniques of their ancestors. They patrol waterways, recover submerged supplies and hunt aquatic monsters."
+    "text": "Clan Creation Unique · Sea Dragon Wake CANON ANIME CLAN - RARE Funato descendants retain the gill-like markings and maritime techniques of their ancestors. They patrol waterways, recover submerged supplies and hunt aquatic monsters."
   },
   {
     "title": "Passives",
@@ -648,7 +648,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#iburi",
-    "text": "CANON ANIME CLAN - RARE The Iburi can transform their bodies into chakra-bound smoke. Their training emphasises infiltration and escape, alongside protection from winds that can disperse them."
+    "text": "Clan Creation Unique · Breath of Smoke CANON ANIME CLAN - RARE The Iburi can transform their bodies into chakra-bound smoke. Their training emphasises infiltration and escape, alongside protection from winds that can disperse them."
   },
   {
     "title": "Passives",
@@ -704,7 +704,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#karatachi-family",
-    "text": "CANON FAMILY Descendants of old Mist leadership, the Karatachi preserve a tradition of discipline and public service. Their family name grants no office in Haven Ember."
+    "text": "Clan Creation Unique · Draw the Line CANON FAMILY Descendants of old Mist leadership, the Karatachi preserve a tradition of discipline and public service. Their family name grants no office in Haven Ember."
   },
   {
     "title": "Passives",
@@ -739,7 +739,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#ouyoku",
-    "text": "RARE LINEAGE - SETTING ORIGINAL The Ouyoku descend from observatory families. Their Junsugan helps them see through darkness and across distant or difficult sightlines, making them valued reconnaissance specialists."
+    "text": "Clan Creation Unique · Spotter RARE LINEAGE - SETTING ORIGINAL The Ouyoku descend from observatory families. Their Junsugan helps them see through darkness and across distant or difficult sightlines, making them valued reconnaissance specialists."
   },
   {
     "title": "Passives",
@@ -781,7 +781,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#sarutobi",
-    "text": "Sarutobi families preserve fire techniques, weapon training and generations of teaching. Their broad training serves Haven Ember’s patrols and instructors."
+    "text": "Clan Creation Unique · Weapon Kata Sarutobi families preserve fire techniques, weapon training and generations of teaching. Their broad training serves Haven Ember’s patrols and instructors."
   },
   {
     "title": "Passives",
@@ -802,7 +802,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#a-thousand-familiar-lessons",
-    "text": "Type: Ability Base Cost: 10 Scale: 10 Limit: XP/500 , Max 3 Effects Rank 1: Choose Accuracy, Dodge, Parry, or Chakra Exhaustion. Gain +1 to the chosen value, this increases by +1 for each rank you gain in this ability. Rank 2: Gain Elemental Affinity: Jutsu. This special Affinity applies to all Ninjutsu, Genjutsu and Taijutsu, following the normal rules for Affinity. Your ranks in this Affinity are equal to your XP/200, with a Maximum of 10. This does not grant Aptitudes you don’t normally have access to, even if you have Affinity for Lightning, you may not learn Lightning Jutsu without the appropriate Aptitude. Rank 3: Using the Mentor downtime action, you can learn any Jutsu that you have witnessed, without the help of a teacher. This includes Jutsu that are limited to certain clans, and speciality jutsu that you would normally not apply for. For each rank above your normal limit this Jutsu is, increase it’s costs by 50% (including seal speed), and if that clan would require a special Clan feature that you don’t possess, such as a Sharingan, or a Kekkei Genkai that you don’t have, you also double any CE/STM penalties that Jutsu would give you."
+    "text": "Type: Ability Base Cost: 10 Scale: 10 Limit: XP/500 , Max 3 Effects Rank 1: Choose Accuracy, Dodge, Parry, or Chakra Exhaustion. Gain +1 to the chosen value, this increases by +1 for each rank you gain in this ability. Rank 2: Gain Elemental Affinity: Jutsu. This special Affinity applies to all Ninjutsu, Genjutsu and Taijutsu, following the normal rules for Affinity. Your ranks in this Affinity are equal to your XP/500, with a Maximum of 10. This does not grant Aptitudes you don’t normally have access to, even if you have Affinity for Lightning, you may not learn Lightning Jutsu without the appropriate Aptitude. Additionally, this special Affinity only applies half as much to the CE / STM bonuses that normal affinity would grant, but applies fully to the learning requirements based on normal Affinity rules. Rank 3: Using the Mentor downtime action, you can learn any Jutsu that you have witnessed, without the help of a teacher, up to 1 rank below your normal maximum. This includes Jutsu that are limited to certain clans, and speciality jutsu you would not normally qualify for. For each rank above your normal limit this Jutsu is, increase its costs by 50% (including seal speed), and if that clan would require a special Clan feature that you don’t possess, such as a Sharingan, or a Kekkei Genkai that you don’t have, you also double any CE/STM penalties that Jutsu would give you."
   },
   {
     "title": "Jutsu",
@@ -830,7 +830,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#shiin",
-    "text": "CANON ANIME CLAN - OLD SOUND The Shiin preserve a closely guarded memory-altering tradition from the old Sound. Haven Ember watches its use in intelligence work and teaches strict limits on its deployment."
+    "text": "Clan Creation Unique · Borrowed Face CANON ANIME CLAN - OLD SOUND The Shiin preserve a closely guarded memory-altering tradition from the old Sound. Haven Ember watches its use in intelligence work and teaches strict limits on its deployment."
   },
   {
     "title": "Passives",
@@ -907,7 +907,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#yotsuki",
-    "text": "CANON CLAN The Yotsuki preserve the bodyguard training of the old Cloud. They specialise in physical conditioning and protecting their companions from incoming attacks."
+    "text": "Clan Creation Unique · Cloud Escort CANON CLAN The Yotsuki preserve the bodyguard training of the old Cloud. They specialise in physical conditioning and protecting their companions from incoming attacks."
   },
   {
     "title": "Passives",
@@ -970,7 +970,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#hokori",
-    "text": "RARE LINEAGE - DUST RELEASE Haven Ember’s archives use Hokori as a catch-all name for the vanishingly rare descendants capable of maintaining the three-way elemental equilibrium behind Dust Release. Fire provides compression, Wind gives the boundary direction, and Earth stabilizes the structure long enough for chakra to separate matter inside it. The old stories call that “erasure.” Modern Hokori instructors are less romantic: a failed boundary is usually harmless, but a successful one leaves very little behind. Hokori are therefore trained less like artillery and more like surveyors. They study angles, materials, sightlines, and where an enemy can be forced to stand. In combat, a Hokori is at their best when allies create the opening and the Dust user turns that opening into a precisely measured kill-zone."
+    "text": "Clan Creation Unique · Particle Style Savant RARE LINEAGE - DUST RELEASE Haven Ember’s archives use Hokori as a catch-all name for the vanishingly rare descendants capable of maintaining the three-way elemental equilibrium behind Dust Release. Fire provides compression, Wind gives the boundary direction, and Earth stabilizes the structure long enough for chakra to separate matter inside it. The old stories call that “erasure.” Modern Hokori instructors are less romantic: a failed boundary is usually harmless, but a successful one leaves very little behind. Hokori are therefore trained less like artillery and more like surveyors. They study angles, materials, sightlines, and where an enemy can be forced to stand. In combat, a Hokori is at their best when allies create the opening and the Dust user turns that opening into a precisely measured kill-zone."
   },
   {
     "title": "Passives",
@@ -1040,7 +1040,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#hoshigaki",
-    "text": "CANON CLAN Hoshigaki descendants retain the shark-like physiology and water techniques of their Water Country ancestors. They serve in boarding crews, underwater recovery and aquatic hunts."
+    "text": "Clan Creation Unique · Blood in the Water CANON CLAN Hoshigaki descendants retain the shark-like physiology and water techniques of their Water Country ancestors. They serve in boarding crews, underwater recovery and aquatic hunts."
   },
   {
     "title": "Passives",
@@ -1089,7 +1089,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#insect-glaive-corps",
-    "text": "WEAPON TRADITION - SETTING ORIGINAL The Insect Glaive Corps began with Wastes hunters who discovered that some chakra-active insects could do more than track prey. Properly bred, fed, and bonded, they could taste the different ways chakra moved through a living body - aggression in the limbs and jaws, motion through the legs and wings, stability through the torso and shell - then carry that stolen rhythm back to a hunter. The first glaives were practical hunting tools: long polearms for keeping claws and teeth away, hollowed through the haft so a bonded insect could launch, return, and nest against the wielder's arm. What began as monster-hunting fieldcraft became one of Haven Ember's strangest martial schools. Modern Corps hunters fight as a pair. The hunter creates openings, the Kinsect steals a fragment of the enemy's fighting rhythm, and the glaive turns that information into movement that should not be possible for a weapon that large. Kinsects are not kikaichu. Each is a single cultivated chakra-active companion raised alongside its hunter. Most are beetles, moths, mantises, dragonflies, or things that only resemble those species after generations in the Wastes."
+    "text": "Clan Creation Unique · Extract Exchange WEAPON TRADITION - SETTING ORIGINAL The Insect Glaive Corps began with Wastes hunters who discovered that some chakra-active insects could do more than track prey. Properly bred, fed, and bonded, they could taste the different ways chakra moved through a living body - aggression in the limbs and jaws, motion through the legs and wings, stability through the torso and shell - then carry that stolen rhythm back to a hunter. The first glaives were practical hunting tools: long polearms for keeping claws and teeth away, hollowed through the haft so a bonded insect could launch, return, and nest against the wielder's arm. What began as monster-hunting fieldcraft became one of Haven Ember's strangest martial schools. Modern Corps hunters fight as a pair. The hunter creates openings, the Kinsect steals a fragment of the enemy's fighting rhythm, and the glaive turns that information into movement that should not be possible for a weapon that large. Kinsects are not kikaichu. Each is a single cultivated chakra-active companion raised alongside its hunter. Most are beetles, moths, mantises, dragonflies, or things that only resemble those species after generations in the Wastes."
   },
   {
     "title": "Passives",
@@ -1236,7 +1236,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#jashin-worshipper",
-    "text": "RARE CULT PATH Jashinism is a faith, not a bloodline, and it sits uneasily inside Haven Ember. A playable worshipper is still bound by Ember Corps law and squad responsibility; the heritage represents ritual pain, profane vitality, and sympathetic blood curses without granting a licence to murder comrades, civilians, or anyone else the cult would rather call an offering."
+    "text": "Clan Creation Unique · Blood Covenant RARE CULT PATH Jashinism is a faith, not a bloodline, and it sits uneasily inside Haven Ember. A playable worshipper is still bound by Ember Corps law and squad responsibility; the heritage represents ritual pain, profane vitality, and sympathetic blood curses without granting a licence to murder comrades, civilians, or anyone else the cult would rather call an offering."
   },
   {
     "title": "Passives",
@@ -1306,7 +1306,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#jinro",
-    "text": "RARE CURSED BLOODLINE The Jinrō inherit a predatory transformation that threatens their self-control. Corps training helps them manage its instincts and fight safely beside a crew."
+    "text": "Clan Creation Unique · Packbreaker RARE CURSED BLOODLINE The Jinrō inherit a predatory transformation that threatens their self-control. Corps training helps them manage its instincts and fight safely beside a crew."
   },
   {
     "title": "Passives",
@@ -1369,7 +1369,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#kamizuru",
-    "text": "CANON ANIME CLAN The Kamizuru preserve a bee-keeping combat tradition. They breed swarms and prepare wax, honey and explosives for territory control and support."
+    "text": "Clan Creation Unique · Hive Memory CANON ANIME CLAN The Kamizuru preserve a bee-keeping combat tradition. They breed swarms and prepare wax, honey and explosives for territory control and support."
   },
   {
     "title": "Passives",
@@ -1425,7 +1425,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#namikaze",
-    "text": "SWIFT RELEASE · SOKUTON · 1 UP Before a hunt, the Namikaze gives the lead scout a marked kunai. If the quarry turns on the scout, their partner can reach the blade through the brush."
+    "text": "Clan Creation Unique · Flying Thunder Formula: Marking Throw SWIFT RELEASE · SOKUTON · 1 UP Before a hunt, the Namikaze gives the lead scout a marked kunai. If the quarry turns on the scout, their partner can reach the blade through the brush."
   },
   {
     "title": "Starting Features",
@@ -1530,7 +1530,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#nara",
-    "text": "Nara families preserve shadow techniques and tactical training. They restrain opponents and create openings for their crews. Starting Features Nara may start with Elemental Affinity for Clan/General Ninjutsu."
+    "text": "Clan Creation Unique · Borrowed Shadow Nara families preserve shadow techniques and tactical training. They restrain opponents and create openings for their crews. Starting Features Nara may start with Elemental Affinity for Clan/General Ninjutsu."
   },
   {
     "title": "Passives",
@@ -1600,7 +1600,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#samsara",
-    "text": "RARE DŌJUTSU - SETTING ORIGINAL Samsara is a rare ocular lineage documented in scattered Haven records. Its bearers wield opposing powers of creation and destruction; the eye is distinct from the Rinnegan."
+    "text": "Clan Creation Unique · The Life I Left Behind RARE DŌJUTSU - SETTING ORIGINAL Samsara is a rare ocular lineage documented in scattered Haven records. Its bearers wield opposing powers of creation and destruction; the eye is distinct from the Rinnegan."
   },
   {
     "title": "Passives",
@@ -1663,7 +1663,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#silverhand",
-    "text": "RARE TRADITION - SETTING ORIGINAL Silverhand is a tradition of performers, musicians and agitators whose chakra resonates through sound and crowds. Corps practitioners use it for communication, morale and disruption."
+    "text": "Clan Creation Unique · Encore RARE TRADITION - SETTING ORIGINAL Silverhand is a tradition of performers, musicians and agitators whose chakra resonates through sound and crowds. Corps practitioners use it for communication, morale and disruption."
   },
   {
     "title": "Passives",
@@ -1712,7 +1712,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#vanguard-corps",
-    "text": "WEAPON TRADITION - SETTING ORIGINAL Heritage Cost: 1 UP The Vanguard Corps are Haven Ember's front-line monster hunters: weapon masters trained to stand close enough to a beast to read the twitch before the charge, the shoulder before the claw, and the half-second opening after several tons of muscle commits to the wrong direction. Vanguard Hunters learn their trade through practice. Their armouries hold oversized blades, crushing hammers, shielded lances and transforming weapons. Most still carry the marks of field repairs. Vanguard training covers weapon forms suited to different openings in a monster’s attacks."
+    "text": "Clan Creation Unique · Second Draw WEAPON TRADITION - SETTING ORIGINAL Heritage Cost: 1 UP The Vanguard Corps are Haven Ember's front-line monster hunters: weapon masters trained to stand close enough to a beast to read the twitch before the charge, the shoulder before the claw, and the half-second opening after several tons of muscle commits to the wrong direction. Vanguard Hunters learn their trade through practice. Their armouries hold oversized blades, crushing hammers, shielded lances and transforming weapons. Most still carry the marks of field repairs. Vanguard training covers weapon forms suited to different openings in a monster’s attacks."
   },
   {
     "title": "Passives",
@@ -1957,7 +1957,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#yamanaka",
-    "text": "Yamanaka families serve in intelligence and command. Their mind techniques allow silent communication, coordinated missions and dangerous intrusions into an opponent’s thoughts."
+    "text": "Clan Creation Unique · Mind the Body Yamanaka families serve in intelligence and command. Their mind techniques allow silent communication, coordinated missions and dangerous intrusions into an opponent’s thoughts."
   },
   {
     "title": "Passives",
@@ -2020,7 +2020,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#aburame",
-    "text": "Aburame families preserve their bond with kikaichū. The insects share the host’s chakra and serve in reconnaissance, tracking and battlefield control. Starting Features Aburame start with Kikaichu no Jutsu at no XP cost, ignoring its normal requirements. They may start with Elemental Affinity for Clan/General Ninjutsu."
+    "text": "Clan Creation Unique · Field Colony Aburame families preserve their bond with kikaichū. The insects share the host’s chakra and serve in reconnaissance, tracking and battlefield control. Starting Features Aburame start with Kikaichu no Jutsu at no XP cost, ignoring its normal requirements. They may start with Elemental Affinity for Clan/General Ninjutsu."
   },
   {
     "title": "Passives",
@@ -2132,7 +2132,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#akimichi",
-    "text": "Akimichi families preserve techniques that turn stored calories into strength and enlarged bodies. They serve as shock troops and protectors."
+    "text": "Clan Creation Unique · Wrecking Ball Akimichi families preserve techniques that turn stored calories into strength and enlarged bodies. They serve as shock troops and protectors."
   },
   {
     "title": "Passives",
@@ -2251,7 +2251,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#ballistic-corps",
-    "text": "WEAPON TRADITION - SETTING ORIGINAL Heritage Cost: 2 UP The Ballistic Corps are Haven Ember's gunners, ammunition specialists and hunter-engineers: the people trusted with weapons that turn sealed powder, chakra coils and monster-bone machinery into portable thunder. The tradition began in the Ashen Anvil's Ballistics Annex, where recovered firearms and industrial launchers were rebuilt for Hunter combat. Their weapons are not mass-produced firearms. Every chamber is fitted, every recoil system tuned, and every load chosen for the thing the hunter expects to meet outside the walls. Ballistic Hunters maintain their own magazines, barrels and seal plates, adapting their weapons with materials recovered during hunts."
+    "text": "Clan Creation Unique · Covering Fire WEAPON TRADITION - SETTING ORIGINAL Heritage Cost: 2 UP The Ballistic Corps are Haven Ember's gunners, ammunition specialists and hunter-engineers: the people trusted with weapons that turn sealed powder, chakra coils and monster-bone machinery into portable thunder. The tradition began in the Ashen Anvil's Ballistics Annex, where recovered firearms and industrial launchers were rebuilt for Hunter combat. Their weapons are not mass-produced firearms. Every chamber is fitted, every recoil system tuned, and every load chosen for the thing the hunter expects to meet outside the walls. Ballistic Hunters maintain their own magazines, barrels and seal plates, adapting their weapons with materials recovered during hunts."
   },
   {
     "title": "Passives",
@@ -3203,7 +3203,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#futton",
-    "text": "RARE KEKKEI GENKAI Boil Release mixes Fire and Water into corrosive vapour, pressure, and superheated mist. Futton users either drive that heat inward as violent pressure or turn it outward as acid capable of eating through protection. Starting Features Futton inheritors begin with Elemental Aptitude for Katon and Suiton, and Elemental Affinity: Futton, which includes Katon and Suiton."
+    "text": "Clan Creation Unique · Pressure Cooker RARE KEKKEI GENKAI Boil Release mixes Fire and Water into corrosive vapour, pressure, and superheated mist. Futton users either drive that heat inward as violent pressure or turn it outward as acid capable of eating through protection. Starting Features Futton inheritors begin with Elemental Aptitude for Katon and Suiton, and Elemental Affinity: Futton, which includes Katon and Suiton."
   },
   {
     "title": "Passives",
@@ -3308,7 +3308,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#hozuki",
-    "text": "CANON CLAN Hōzuki inherit the ability to turn their bodies into water. This aids escape, infiltration and aquatic combat, though electricity and dehydration remain dangerous. Starting Features Hōzuki begin with Elemental Aptitude and Elemental Affinity for Suiton."
+    "text": "Clan Creation Unique · Undertow CANON CLAN Hōzuki inherit the ability to turn their bodies into water. This aids escape, infiltration and aquatic combat, though electricity and dehydration remain dangerous. Starting Features Hōzuki begin with Elemental Aptitude and Elemental Affinity for Suiton."
   },
   {
     "title": "Passives",
@@ -3406,7 +3406,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#hyuga",
-    "text": "Hyūga families preserve the Byakugan and Gentle Fist. Their training combines close-range chakra strikes with the eye’s exceptional perception, while older clan customs vary between households."
+    "text": "Clan Creation Unique · Pale Fist Imitation Hyūga families preserve the Byakugan and Gentle Fist. Their training combines close-range chakra strikes with the eye’s exceptional perception, while older clan customs vary between households."
   },
   {
     "title": "Passives",
@@ -3455,7 +3455,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#jyuuken-gentle-fist",
-    "text": "E-Rank Melee Link Piercing Opener Type: Clan Unarmed Taijutsu, Rank E Chakra: 8 Damage: (CHA/8+4)d4 Speed: 6 Requires: Byakugan Active Tags: Melee, Link, Piercing, Opener Effects This uses Ninjutsu Damage Bonus, instead of your Physical Damage Bonus, but all damage dealt is reduced by 20%. This technique reduces blocking’s effectiveness by 25%. If you strike an opponent wearing armor this attack cannot wound unless it was a called shot. Every time you hit someone with Jyuuken, you inflict Sealed Tenketsu 1. Half of Jyuuken’s damage is dealt directly to an opponent’s HP while the rest is dealt to their vitality as normal (or HP once their Vitality runs out). Compare the total damage to the opponent’s HP Wound thresholds. This may also be added to any Unarmed Taijutsu, Melee Taijutsu Attack, Combo Attack or Finisher providing all of the above effects with the following changes: Stamina Cost is replaced with a Chakra Cost, +8 (if it has both, add them together as a singular Chakra cost, without adding the normal +8), and increasing its Speed by +4. If used as part of an Unarmed Taijutsu, reduce all damage die by 2 steps, to a minimum of d4. Momentum: The combo jutsu gains all above effects of Jyuuken with the additions below The Stamina Cost is replaced with a Chakra Cost, +5 (if it has both, add them together as a singular Chakra cost, without adding the normal +5). On hit, the Sealed Tenketsu increases by 1 per Rank of the Jutsu above E (D = +1, C = +2, etc). Each damage die of the Combo Jutsu has its size reduced by 2 steps, to a minimum of d4 (d4-d6-d8-d10-d12-d20) Sealed Tenketsu This is a Status Effect, applied on hit, that penalizes Chakra Exhaustion rolls equal to its Severity, and half that (rounding down) to Stamina rolls. If you ever fail a Chakra Exhaustion roll while you have this status, whatever technique you were trying to use fails (but you advance in Fatigue as normal), and you lose Hit Points (not Vitality) equal to the Chakra cost of that technique. Sealed Tenketsu stacks fully with itself, but the victim's body naturally tries to correct its chakra flow under pressure. Reduce Sealed Tenketsu by 1 every 10 IC. Whenever the victim advances in Fatigue, reduce its Severity by their Chakra Control Ranks/4, minimum 1. D-Rank"
+    "text": "E-Rank Melee Link Piercing Opener Type: Clan Unarmed Taijutsu, Rank E Chakra: 10 Damage: (CHA/8+4)d4 Speed: 8 Requires: Byakugan Active Tags: Melee, Link, Piercing, Opener Effects This uses Ninjutsu Damage Bonus, instead of your Physical Damage Bonus, but all damage dealt is reduced by 20%. This technique reduces blocking’s effectiveness by 25%. If you strike an opponent wearing armor this attack cannot wound unless it was a called shot. Every time you hit someone with Jyuuken, you inflict Sealed Tenketsu 1. Half of Jyuuken’s damage is dealt directly to an opponent’s HP while the rest is dealt to their vitality as normal (or HP once their Vitality runs out). Compare the total damage to the opponent’s HP Wound thresholds. This may also be added to any Unarmed Taijutsu, Melee Taijutsu Attack, Combo Attack or Finisher providing all of the above effects with the following changes: Stamina Cost is replaced with a Chakra Cost, +10 (if it has both, add them together as a singular Chakra cost, without adding the normal +10), and increasing its Speed by +5. If used as part of an Unarmed Taijutsu, reduce all damage die by 2 steps, to a minimum of d4. Momentum: The combo jutsu gains all above effects of Jyuuken with the additions below The Stamina Cost is replaced with a Chakra Cost, +5 (if it has both, add them together as a singular Chakra cost, without adding the normal +5). On hit, the Sealed Tenketsu increases by 1 per Rank of the Jutsu above E (D = +1, C = +2, etc). Each damage die of the Combo Jutsu has its size reduced by 2 steps, to a minimum of d4 (d4-d6-d8-d10-d12-d20) Sealed Tenketsu This is a Status Effect, applied on hit, that penalizes Chakra Exhaustion rolls equal to its Severity, and half that (rounding down) to Stamina rolls. If you ever fail a Chakra Exhaustion roll while you have this status, whatever technique you were trying to use fails (but you advance in Fatigue as normal), and you lose Hit Points (not Vitality) equal to the Chakra cost of that technique. Sealed Tenketsu stacks fully with itself, but the victim's body naturally tries to correct its chakra flow under pressure. Reduce Sealed Tenketsu by 1 every 10 IC. Whenever the victim advances in Fatigue, reduce its Severity by their Chakra Control Ranks/4, minimum 1. D-Rank"
   },
   {
     "title": "( 八卦三十二掌 ) Hakke Sanjuuni Shou - Eight Trigrams Thirty-Two Palms",
@@ -3525,7 +3525,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#inuzuka",
-    "text": "Inuzuka Hunters and their ninken train together from an early age. Their partnership combines scent tracking, mobility and coordinated attacks."
+    "text": "Clan Creation Unique · Pack Pursuit Inuzuka Hunters and their ninken train together from an early age. Their partnership combines scent tracking, mobility and coordinated attacks."
   },
   {
     "title": "Passives",
@@ -3630,7 +3630,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#jugo-s-bloodline",
-    "text": "CANON BLOODLINE - RARE Descendants of Jūgo’s bloodline absorb natural energy involuntarily. Their bodies can reconfigure into weapons, armour and chakra-driven organs, but the same instincts can become dangerously aggressive under stress. Ember trains its bearers to treat mutation as a controlled combat tool rather than a loss of self."
+    "text": "Clan Creation Unique · Moult CANON BLOODLINE - RARE Descendants of Jūgo’s bloodline absorb natural energy involuntarily. Their bodies can reconfigure into weapons, armour and chakra-driven organs, but the same instincts can become dangerously aggressive under stress. Ember trains its bearers to treat mutation as a controlled combat tool rather than a loss of self."
   },
   {
     "title": "How This Heritage Works",
@@ -3777,7 +3777,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#kazekage-clan-jiton",
-    "text": "CANON CLAN / JITON Families descended from the old Kazekage preserve Magnet Release. Their name grants no current office; their controlled sand and metal remain powerful tools of defence and restraint. Starting Features Kazekage-blooded Jiton users begin with Elemental Aptitude for Fūton and Doton, and Elemental Affinity: Jiton, which includes Fūton and Doton. Your controlled medium can be iron sand, gold dust, mineral grit, or another plausible particulate source. The mechanics are unchanged unless a technique says otherwise."
+    "text": "Clan Creation Unique · Magnetic Crossfire CANON CLAN / JITON Families descended from the old Kazekage preserve Magnet Release. Their name grants no current office; their controlled sand and metal remain powerful tools of defence and restraint. Starting Features Kazekage-blooded Jiton users begin with Elemental Aptitude for Fūton and Doton, and Elemental Affinity: Jiton, which includes Fūton and Doton. Your controlled medium can be iron sand, gold dust, mineral grit, or another plausible particulate source. The mechanics are unchanged unless a technique says otherwise."
   },
   {
     "title": "Passives",
@@ -3889,7 +3889,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#narukami",
-    "text": "KEKKEI GENKAI · KOKURAITON (BLACK LIGHTNING RELEASE) · 2 UP The Narukami kept hounds in the flooded workings beneath Haven Ember. A dog could follow a missing miner as far as the water. A black hound could cross it, find the next pocket of air and bark until someone answered. Narukami apprentices still learn to call the hound home before they teach it to bite."
+    "text": "Clan Creation Unique · Ground Wire KEKKEI GENKAI · KOKURAITON (BLACK LIGHTNING RELEASE) · 2 UP The Narukami kept hounds in the flooded workings beneath Haven Ember. A dog could follow a missing miner as far as the water. A black hound could cross it, find the next pocket of air and bark until someone answered. Narukami apprentices still learn to call the hound home before they teach it to bite."
   },
   {
     "title": "Starting Features",
@@ -4001,7 +4001,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#senju",
-    "text": "Scattered Senju families preserve resilient chakra and broad shinobi training. Rare descendants manifest Mokuton, shaping living wood into structures, restraints and cover. Starting Features Senju begin with Elemental Aptitude for Suiton and Doton, and Elemental Affinity: Mokuton, which includes Suiton and Doton."
+    "text": "Clan Creation Unique · Graftwalker Scattered Senju families preserve resilient chakra and broad shinobi training. Rare descendants manifest Mokuton, shaping living wood into structures, restraints and cover. Starting Features Senju begin with Elemental Aptitude for Suiton and Doton, and Elemental Affinity: Mokuton, which includes Suiton and Doton."
   },
   {
     "title": "Passives",
@@ -4085,7 +4085,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#shakuton",
-    "text": "RARE KEKKEI GENKAI Scorch Release combines Fire and Wind into intense, drying heat. Its rare inheritors use it to penetrate defences and dehydrate opponents."
+    "text": "Clan Creation Unique · Satellite Sun RARE KEKKEI GENKAI Scorch Release combines Fire and Wind into intense, drying heat. Its rare inheritors use it to penetrate defences and dehydrate opponents."
   },
   {
     "title": "Passives",
@@ -4183,7 +4183,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#uzumaki",
-    "text": "Uzumaki descendants preserve strong vitality, chakra reserves and sealing traditions. Haven Ember relies on them for barriers, containment and rescue work. Starting Features Uzumaki may start with Elemental Affinity for Sealing Jutsu. As an Uzumaki, you can learn your Clan Jutsu regardless of Keywords."
+    "text": "Clan Creation Unique · Chain of Custody Uzumaki descendants preserve strong vitality, chakra reserves and sealing traditions. Haven Ember relies on them for barriers, containment and rescue work. Starting Features Uzumaki may start with Elemental Affinity for Sealing Jutsu. As an Uzumaki, you can learn your Clan Jutsu regardless of Keywords."
   },
   {
     "title": "Passives",
@@ -4274,7 +4274,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#yoton",
-    "text": "RARE KEKKEI GENKAI Lava Release survives in several forms, including magma, molten stone and volcanic pressure. Its inheritors reshape terrain and drive heat through solid defences. Starting Features A Yōton inheritor begins with Elemental Aptitude for Katon and Doton, and Elemental Affinity: Yōton, which includes Katon and Doton."
+    "text": "Clan Creation Unique · Faultworks RARE KEKKEI GENKAI Lava Release survives in several forms, including magma, molten stone and volcanic pressure. Its inheritors reshape terrain and drive heat through solid defences. Starting Features A Yōton inheritor begins with Elemental Aptitude for Katon and Doton, and Elemental Affinity: Yōton, which includes Katon and Doton."
   },
   {
     "title": "Passives",
@@ -4365,7 +4365,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#yuki",
-    "text": "CANON CLAN - RARE Yuki families preserve Hyōton, the fusion of Water and Wind. Their techniques form ice mirrors, weapons and structures used for movement, concealment and attack. Starting Features Yuki begin with Elemental Aptitude for Suiton and Fuuton, and Elemental Affinity: Hyōton, which includes Suiton and Fuuton."
+    "text": "Clan Creation Unique · Through the Looking Glass CANON CLAN - RARE Yuki families preserve Hyōton, the fusion of Water and Wind. Their techniques form ice mirrors, weapons and structures used for movement, concealment and attack. Starting Features Yuki begin with Elemental Aptitude for Suiton and Fuuton, and Elemental Affinity: Hyōton, which includes Suiton and Fuuton."
   },
   {
     "title": "Passives",
@@ -4379,7 +4379,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#hyouton-ice-release",
-    "text": "Yuki have the ability to use one of the coolest advanced chakra natures: ice release. This is obtained through a combination of water chakra and wind chakra. Ice Release combines the flexibility of water with the penetrating power of wind. You can convert any Suiton or Fuuton technique into a Hyouton technique, with the following effects: +8 Chakra cost. Blocking reduces the damage from Hyouton techniques by 25% Unless an individual jutsu specifies otherwise, Hyouton inflicts Piercing wounds. Hyouton's damage for the purpose of wounding is considered 15% higher, which stacks additively with any existing increases on converted jutsu (50%+15% = 65%). When you would inflict a wound with a Hyouton technique, you may instead decide not to, and inflict a “Permanent” Freeze to the limb the wound affected. Each leg affected this way can hold up to Immob 3, each Hand may hold up to Immob 3, for a total of 12 Immob applied to a target. Applied to the head or torso, this applies Suffocation without a limit. When the wound is applied, compared the location to the relevant Freeze effect (Immob for Legs and Arms, Suffocation for Torso and Head), and apply a severity equal to the wound category (Major=1,Severe=2,Critical=3). The Legs can only ever give a total of 6 Immob, as well as the arms. The Suffocation applied this way can fade naturally, but the Frozen Arms and Leg immob remains until the creature spends atleast an hour in a hot area thawing. You can forgo rolling any or all damage dice when using a Hyouton Technique. Instead, treat those dice as though they rolled their average result, rounded down (IE; a d4 would be a 2, a D6 a 3…). You must make the decision of how many dice to convert before you roll damage. Fuuton converted into Hyouton may not be used with a fan, and gains a gallon-of-water requirement equal to a third of its chakra cost. Gallons of Ice may be used instead of Gallons of Water to pay any part of the Jutsu’s Cost. Anything that creates Gallons of Water instead creates Gallons of Ice. Hyouton that use Ice to pay for its cost, or that create Ice, that hit an opponent apply an Immobilize penalty based on its Rank (E = 1, D = 2, C = 3, B = 4, A = 5). This penalty fades at a rate of 1 per 10 IC since the opponent was last hit with a Hyouton Jutsu. This only applies once per casting, even on persistent damage effects. If \"Water-Cutting Blade\" or “Fan of Wind” is turned into a Hyouton Jutsu, then it gains the following Upgrade: (3) Your weapon attacks count as Hyouton Jutsu for the purpose of fading Immobilize penalties."
+    "text": "Yuki have the ability to use one of the coolest advanced chakra natures: ice release. This is obtained through a combination of water chakra and wind chakra. Ice Release combines the flexibility of water with the penetrating power of wind. You can convert any Suiton or Fuuton technique into a Hyouton technique, with the following effects: Add 9 Chakra to the cost. Add 1 + Rank to the Delay. Hyouton damage reduces the effectiveness of all Blocking by 50%. Unless an individual jutsu specifies otherwise, Hyouton inflicts Piercing wounds. Hyouton’s damage for the purpose of wounding is considered 15% higher. When you would inflict a wound with a Hyouton technique, you may instead decide not to, and inflict a “Permanent” Freeze to the limb the wound affected. Each leg affected this way can hold up to Immob 3, each Hand may hold up to Immob 3, for a total of 12 Immob applied to a target. Applied to the head or torso, this applies Suffocation without a limit. When the wound is applied, compare the location to the relevant Freeze effect (Immob for Legs and Arms, Suffocation for Torso and Head), and apply a severity equal to the wound category (Major=1,Severe=2,Critical=3). The Legs can only ever give a total of 6 Immob, as well as the arms. The Suffocation applied this way can fade naturally, but the Frozen Arms and Leg immob remains until the creature spends at least an hour in a hot area thawing. You can forgo rolling any or all damage dice when using a Hyouton Technique. Instead, treat those dice as though they rolled their average result, rounded down (IE; a d4 would be a 2, a D6 a 3…). You must make the decision of how many dice to convert before you roll damage. Fuuton converted into Hyouton may not be used with a fan, and gains a gallon-of-water requirement equal to a third of its chakra cost. Gallons of Ice may be used instead of Gallons of Water to pay any part of the Jutsu’s Cost. Anything that creates Gallons of Water instead creates Gallons of Ice. Hyouton that use Ice to pay for its cost, or that create Ice, that hit an opponent apply an Immobilize penalty based on its Rank (E = 1, D = 2, C = 3, B = 4, A = 5). This penalty fades at a rate of 1 per 10 IC since the opponent was last hit with a Hyouton Jutsu. This only applies once per casting, even on persistent damage effects. If “Water-Cutting Blade” or “Fan of Wind” is turned into a Hyouton Jutsu, then it gains the following Upgrade: (3) Your weapon attacks count as Hyouton Jutsu for the purpose of fading Immobilize penalties."
   },
   {
     "title": "Living Ice",
@@ -4463,7 +4463,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#karashi-puppets",
-    "text": "PUPPET HERITAGE Karashi is Haven Ember’s workshop lineage of puppeteers. Its families teach chakra strings, balance and concealed mechanisms; other Hunters can also learn puppetry."
+    "text": "Clan Creation Unique · Matryoshka PUPPET HERITAGE Karashi is Haven Ember’s workshop lineage of puppeteers. Its families teach chakra strings, balance and concealed mechanisms; other Hunters can also learn puppetry."
   },
   {
     "title": "Passives",
@@ -5310,7 +5310,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#bakuton",
-    "text": "RARE KEKKEI GENKAI Bakuton inheritors turn chakra into explosive pressure. Corps demolition teams train them to direct blasts and breach defences without endangering their crews. Starting Features Bakuton users begin with Elemental Aptitude for Doton and Raiton and gain Elemental Affinity: Bakuton. Bakuton does not include Doton or Raiton in its Affinity and ordinary Doton or Raiton techniques cannot be converted into Bakuton unless a feature explicitly allows it. Damaging Bakuton techniques inflict Energy Wounds unless stated otherwise. When Sudden Attack modifies a Bakuton Taijutsu, increase that technique's Chakra cost by 3 per stack of Sudden Attack applied."
+    "text": "Clan Creation Unique · Backblast RARE KEKKEI GENKAI Bakuton inheritors turn chakra into explosive pressure. Corps demolition teams train them to direct blasts and breach defences without endangering their crews. Starting Features Bakuton users begin with Elemental Aptitude for Doton and Raiton and gain Elemental Affinity: Bakuton. Bakuton does not include Doton or Raiton in its Affinity and ordinary Doton or Raiton techniques cannot be converted into Bakuton unless a feature explicitly allows it. Damaging Bakuton techniques inflict Energy Wounds unless stated otherwise. When Sudden Attack modifies a Bakuton Taijutsu, increase that technique's Chakra cost by 3 per stack of Sudden Attack applied."
   },
   {
     "title": "Passives",
@@ -5506,7 +5506,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#haibara",
-    "text": "RARE KEKKEI GENKAI · HŌSHATON (RADIATION RELEASE) · 3 UP The Haibara family came to Haven Ember with a salvage crew. In the Wastes they had earned their share by finding cracks in bridge piers and buried cisterns. Their bloodline, Hōshaton, combines Fire and Lightning. Under a Haibara’s palm, a flaw in stone shows up as a dark line in a field of pale light. The Corps first hired them to inspect the gate hinges. The infirmary started sending for them when a Hunter came home with a piece of broken spearhead still in her shoulder. The family keeps that spearhead in a drawer with a bent nail, a fishhook and half a brass buckle. Before a Haibara apprentice goes out on a hunt, an elder hides one of the pieces in a block of potter’s clay. The apprentice must draw it from two angles and mark where to cut. The clay is cheap. The lesson matters when the next person on the table is someone they know. Among capture crews, a Haibara usually follows the quarry after it breaks sight. Older Hunters still ask which cousin they have drawn. In one branch of the family, a wounded beast that runs gets a tracer so the crew can bring it back alive. In another, losing a partner to a quarry they thought was finished is reason enough to strike again. Both branches eat at the same table when the hunt is over."
+    "text": "Clan Creation Unique · Half-Life RARE KEKKEI GENKAI · HŌSHATON (RADIATION RELEASE) · 3 UP The Haibara family came to Haven Ember with a salvage crew. In the Wastes they had earned their share by finding cracks in bridge piers and buried cisterns. Their bloodline, Hōshaton, combines Fire and Lightning. Under a Haibara’s palm, a flaw in stone shows up as a dark line in a field of pale light. The Corps first hired them to inspect the gate hinges. The infirmary started sending for them when a Hunter came home with a piece of broken spearhead still in her shoulder. The family keeps that spearhead in a drawer with a bent nail, a fishhook and half a brass buckle. Before a Haibara apprentice goes out on a hunt, an elder hides one of the pieces in a block of potter’s clay. The apprentice must draw it from two angles and mark where to cut. The clay is cheap. The lesson matters when the next person on the table is someone they know. Among capture crews, a Haibara usually follows the quarry after it breaks sight. Older Hunters still ask which cousin they have drawn. In one branch of the family, a wounded beast that runs gets a tracer so the crew can bring it back alive. In another, losing a partner to a quarry they thought was finished is reason enough to strike again. Both branches eat at the same table when the hunt is over."
   },
   {
     "title": "Starting Features",
@@ -5653,7 +5653,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#kaguya",
-    "text": "CANON CLAN Kaguya descendants inherit Shikotsumyaku, shaping their bones into armour, ammunition and weapons. Corps training helps them control its use and fight beside a crew. Starting Features Kaguya may start with Elemental Affinity for Clan/General Ninjutsu."
+    "text": "Clan Creation Unique · Bone Scabbard CANON CLAN Kaguya descendants inherit Shikotsumyaku, shaping their bones into armour, ammunition and weapons. Corps training helps them control its use and fight beside a crew. Starting Features Kaguya may start with Elemental Affinity for Clan/General Ninjutsu."
   },
   {
     "title": "Passives",
@@ -5793,7 +5793,7 @@
     "volume": "Clans & Lineages",
     "number": "III",
     "url": "/rules/clans/#uchiha",
-    "text": "CANON CLAN — 3 UP Uchiha families preserve the Sharingan and their fire techniques. The eye lets them read movement, imitate techniques and anticipate an opponent’s actions. Starting Features Uchiha begin with Elemental Aptitude for Katon and Elemental Affinity for Katon or Genjutsu. Genjutsu Affinity applies to either Diplomacy or Research when checking Genjutsu learning requirements, not both. Each Affinity rank reduces the chosen skill's requirement by 1. Count the reduction only once when checking a combined Diplomacy + Research requirement."
+    "text": "Clan Creation Unique · A Feint Within a Feint CANON CLAN — 3 UP Uchiha families preserve the Sharingan and their fire techniques. The eye lets them read movement, imitate techniques and anticipate an opponent’s actions. Starting Features Uchiha begin with Elemental Aptitude for Katon and Elemental Affinity for Katon or Genjutsu. Genjutsu Affinity applies to either Diplomacy or Research when checking Genjutsu learning requirements, not both. Each Affinity rank reduces the chosen skill's requirement by 1. Count the reduction only once when checking a combined Diplomacy + Research requirement."
   },
   {
     "title": "Passives",
@@ -7627,7 +7627,7 @@
     "volume": "Core Rules",
     "number": "I",
     "url": "/rules/core/#combat-example",
-    "text": "It may help if you read the Actions section of this chapter before reading this example. Using the example above, we had Shikamaru acting on IC 0, Ino on 4, and Choji on 10. Shikamaru spends his first action attacking Choji with a Speed 8 punch, meaning he'll act next on IC 8. To defend himself, Choji tries to dodge, though fails to do so. He's hit, and takes damage, but dodging pushed his next action back by 2, putting his next action on 12. Ino goes next, and begins forming handseals for a potent ninjutsu technique. It has a modified Seal Speed of 14, meaning she'll be ready to act on IC (4 + 14 =) 18. Shikamaru goes again, and uses a simple taijutsu technique with a speed of 12. Choji tries to dodge again, this time evading successfully. Shikamaru's next action will be on IC 20 (8+12), and Choji's on IC 14 (12+2, because he dodged). Choji's taking a bit of a beating, but Shikamaru's not hitting hard. He's worried about what Ino might be planning, though (she only had to declare that she was using a Perform Handseals action, not what jutsu it was for), so he disengages and rushes his other teammate, unleashing a powerful taijutsu technique with a speed of 20. Not wanting to take that kind of hit, Ino tries to dodge, and fails. Ino has to make a Chakra Control skill check against the damage of Choji's attack divided by 10, plus an additional 10. She rolls very well, and manages to succeed; had she failed, she would've automatically aborted her handseals action, meaning her next action would be on IC 15 (the attack happened on IC 14, +1 = 15), and if she wanted to use that technique she'd need to start over. Choji's next action won't come until IC 34 (14+20), whereas Ino's jutsu has been delayed until IC 20 (18+2). IC 20 comes up, and Shikamaru and Ino are both ready to go. It's too late for Shikamaru to do anything about Ino's jutsu; she's already completed the handseals, and this turn she'll be able to use it. Worse yet, he doesn't know if she'll be targeting him or Choji. If he'd had a little more time--for example, if he'd used a quicker move in place of the taijutsu technique he utilized last--he could declare Prepare Blocking at a Speed that would expire some time after Ino's action, allowing him to reliably defend himself if she chose to target him. That's not an option, so he goes for a quick punch at her (not wanting to make the same mistake as last time, that'll give him plenty of opportunity to prepare before Choji's next action). Ino uses her technique, a Speed 6 ninjutsu. Both try to dodge the other's technique. This means that Shikamaru will act on IC (20+8+2) 30, Ino on (20+6+2) 28, and Choji on 34."
+    "text": "It may help if you read the Actions section of this chapter before reading this example. Using the example above, we had Shikamaru acting on IC 0, Ino on 4, and Choji on 10. Shikamaru spends his first action attacking Choji with a Speed 8 punch, meaning he'll act next on IC 8. To defend himself, Choji tries to dodge, though fails to do so. He's hit, and takes damage, but dodging pushed his next action back by 2, putting his next action on 12. Ino goes next, and begins forming handseals for a potent ninjutsu technique. It has a modified Seal Speed of 14, meaning she'll be ready to act on IC (4 + 14 =) 18. Shikamaru goes again, and uses a simple taijutsu technique with a speed of 12. Choji tries to dodge again, this time evading successfully. Shikamaru's next action will be on IC 20 (8+12), and Choji's on IC 14 (12+2, because he dodged). Choji's taking a bit of a beating, but Shikamaru's not hitting hard. He's worried about what Ino might be planning, though (he knows the discipline, element, core Tag and Seal Speed, but she hasn’t named the jutsu), so he disengages and rushes his other teammate, unleashing a powerful taijutsu technique with a speed of 20. Not wanting to take that kind of hit, Ino tries to dodge, and fails. Ino has to make a Chakra Control skill check against the damage of Choji's attack divided by 10, plus an additional 10. She rolls very well, and manages to succeed; had she failed, she would've automatically aborted her handseals action, meaning her next action would be on IC 15 (the attack happened on IC 14, +1 = 15), and if she wanted to use that technique she'd need to start over. Choji's next action won't come until IC 34 (14+20), whereas Ino's jutsu has been delayed until IC 20 (18+2). IC 20 comes up, and Shikamaru and Ino are both ready to go. It's too late for Shikamaru to do anything about Ino's jutsu; she's already completed the handseals, and this turn she'll be able to use it. Worse yet, he doesn't know if she'll be targeting him or Choji. If he'd had a little more time--for example, if he'd used a quicker move in place of the taijutsu technique he utilized last--he could declare Prepare Blocking at a Speed that would expire some time after Ino's action, allowing him to reliably defend himself if she chose to target him. That's not an option, so he goes for a quick punch at her (not wanting to make the same mistake as last time, that'll give him plenty of opportunity to prepare before Choji's next action). Ino uses her technique, a Speed 6 ninjutsu. Both try to dodge the other's technique. This means that Shikamaru will act on IC (20+8+2) 30, Ino on (20+6+2) 28, and Choji on 34."
   },
   {
     "title": "Actions",
@@ -7690,7 +7690,7 @@
     "volume": "Core Rules",
     "number": "I",
     "url": "/rules/core/#perform-handseals",
-    "text": "(Speed Variable, Utility, Abort) Most ninjutsu and genjutsu techniques require the use of handseals, specialized hand signs that direct and mold the flow of chakra. Representing this, those jutsu have a Seal Speed listed in their description. That number, minus your DEX/10, gives you the modified seal speed, which is the Speed of your Perform Handseals action. However, other Speed-reducing effects do not apply to Perform Handseals. A Seal Speed of 0 means that while handseals are required, you can perform them so fast that the time required is negligible. Perform Handseals actions are necessary to perform most Ninjutsu and Genjutsu. You may forgo part, or all, of your DEX/10 reduction of Seal Speed if you wish (for example, with 40 DEX you could use Perform Handseals action for a Seal Speed 10 jutsu at anywhere between Speed 6 and Speed 10, as you pleased). Handseals require the use of both hands, and if they're interrupted for any reason you have to start over again. You can Dodge and perform any actions that do not require hands while performing handseals. If you take damage while forming handseals (between the declaration of your Perform Handseals action and when you actually use the jutsu), you must exceed 10 + (damage dealt / 10) on a Chakra Control skill roll to continue. Failure means you automatically Abort your Perform Handseals action."
+    "text": "(Speed Variable, Utility, Abort) Declare the discipline (Ninjutsu, Genjutsu, Sealing or Medical), element (including Non-Elemental), core Tag (Attack, Defence or Utility) and listed Seal Speed you’re preparing. For a conversion, declare the resulting element. You may keep the exact jutsu to yourself. Subtract up to DEX/10 from the listed Seal Speed, to a minimum of 0. Other Speed reductions do not apply to Perform Handseals. At Speed 0 you still form the seals. You may hold the seals or cast any jutsu matching all three categories with a listed Seal Speed no higher than the one prepared. For a slower jutsu, spend the difference in Seal Speed first. Apply DEX/10 only once. Handseals require both hands. You may Dodge or take actions that leave your hands free. If you take damage before casting, roll Chakra Control. You must beat 10 + (damage dealt / 10) or automatically Abort. If your seals are interrupted, start over."
   },
   {
     "title": "Perform Jutsu",
@@ -18575,7 +18575,21 @@
     "volume": "Chakra atlas",
     "number": "",
     "url": "/rules/jutsu/atlas/#chakra-chart-title",
-    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu Scorch beats Radiation. Weak against Dust. Scorch Shakuton Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Swift beats Boil. Weak against Ice. Swift Sokuton Radiation beats Void. Weak against Scorch. Radiation Hōshaton Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Boil beats Ice. Weak against Swift. Boil Futton Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Fire beats Wind. Weak against Water. Fire Katon Cinder beats Wood. Weak against Storm. Cinder Kaiton Wind beats Lightning. Weak against Fire. Wind Fūton Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Lightning beats Earth. Weak against Wind. Lightning Raiton Storm beats Cinder. Weak against Wood. Storm Ranton Earth beats Water. Weak against Lightning. Earth Doton Glass beats Vacuum. Weak against Explosion. Glass Garasuton Water beats Fire. Weak against Earth. Water Suiton Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Non-elemental Muzokusei Void beats Dust. Weak against Radiation. Void Kyoton Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra beats parent nature Senjutsu → All Ninjutsu Advanced release components"
+    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu"
+  },
+  {
+    "title": "Advanced release components",
+    "volume": "Chakra atlas",
+    "number": "",
+    "url": "/rules/jutsu/atlas/#chakra-natures",
+    "text": "Fire beats Wind. Weak against Water. Fire Katon Wind beats Lightning. Weak against Fire. Wind Fūton Lightning beats Earth. Weak against Wind. Lightning Raiton Earth beats Water. Weak against Lightning. Earth Doton Water beats Fire. Weak against Earth. Water Suiton Non-elemental Muzokusei Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Water + Wind Swift beats Boil. Weak against Ice. Swift Sokuton Wind + Lightning Boil beats Ice. Weak against Swift. Boil Futton Fire + Water Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Wind Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Earth + Lightning Glass beats Vacuum. Weak against Explosion. Glass Garasuton Earth Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Water Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Earth + Fire Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Wind + Earth Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Lightning + Water Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Water + Wind Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Earth + Water Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Earth + Lightning Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Fire + Wind + Earth Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Earth + Fire Scorch beats Radiation. Weak against Dust. Scorch Shakuton Fire + Wind Radiation beats Void. Weak against Scorch. Radiation Hōshaton Fire + Lightning Void beats Dust. Weak against Radiation. Void Kyoton Non-elemental Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Fire + Wind + Earth Cinder beats Wood. Weak against Storm. Cinder Kaiton Fire Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Earth + Water Storm beats Cinder. Weak against Wood. Storm Ranton Lightning Read clockwise. Each release beats the next."
+  },
+  {
+    "title": "Advanced release components",
+    "volume": "Chakra atlas",
+    "number": "",
+    "url": "/rules/jutsu/atlas/#chakra-schools",
+    "text": "Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra Senjutsu → All Ninjutsu Advanced release components"
   },
   {
     "title": "Hosaton Radiation",
@@ -18624,7 +18638,21 @@
     "volume": "Jutsu Compendium",
     "number": "IV",
     "url": "/rules/jutsu/#chakra-chart-title",
-    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu Scorch beats Radiation. Weak against Dust. Scorch Shakuton Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Swift beats Boil. Weak against Ice. Swift Sokuton Radiation beats Void. Weak against Scorch. Radiation Hōshaton Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Boil beats Ice. Weak against Swift. Boil Futton Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Fire beats Wind. Weak against Water. Fire Katon Cinder beats Wood. Weak against Storm. Cinder Kaiton Wind beats Lightning. Weak against Fire. Wind Fūton Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Lightning beats Earth. Weak against Wind. Lightning Raiton Storm beats Cinder. Weak against Wood. Storm Ranton Earth beats Water. Weak against Lightning. Earth Doton Glass beats Vacuum. Weak against Explosion. Glass Garasuton Water beats Fire. Weak against Earth. Water Suiton Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Non-elemental Muzokusei Void beats Dust. Weak against Radiation. Void Kyoton Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra beats parent nature Senjutsu → All Ninjutsu GETTING STARTED 04 ENTRIES Jutsu Rules ↗ The Eight Gates ↗ Shadow Clones ↗ Natural Chakra & Sage Mode ↗"
+    "text": "Ember Corps chakra natures, Feral and advanced releases, Sage traditions, weapon schools and taijutsu"
+  },
+  {
+    "title": "GETTING STARTED",
+    "volume": "Jutsu Compendium",
+    "number": "IV",
+    "url": "/rules/jutsu/#chakra-natures",
+    "text": "Fire beats Wind. Weak against Water. Fire Katon Wind beats Lightning. Weak against Fire. Wind Fūton Lightning beats Earth. Weak against Wind. Lightning Raiton Earth beats Water. Weak against Lightning. Earth Doton Water beats Fire. Weak against Earth. Water Suiton Non-elemental Muzokusei Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Water + Wind Swift beats Boil. Weak against Ice. Swift Sokuton Wind + Lightning Boil beats Ice. Weak against Swift. Boil Futton Fire + Water Vacuum beats Explosion. Weak against Glass. Vacuum Shinkūton Wind Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Earth + Lightning Glass beats Vacuum. Weak against Explosion. Glass Garasuton Earth Abyss beats Lava. Weak against Black Lightning. Abyss Shinenton Water Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Earth + Fire Magnetism beats Black Lightning. Weak against Lava. Magnetism Jiton Wind + Earth Black Lightning beats Abyss. Weak against Magnetism. Black Lightning Kokuraiton Lightning + Water Ice beats Swift, Wood. Weak against Boil, Lava. Ice Hyōton Water + Wind Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Earth + Water Explosion beats Glass, Dust. Weak against Vacuum, Wood. Explosion Bakuton Earth + Lightning Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Fire + Wind + Earth Lava beats Magnetism, Ice. Weak against Abyss, Dust. Lava Yōton Earth + Fire Scorch beats Radiation. Weak against Dust. Scorch Shakuton Fire + Wind Radiation beats Void. Weak against Scorch. Radiation Hōshaton Fire + Lightning Void beats Dust. Weak against Radiation. Void Kyoton Non-elemental Dust beats Scorch, Lava. Weak against Void, Explosion. Dust Jinton Fire + Wind + Earth Cinder beats Wood. Weak against Storm. Cinder Kaiton Fire Wood beats Storm, Explosion. Weak against Cinder, Ice. Wood Mokuton Earth + Water Storm beats Cinder. Weak against Wood. Storm Ranton Lightning Read clockwise. Each release beats the next."
+  },
+  {
+    "title": "GETTING STARTED",
+    "volume": "Jutsu Compendium",
+    "number": "IV",
+    "url": "/rules/jutsu/#chakra-schools",
+    "text": "Shadow Clones Genjutsu Medical Ninjutsu Fūinjutsu Sealing Eight Gates Senjutsu Wild Great Toad Serpent Roc Tortoise Moth Carrion Fungal Salamander Weapon jutsu Sword Club Polearm Fan Chain Dual Bow Thrown Taijutsu Unarmed Combo Grapple Chakra Senjutsu → All Ninjutsu GETTING STARTED 04 ENTRIES Jutsu Rules ↗ The Eight Gates ↗ Shadow Clones ↗ Natural Chakra & Sage Mode ↗"
   },
   {
     "title": "TAIJUTSU",
@@ -23636,371 +23664,294 @@
     "volume": "Uniques",
     "number": "II",
     "url": "/rules/uniques/#clan-creation-uniques",
-    "text": "These Uniques require the listed Primary Heritage. They cost 1 UP, may only be taken during character creation, and count toward the normal maximum of two Creation Uniques."
+    "text": "These Uniques require the listed Primary Heritage. They cost 1 UP, may only be taken during character creation, and count toward the normal maximum of two Creation Uniques. If you already had a Clan Creation Unique before this update, you may swap it for your Primary Heritage’s new Unique for free. Keep any upgrades you bought."
   },
   {
-    "title": "Sarutobi — A Thousand Lessons",
+    "title": "Clanless — Dog-Eared Field Manual",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#sarutobi-a-thousand-lessons",
-    "text": "Requires: Primary Heritage: Sarutobi Choose two different broad disciplines from Weapon, Taijutsu, Ninjutsu, and Genjutsu. For every 200 XP that you earn, you may learn 1 technique from your chosen discipline with a Rank equal to your Maxumum Known Rank - 1, at no cost.. Whenever your previous hostile Action used a different broad discipline from the hostile Action you are declaring, gain +2 Accuracy and +2 on its Stamina or Chakra Exhaustion roll."
+    "url": "/rules/uniques/#clanless-creation-unique",
+    "text": "Requires: Primary Heritage: Clanless Your manual is full of your crewmates’ sketches and corrections. A folded corner marks the play you’ve been drilling together. During hunt preparation or as a Downtime Action, rehearse one set play with a willing crewmate. Each of you records one non-Interrupt technique you know. Choose who opens and who follows. You can keep one play ready and may rewrite it during a Week’s Rest. Once per battle, the follower may use Prepare Combo (Speed 4, Utility). If they see the opener’s recorded technique resolve before their next non-Interrupt Action, they may immediately begin theirs as an Interrupt against the same target, hit or miss. For an attack pair, use the higher of the two Accuracy modifiers for both attacks and roll each separately. The follow-up attack counts as a Surprise Attack. Both hunters pay normal costs, Speed, handseals and Delay. Preparing spends the battle’s use. After performing the play, rehearse another before using this Unique again."
   },
   {
-    "title": "Fūma — Demon-Wind Savant",
+    "title": "Fūma — Shinobi’s Armory",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#fuma-demon-wind-savant",
-    "text": "Requires: Primary Heritage: Fūma Thrown Weapon Attacks gain +2 Accuracy and +20 yards maximum Range. After a thrown weapon misses or is Dodged, redirect one projectile to a second legal target within 10 yards at -1 Accuracy; it deals 75% Final Damage. If there is no second target, curve it back toward the original target for a second Defense at -3 Accuracy and 50% Final Damage."
+    "url": "/rules/uniques/#fuma-creation-unique",
+    "text": "Requires: Primary Heritage: Fūma You have always been a unique individual, and while your allies have focused on the art of the Shuriken, you have always had another idea in mind. Kunai and shuriken-like weapons each qualify for effects that name the other, including attaching explosive tags. You may also wield shuriken as melee kunai, including dual wielding. Use the melee kunai profile when you do. When you declare a Multi-Throw, you may declare a separate Multi-Throw against each of several targets in Range, up to your normal Multi-Throw limit in targets. Declare all targets and loads together. Each throw follows the normal weapon limit, uses its own weapons, costs, roll and defense, and resolves on the same IC. Add the final Speeds of all the throws to your IC."
   },
   {
-    "title": "Yotsuki — Thunder Bodyguard",
+    "title": "Funato — Sea Dragon Wake",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#yotsuki-thunder-bodyguard",
-    "text": "Requires: Primary Heritage: Yotsuki Take the Hit may include up to 4+(XP/100) yards of movement toward the protected creature. After a successful interception, gain +3 on the roll for your first valid Defensive Interrupt against the intercepted Attack and reduce Final Damage that reaches you by 15%. If you fully defend, the protected ally may immediately move up to 3 yards without increasing IC."
+    "url": "/rules/uniques/#funato-creation-unique",
+    "text": "Requires: Primary Heritage: Funato When you move through water, including the area of a maintained Suiton Environmental effect, you may leave a Wake along your exact path for 10 IC. Anyone following it can breathe, move at normal ground speed with a further 25% movement increase, and ignore that Suiton’s environmental effects along the route. You can use your own Wake once you have made it. Close a Wake as a Speed 2 Utility Action, or spend Speed 2 to maintain it beyond its normal duration. Each Wake you keep open adds 1 Upkeep. Enemies can follow an open Wake too."
   },
   {
-    "title": "Ouyoku — Star-Sight Prodigy",
+    "title": "Iburi — Breath of Smoke",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#ouyoku-star-sight-prodigy",
-    "text": "Requires: Primary Heritage: Ouyoku Junsugan activation is Speed 0 and its Upkeep is reduced by 2, minimum 0. Ignore the Visibility penalty from distance, darkness, smoke, or weather in addition to Junsugan's normal benefits. Search through Junsugan at Speed 0; on success, that creature cannot become Hidden from you by mundane means until the end of your next Action."
+    "url": "/rules/uniques/#iburi-creation-unique",
+    "text": "Requires: Primary Heritage: Iburi While Smoke Body is active, Hide in a willing ally’s clothing, armour or equipment as a Speed 5 action. Add +10 to your Stealth TN. The ally carries you as they move. Their movement preserves your Stealth and lets you continue Prepare Sneak Attack. A creature that saw you hide can Search normally. Anyone else must first inspect the ally (Speed 3, Espionage opposed by your Espionage +5). Success allows a Search. Each consecutive inspection after the first gains a cumulative +2 until the inspector takes another non-Interrupt Action."
   },
   {
-    "title": "Karatachi Family — Mist Commander",
+    "title": "Karatachi Family — Draw the Line",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#karatachi-family-mist-commander",
-    "text": "Requires: Primary Heritage: Karatachi Family Reduce Visibility penalties from mist, smoke, darkness, and weather by 4 for Awareness, Attack, and defensive rolls. Allies within 10 yards who can hear you reduce those same penalties by 2. Once per battle while inside mist or smoke, issue a Speed 3 command; up to two willing allies may immediately Search or move up to 3 yards without increasing IC."
+    "url": "/rules/uniques/#karatachi-family-creation-unique",
+    "text": "Requires: Primary Heritage: Karatachi Family Whenever you become Braced, you may name a creature within your melee weapon’s Reach and tell it to stay put. If it willingly tries to leave your Reach, you may give up Braced to meet it with a Basic Melee Attack as an Interrupt. Pay the attack’s normal costs and Speed. On a full hit, choose whether to deal damage and let it pass, or deal no damage and stop its movement at the edge of your Reach. On any other result it finishes moving normally. You can hold one creature this way at a time. Moving you, breaking Braced or forcing the creature back clears the challenge. The creature can also stay where it is and fight you."
   },
   {
-    "title": "Funato — Child of Open Water",
+    "title": "Ouyoku — Spotter",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#funato-child-of-open-water",
-    "text": "Requires: Primary Heritage: Funato While in a natural body of water, gain +2 Accuracy, +2 Dodge, +30% Movement, and +3 on Chakra Exhaustion rolls for Suiton. You may fight, make seals, and use ordinary equipment underwater without penalties caused solely by being submerged. A Suiton using at least 20 gallons of natural water reduces final Speed by 3 and Chakra cost by 5, minimum 1."
+    "url": "/rules/uniques/#ouyoku-creation-unique",
+    "text": "Requires: Primary Heritage: Ouyoku With Junsugan active, you may Search for yourself and one ally who can hear you. Roll once from your position with your normal modifiers. On success, both of you find the creature. The ally may act on your call immediately when choosing a target, but still measures Range, cover and the attack’s path from their own position. When you find a hidden creature with Search, you may immediately Observe it at Speed 0. Whenever you successfully Observe a creature, you may call out one detail you learned to an ally within earshot. That ally counts as having Observed the creature for their next Action against it."
   },
   {
-    "title": "Iburi — Cohesive Smoke",
+    "title": "Sarutobi — Weapon Kata",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#iburi-cohesive-smoke",
-    "text": "Requires: Primary Heritage: Iburi Smoke Body's Upkeep is reduced by 3, minimum 0. While active, ordinary forced movement against you is quartered, and you may pass through bars, mundane restraints, narrow openings, and gaps that smoke could reasonably traverse as ordinary movement. A Fūton Attack must fully hit to forcibly end Smoke Body."
+    "url": "/rules/uniques/#sarutobi-creation-unique",
+    "text": "Requires: Primary Heritage: Sarutobi Choose a kind of melee weapon during hunt preparation or at the start of a scene. For that scene, you may form handseals through weapon movements while wielding that kind of weapon. Use the jutsu’s normal Seal Speed. You must keep the weapon in hand through the cast. If you attack, Block or Parry with it before the seals are complete, you abort the cast."
   },
   {
-    "title": "Shiin — Memory Needle",
+    "title": "Shiin — Borrowed Face",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#shiin-memory-needle",
-    "text": "Requires: Primary Heritage: Shiin Kioku Sōshitsu gains +3 Accuracy and reduces final Speed by 2. On a full hit, you may block one memory as normal, two closely linked details from the same event, or the target's memory of one creature's current position and most recent Action for 10 IC. A target gains no cumulative bonus to recovery merely from having attempted recovery before."
+    "url": "/rules/uniques/#shiin-creation-unique",
+    "text": "Requires: Primary Heritage: Shiin Whenever Read Memory succeeds, you may keep one person from the memory as a reference for Henge and Borrowed Voice. You can wear a face the witness saw, speak in a voice they heard, and repeat anything that person said in the memory. Use the normal costs and disguise rolls. You may keep one reference at a time. While disguised as that person, you may turn the interrogation around. Ask the original witness one question in character and use Read Memory at speaking distance if they answer you. Pay its normal costs. An unwilling witness defends normally and recognises your voice as an imitation if they fully defend. Each witness can be questioned this way once per scene."
   },
   {
-    "title": "Kodon — Perfect Metabolizer",
+    "title": "Yotsuki — Cloud Escort",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#kodon-perfect-metabolizer",
-    "text": "Requires: Primary Heritage: Kodon The first Drug you take each combat has its Crash reduced by 75% instead of 25%, and beneficial Drug durations on you increase by 25%. Ignore the first ordinary interaction penalty each battle from having two different Drugs active at once. Once per combat when a Drug's Crash begins, delay the Crash by 20 IC; the Drug's benefit still ends normally."
+    "url": "/rules/uniques/#yotsuki-creation-unique",
+    "text": "Requires: Primary Heritage: Yotsuki Whenever Bodyguard’s Instinct brings you within reach of a willing ally and Take the Hit succeeds, you may trade places before the attack lands. Resolve the attack against you and use the ally’s new position to determine whether an Area still catches them. Each creature resolves the attack once. If you take damage from the intercepted attack, you may stay shoulder to shoulder with that ally. The next time they Move before your next non-Interrupt Action, you may follow their path up to the distance of a Speed 5 Move as a Speed 3 Movement Interrupt. You must both be free to move. This lets you cover the retreat even if the ally acts before you do."
   },
   {
-    "title": "Nara — Long Shadow",
+    "title": "Hokori — Particle Style Savant",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#nara-long-shadow",
-    "text": "Requires: Primary Heritage: Nara Increase the Range of Nara shadow techniques by CHA/5 yards and reduce their final Speed by 2. A shadow technique may bend around up to two obstacles or corners you can see, provided a continuous path of connected shadow plausibly reaches the target."
-  },
-  {
-    "title": "Yamanaka — Open Channel",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#yamanaka-open-channel",
-    "text": "Requires: Primary Heritage: Yamanaka Mind Network has no Upkeep for up to CHA/5 willing creatures, and linked creatures may communicate silently with you at conversational speed. When a linked ally declares a Defense, Search, or opposed Skill roll, spend 5 AP to grant +3 to that roll. Originate one non-damaging Yamanaka Clan Jutsu from the position of a willing linked ally within Network range; you pay all normal costs and make all rolls."
-  },
-  {
-    "title": "Kamizuru — Royal Hive",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#kamizuru-royal-hive",
-    "text": "Requires: Primary Heritage: Kamizuru Increase Swarm Pool by CHA2. Clan Jutsu that spend Swarm Pool cost 8 fewer Pool, minimum 0. After the Hive fully affects a hostile creature, restore 5 Swarm Pool and move the Hive up to CHA/20 yards without increasing IC."
-  },
-  {
-    "title": "Hokori — Steady Triangle",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#hokori-steady-triangle",
-    "text": "Requires: Primary Heritage: Hokori Gain +3 Accuracy with Jinton and +5 on checks to maintain it while interrupted. When declaring Jinton, reduce either Seal Speed or Delay by 6; this cannot reduce Seal Speed below the lineage's normal minimum or Delay below 1."
+    "url": "/rules/uniques/#hokori-creation-unique",
+    "text": "Requires: Primary Heritage: Hokori Effects that reduce or remove Seal Speed can reduce Jinton’s Seal Speed to 0, ignoring its usual minimum. You may use Jinton for a Sneak Attack whenever you meet the ordinary requirements. You also gain access to Jinton Conversion, detailed below. Jinton Conversion — Particle Style (塵遁) Fire compresses the boundary, Wind gives it shape, and Earth holds it together. When the boundary closes, everything caught inside begins to crumble into dust. If you have Three-Nature Equilibrium, you may convert a damaging Katon, Fuuton, or Doton Ninjutsu Attack to Jinton when you declare it. The attack must deal all its damage when it resolves. +10 Chakra and +5 IC Delay. The boundary is visible during the Delay. If you suffer a Major or worse Wound during that time, make a Chakra Control check at TN 20. On failure, the attack collapses and fails. The attack becomes Jinton, deals Energy Damage, and ignores Armor and DR. Double its Final Damage against unattended objects and created barriers. You may spend Calibration on it normally. If the technique is a single target attack, reduce its final damage and effects by 30%, and give it an Area equal to its Rank × 10 yards. If it already has an Area, increase that area by 10%. Katon — Compression. Replace Burn and Ignite with a +25% wounding bonus. Fuuton — Expansion. Replace the attack’s inherent Wounding bonus with +10 yards of Range. If it already has an Area, increase that Area by 50%, rounding down. Doton — Collapse. Replace the attack’s Stun and forced movement with making it unable to be blocked. If it destroys cover or a barrier that intercepted the attack, carry the excess damage through to the original target, who may defend normally."
   },
   {
     "title": "Hoshigaki — Blood in the Water",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#hoshigaki-blood-in-the-water",
-    "text": "Requires: Primary Heritage: Hoshigaki While submerged or standing in water, gain +2 Accuracy, +2 Dodge, and +30% Movement against a creature suffering Bleed or a Major+ Wound. You can sense the direction of such a creature within CHA yards through scent or taste in the water even without sight. When Feeding Pressure would grant AP after damaging such a creature in melee, gain 2 additional AP."
+    "url": "/rules/uniques/#hoshigaki-creation-unique",
+    "text": "Requires: Primary Heritage: Hoshigaki You may Search for or track a creature by scent if it suffers Bleed or has less than full HP. Use Survival in place of Awareness for a scent Search. In the same connected body of water, the scent can reach you from up to 5 miles away, even in darkness. Treat a creature suffering Bleed as one Stealth level lower when you hunt it by scent. An attack relying on that scent takes −2 Accuracy and still needs normal Range and a legal path. Whenever a creature you can see takes Bleed damage, gain 1 AP."
   },
   {
-    "title": "Silverhand — Headliner",
+    "title": "Insect Glaive Corps — Extract Exchange",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#silverhand-headliner",
-    "text": "Requires: Primary Heritage: Silverhand Your Rocker Soul expression is unusually intense. Violence: after you take damage, your next qualifying Attack gains +3 Accuracy, +15% Final Damage, and -2 final Speed. Melody: when your normal trigger occurs, the ally regains 4 AP and you gain 4 AP. Once per battle, switch between Violence and Melody at Speed 0; otherwise follow the normal Rocker Soul rules."
+    "url": "/rules/uniques/#insect-glaive-corps-creation-unique",
+    "text": "Requires: Primary Heritage: Insect Glaive Corps When you Recall your Kinsect, it can deliver its Extract to a willing ally within Dispatch Range. They carry one colour for 30 IC. Red applies to their attacks with one weapon they wield, Orange applies to Parries with that weapon and to forced movement as usual, and White grants its normal movement benefits. Giving a colour away does not refresh your own Extracts. Whenever you Vault within arm’s reach of that ally, you may exchange one colour you hold for theirs as you pass. Each colour keeps its remaining duration. If the exchange gives you all three colours, resolve Triple Up immediately. Only you can form Triple Up."
   },
   {
-    "title": "Samsara — Balanced Samsara",
+    "title": "Jashin Worshipper — Blood Covenant",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#samsara-balanced-samsara",
-    "text": "Requires: Primary Heritage: Samsara Switch Samsara modes as a Speed 2 Action. For 20 IC after switching, retain half of the numerical bonuses from the previous mode while gaining the new mode's normal benefits. Creation HP and Destruction damage bonuses do not stack with themselves. Use one non-ultimate numerical benefit of the opposite mode for a single Action without switching."
+    "url": "/rules/uniques/#jashin-worshipper-creation-unique",
+    "text": "Requires: Primary Heritage: Jashin Worshipper When you use Invocation, you may invite one willing ally within earshot to swear the Offering with you. Either of you can collect the Offering’s blood with Sacramental Blood. If you are standing inside your Consecrated Circle when your partner draws it, you may receive the fresh sample in your own hand. You share the usual collection limit. While your Blood Rite Link is active, your partner may perform a sacrifice in your place as a Speed 5 Utility Action. They choose how much HP to lose, up to 10% of their maximum HP, rounded down. The loss cannot be reduced. Resolve it once through your link under its normal damage cap and DR. It grants neither of you Devotion. The covenant ends when you change Offerings or either of you withdraws."
   },
   {
-    "title": "Jinrō — Leashed Hunger",
+    "title": "Jinrō — Packbreaker",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#jinro-leashed-hunger",
-    "text": "Requires: Primary Heritage: Jinrō Increase maximum Hunger to 8. Spend 1 Hunger to ignore one Bloodlust or urge restriction for the current Action and gain +3 on a Resistance or Genjutsu Defense against rage, appetite, or forced aggression involved in that Action. At Hunger 5+, Beast Form Physical Attacks gain +2 Accuracy and +15% Final Damage. Once per combat when you would be forced into uncontrolled aggression, gain 2 Hunger instead and remain self-directed until the end of your next Action."
+    "url": "/rules/uniques/#jinro-creation-unique",
+    "text": "Requires: Primary Heritage: Jinrō When you have Control and your Bite hits the creature you are Grappling, you may give up the Bite’s damage to drag it with you. Move up to the distance you would cover with a Move of Speed (5 + your current Control). Both of you must finish on supporting ground. You keep your grip and gain the usual Control on a full hit. The drag deals no Bite damage and cannot trigger Hunger or Wounds from damage. At the end of the drag, you may give up all your Control and release the Grapple to throw your victim a further 2 yards per point of Control spent. This is forced movement. The victim lands Prone."
   },
   {
-    "title": "Jashin Worshipper — Ritual Scar",
+    "title": "Kamizuru — Hive Memory",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#jashin-worshipper-ritual-scar",
-    "text": "Requires: Primary Heritage: Jashin Worshipper Self-inflicted HP damage paid to fuel Jashin techniques is reduced by 50%, minimum 1, but counts at its original value for effects that measure the sacrifice. After willingly paying HP for a Jashin effect, your next Jashin Attack before the end of your next Action gains +2 Accuracy and +10% Final Damage. The first time each combat you willingly reduce yourself below half HP, gain 5 AP."
+    "url": "/rules/uniques/#kamizuru-creation-unique",
+    "text": "Requires: Primary Heritage: Kamizuru When your bees damage a creature or Honey Mire Immobilizes it, you may leave bees on it. The creature may brush them off as a Speed 4 Utility Action once free of your Honey Mire. While the bees remain, you may Search for it through the Hive using Survival +5. On success, you may direct your bee techniques at it within their normal Range through an open path, even if you’ve lost sight of it."
   },
   {
-    "title": "Aburame — Queen-Bred Colony",
+    "title": "Namikaze — Flying Thunder Formula: Marking Throw",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#aburame-queen-bred-colony",
-    "text": "Requires: Primary Heritage: Aburame Increase Kikaichū Swarm maximum HP by CHA × 4. When you place a female insect, restore CHA × 2 Swarm HP and move the Swarm up to CHA/15 yards at Speed 0. Once per battle when the Swarm would fall to 0 HP, it remains at CHA HP instead; this does not protect it from an effect that explicitly annihilates the colony."
+    "url": "/rules/uniques/#namikaze-creation-unique",
+    "text": "Requires: Primary Heritage: Namikaze Link Technique Mark to a Basic Attack with one thrown kunai (+5 Chakra, +3 Speed). A hit marks the creature, even if it pulls the blade free. On a miss, the defender places the blade on a surface within 1 yard of where they defended. You may mark that surface if one is available. Calculate damage with the throw’s original Speed and half your PDB. The throw cannot Wound. Apply normal mark concealment and Upkeep. Pay for any subsequent jump separately."
   },
   {
-    "title": "Aburame — Silent Host",
+    "title": "Nara — Borrowed Shadow",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#aburame-silent-host",
-    "text": "Requires: Primary Heritage: Aburame Kikaichū used for scouting gain +5 Stealth and Awareness and may Search from their own position using your Awareness. Clan Ninjutsu originating from a Swarm in Stealth do not reveal your body unless the technique requires your visible position. Hostile Clan Jutsu originating from a Swarm in Stealth gain +3 Accuracy."
+    "url": "/rules/uniques/#nara-creation-unique",
+    "text": "Requires: Primary Heritage: Nara When you declare Shadow Imitation, choose a willing ally you can see within its Range. Your shadow may extend from theirs to one target you both see. Measure the usual surface path and casting Range from the ally. Roll your own attack, pay the costs and direct the victim normally. While the bind lasts, measure its breaking distance from the ally. Moving the ally changes the path but does not make the victim copy their movements."
   },
   {
-    "title": "Akimichi — Heavyweight Prodigy",
+    "title": "Samsara — The Life I Left Behind",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#akimichi-heavyweight-prodigy",
-    "text": "Requires: Primary Heritage: Akimichi While Baika or Cho Baika is active, every full 5 points of X grants +5% Final Damage to melee Taijutsu and +1 yard Reach, maximum +25% and +5 yards. Reduce forced movement against you by X/2 yards. After moving at least 5 yards in one direction, your next Akimichi melee Attack gains +2 Accuracy, -3 final Speed, and Knockback +2."
+    "url": "/rules/uniques/#samsara-creation-unique",
+    "text": "Requires: Primary Heritage: Samsara During hunt preparation, choose one non-Heritage technique you know. Give it to one of your Past Life Echoes and write down who you were when you learned it. In its place, prepare one non-Heritage technique of the same discipline, of equal or lower rank and XP cost, for which you meet all prerequisites. With Samsara Eye closed or a different Echo active, you know the original technique. While the chosen Echo is active, you know the prepared technique instead. You may switch Echoes normally. You must remain in the right Echo to finish a cast or pay its Upkeep. Neither version grants permanent purchases or refreshes limited uses. Choose a new pair during a Week’s Rest."
   },
   {
-    "title": "Akimichi — Pill-Hardened",
+    "title": "Silverhand — Encore",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#akimichi-pill-hardened",
-    "text": "Requires: Primary Heritage: Akimichi Reduce Fatigue and Poison caused by Three-Coloured Pill drawbacks by 2, minimum 0. The first Pill you consume each mission is Speed 0. Once per Pill colour after its benefit ends, recover CP equal to RES/5, minimum 2. This cannot reduce a drawback or cost explicitly marked as unreducible."
+    "url": "/rules/uniques/#silverhand-creation-unique",
+    "text": "Requires: Primary Heritage: Silverhand Whenever an ally within earshot finishes an action that triggers your Rocker Soul, or you take damage that triggers Violence, you may hold the benefit as an Encore. Write down the triggering ally for Melody or the attacker for Violence. You can hold one Encore. The next trigger makes you choose whether to keep the old one or take the new one. When you next complete a Silverhand jutsu this battle, release the Encore. With Melody, divide the stored AP from that trigger between willing allies who can hear the performance, including yourself. With Violence, choose one willing hunter who can hear you. They may immediately make a Basic Melee Attack against the recorded attacker as an Interrupt if it is within Reach, paying its full costs and Speed. That attack uses the stored Violence benefit. Taking an Encore spends the original trigger, and an Encore cannot start another."
   },
   {
-    "title": "Hyūga — Pure Byakugan",
+    "title": "Vanguard Corps — Second Draw",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#hyuga-pure-byakugan",
-    "text": "Requires: Primary Heritage: Hyūga While Byakugan is active, double its visual range and gain +3 Dodge against visible single-target Attacks. Ignore 3 points of penalties caused by smoke, darkness, distance, or partial visual obstruction when Byakugan can plausibly see through or around the interference. When a creature within Byakugan range becomes Hidden, make the reactive Search at Speed 0 with +4."
+    "url": "/rules/uniques/#vanguard-corps-creation-unique",
+    "text": "Requires: Primary Heritage: Vanguard Corps You begin with two Vanguard Arms bound to the same arsenal seal. Build each under the normal starting Arm rules and choose a qualifying Hunting Discipline for each. Draw either at the start of a scene. The other stays sealed. Only the drawn Arm and its Discipline are active. Whenever you gain a Hunter’s Opening, you may seal the Arm in your hands and draw the other at Speed 0. The Opening carries over. You can spend it normally on your next Melee Weapon Attack against that enemy, using the new Arm and its Discipline. You must be able to wield the new Arm when you draw it. Each Arm keeps its own Durability and receives its own Corps Refit. Changing Disciplines clears stored resources as usual. Drawing an Arm never repairs it, reloads it or repeats a start-of-scene benefit. If you know Adaptive Arsenal, its once-per-scene Speed 5 switch can also draw the other Arm without an Opening."
   },
   {
-    "title": "Hyūga — Gentle Fist Prodigy",
+    "title": "Yamanaka — Mind the Body",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#hyuga-gentle-fist-prodigy",
-    "text": "Requires: Primary Heritage: Hyūga Gentle Fist hits apply +2 additional Sealed Tenketsu. Against Sealed Tenketsu 4+, Gentle Fist gains +2 Accuracy. Against Sealed Tenketsu 6+, it also counts as +15% higher for Wounding and costs 2 less Chakra, minimum 1."
+    "url": "/rules/uniques/#yamanaka-creation-unique",
+    "text": "Requires: Primary Heritage: Yamanaka Whenever your Mind Body Switch succeeds, you may leave one willing member of your Mind Network in charge of your own body. They decide whether to accept when you declare the technique. Until you return, they may spend their own Move actions to move your body instead of theirs and may use their own IC to Dodge an attack against it. Use your body’s movement and Dodge modifiers. A single Dodge defends one body. The caretaker stays conscious in their own body and chooses which body acts each time. They cannot use your jutsu, spend your resources, speak for you or make your body attack. Severing the Mind Network ends their control immediately. All consequences of the enemy breaking Mind Body Switch still apply."
   },
   {
-    "title": "Inuzuka — Twin-Born Bond",
+    "title": "Aburame — Field Colony",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#inuzuka-twin-born-bond",
-    "text": "Requires: Primary Heritage: Inuzuka Begin combat with a shared 6 AP Bond pool. Only you or your Ninken may spend Bond AP, and only on Ninken command costs or paired Clan Jutsu. Ninken commands cost 2 fewer AP, minimum 0. When you and your Ninken both damage the same creature before your next Action, the second hit gains +2 Accuracy and +15% Final Damage."
+    "url": "/rules/uniques/#aburame-creation-unique",
+    "text": "Requires: Primary Heritage: Aburame Whenever you touch a willing creature, you may leave a field colony in their clothes as a Speed 4 Utility Action. You can maintain one field colony within Living Colony’s normal working range. While it remains there, your insects can examine the carrier, perform Stabilise or administer a dose you left with them. Use your Medicine and IC. Supply the normal First Aid Kit or spend active Swarm HP equal to Stabilise’s final Speed, leaving at least 1 HP. When the carrier enters your active Swarm, you may transfer the field colony and any unused dose to another willing creature inside it. Anyone who discovers the insects may brush them off as a Speed 4 Utility Action. The medicine stays with the insects."
   },
   {
-    "title": "Inuzuka — Alpha Scent",
+    "title": "Akimichi — Wrecking Ball",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#inuzuka-alpha-scent",
-    "text": "Requires: Primary Heritage: Inuzuka You and your Ninken gain +6 Awareness and Survival to track by scent. A creature either of you has smelled during the current scene cannot become Hidden from both of you through mundane Stealth within AGI × 5 yards unless its scent is specifically masked. Mark Scent — Speed 2: mark a creature within 3 yards that either of you can smell. For 20 IC, you and your Ninken gain +2 Accuracy and +20% Movement when moving directly toward it."
+    "url": "/rules/uniques/#akimichi-creation-unique",
+    "text": "Requires: Primary Heritage: Akimichi While Baika is active, whenever Mass Is Momentum makes a target choose Brace or Yield, you may follow a target that Yields for the distance it actually moves. You finish within Reach and stop at the same obstacles. The movement costs no additional IC and cannot itself trigger Mass Is Momentum. If the target Braces instead, you may give up the increased Wounding to lift one willing adjacent ally of smaller size and launch them past it. Place the ally on clear ground within your enlarged melee Reach. They must be free to move. Resolve your attack’s ordinary damage. The defender chooses whether to give ground, but you decide what to do with the space."
   },
   {
-    "title": "Senju — Deep Roots",
+    "title": "Ballistic Corps — Covering Fire",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#senju-deep-roots",
-    "text": "Requires: Primary Heritage: Senju Your Mokuton terrain and created objects gain +50% HP and +10 DR. When a hostile creature moves at least 3 yards through Mokuton terrain you created, increase its Immobilization by 2 after the movement resolves. Root Surge — Speed 3 Interrupt: when a hostile creature enters or begins an Action inside your Mokuton terrain, move it up to 3 yards within that terrain or apply Immobilization 2. This cannot move it outside the Mokuton area."
+    "url": "/rules/uniques/#ballistic-corps-creation-unique",
+    "text": "Requires: Primary Heritage: Ballistic Corps Whenever you Reload your Hunter Arm, you may reserve one loaded round for a covering shot. Choose a visible creature within the normal Range of a Basic Ballistic Attack and declare whether you are covering its approach or its retreat. If it willingly finishes movement closer to you on an approach, or farther away on a retreat, you may spend the round to make that attack as an Interrupt. Use its normal Accuracy, Speed, costs, Range and cover from the creature’s new position. Until you fire or stand down, that round is unavailable for any other shot. Changing magazines, losing sight of the creature or voluntarily moving ends your watch and releases the round. A covering shot grants no Loaded for the Hunt choice. A gunner who wants to move can stand down freely."
   },
   {
-    "title": "Senju — Senju Vitality",
+    "title": "Futton — Pressure Cooker",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#senju-senju-vitality",
-    "text": "Requires: Primary Heritage: Senju Increase maximum Vitality by RES × 2 and maximum HP by RES. Gain +2 on Stamina and Chakra Exhaustion rolls. When you take the Rest action while touching Mokuton you created, recover an additional RES × 2 Vitality and reduce Stun by 3."
+    "url": "/rules/uniques/#futton-creation-unique",
+    "text": "Requires: Primary Heritage: Futton When you Link Critical Pressure to a declaration, you may vent only part of the engine. Choose how much Steam to release, at least 1, and use that number as X. Pay Critical Pressure’s full Speed increase and keep the remaining Steam. After the action resolves, you may spend 1 of the Steam you kept to switch Boil Modes immediately. A hunter in Pressure Mode can use a short burst of Propulsion to get into the room and arrive in Corrosion Mode with Steam still in reserve. Steam gained from that action is available normally afterward, but cannot pay for this switch."
   },
   {
-    "title": "Uzumaki — Adamantine Soul",
+    "title": "Hōzuki — Undertow",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#uzumaki-adamantine-soul",
-    "text": "Requires: Primary Heritage: Uzumaki Adamantine Sealing Chains gain +3 on Grapple, Restrain, and sealing rolls and +50% effective durability for barriers and defensive uses. Successful restraints with your Adamantine Sealing Chains increase Immobilization by 2 after resolving. Reduce final Speed of Chain and Fūinjutsu Actions against a creature currently restrained by your Chains by 2."
+    "url": "/rules/uniques/#hozuki-creation-unique",
+    "text": "Requires: Primary Heritage: Hōzuki Whenever True Hydrification lets you flow after a hit, you may spend the gallon to leave a puddle where you started. The next time you flow this scene, you may return to that puddle through connected battlefield water instead of taking the usual movement. The water path must be clear and no longer than your remaining Water Reserve in yards, measured before paying for that flow. As a Speed 4 Utility Action, you may pour up to 5 gallons from your reserve to lay a continuous trail on the ground, 1 yard per gallon. An enemy can break the route by removing the water from any stretch. You may keep one return puddle at a time. Returning consumes it. Raiton and attacks that do not trigger True Hydrification still cannot start a flow."
   },
   {
-    "title": "Uzumaki — Red-Haired Vitality",
+    "title": "Hyūga — Pale Fist Imitation",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#uzumaki-red-haired-vitality",
-    "text": "Requires: Primary Heritage: Uzumaki Increase maximum HP by CHA × 2 and maximum Vitality by RES. Gain +2 on Chakra Exhaustion rolls. Once per combat when a Chakra Exhaustion failure would increase Fatigue, spend HP equal to CHA/2 to reduce that Fatigue increase by 1 and Chakra Exhaustion penalty increase by 1. The first time each battle you fall below half HP without being incapacitated, recover CHA HP."
+    "url": "/rules/uniques/#hyuga-creation-unique",
+    "text": "Requires: Primary Heritage: Hyūga While Byakugan is active, use Chakra Control in place of Medicine when you diagnose or Stabilise a living creature you touch. After you successfully Stabilise them, you may reopen as many Sealed Tenketsu as one full Gentle Fist hit would close. Pay the normal Speed and consume the kit. Whenever you would apply Sealed Tenketsu with Gentle Fist, you may instead close the flow around one Bleeding Wound you can reach on a willing patient. Pay for the strike normally and deal no damage. Its Bleed stops dealing damage while those points remain closed, but the patient takes the full Sealed Tenketsu severity. Proper treatment ends the Bleed normally. Reopening the points early allows the untreated Bleed to resume. Finally, whenever you would apply Sealed Tenketsu with a Taijutsu or attack using the Gentle Fist, you may instead apply that many ranks of Bleed + 1. Your Unarmed damage can be either Energy, Blunt or Slashing while using Jyuken, or Hyuga Clan Jutsu."
   },
   {
-    "title": "Kazekage Clan / Jiton — Iron Sand Heir",
+    "title": "Inuzuka — Pack Pursuit",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#kazekage-clan-jiton-iron-sand-heir",
-    "text": "Requires: Primary Heritage: Kazekage Clan / Jiton Increase Prepared Sand Reserve by 20 + CHA gallons. Drawing up to half your Reserve is Speed 0. When Sand successfully Parries an Attack, retain all material and gain +3 Accuracy on your next Jiton Attack against that attacker. Once per battle, if at least 5 gallons of prepared Sand are within 3 yards when an Attack is declared against you, spend 3 AP to attempt a Sand Parry even if you had not prepared one."
+    "url": "/rules/uniques/#inuzuka-creation-unique",
+    "text": "Requires: Primary Heritage: Inuzuka A creature found by your joint Search or marked by your Ninken’s Dynamic Marking becomes your quarry. For a joint Search, one partner Searches normally and signals a successful finding to the other within sight or earshot. Once per 10 IC, after the quarry voluntarily moves, either partner who saw it move may follow up to half the distance as a Speed 3 Movement Interrupt. End closer along a legal path. Pay the normal command cost if the Ninken follows. Choose one quarry at a time. Losing its trail ends the pursuit."
   },
   {
-    "title": "Kazekage Clan / Jiton — Polarity Savant",
+    "title": "Jūgo's Bloodline — Moult",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#kazekage-clan-jiton-polarity-savant",
-    "text": "Requires: Primary Heritage: Kazekage Clan / Jiton Increase the maximum Magnetize severity of effects you apply to 5. Opposite charges at combined severity 4+ grant both Magnetic Pressure benefits instead of one: +3 forced movement and +10% Wounding. At combined severity 6+, improve those benefits to +5 forced movement and +15% Wounding. After charged creatures or objects interact, shift 1 severity of one charge you applied to another legal target within 5 yards."
+    "url": "/rules/uniques/#jugo-s-bloodline-creation-unique",
+    "text": "Requires: Primary Heritage: Jūgo's Bloodline Whenever a hostile action triggers Adaptive Mutation or successfully Grapples one of your mutated regions, you may shed the affected region’s ordinary mutation before you reshape it. Leave the shed part in your space and free its assigned Mutation Ranks. If a physical Grapple or restraint held you solely by that region, it keeps the shed part. Other holds and effects still apply. If Adaptive Mutation triggered, resolve its usual one-region Shape Change. A Grab alone only lets you shed the region. You may shed once per 10 IC. Once during the scene, you may touch one of your shed parts and use Shape Change to grow its former mutation on a matching region. Reassign your own available ranks as usual. If it was a primed Combat Morph, it returns primed. Shed parts have no passive benefits of their own and decay at scene end."
   },
   {
-    "title": "Shakuton — Sun-Blooded",
+    "title": "Kazekage Clan / Jiton — Magnetic Crossfire",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#shakuton-sun-blooded",
-    "text": "Requires: Primary Heritage: Shakuton You are immune to environmental heat created by your own Shakuton. Increase maximum Scorch Orbs by 2 and begin combat with two additional Orbs. When spending an Orb, gain +3 on the associated Chakra Exhaustion roll and reduce that Action's final Speed by 1. Once per combat when you would reach 0 Orbs, regain 1 Orb after the current Action resolves."
+    "url": "/rules/uniques/#kazekage-clan-jiton-creation-unique",
+    "text": "Requires: Primary Heritage: Kazekage Clan / Jiton Whenever you disarm a creature of a metal weapon with Electromagnetic Dominance, or retrieve an unattended metal weapon with it, you may suspend one such weapon inside your controlled sand instead of bringing it to hand. Keep up to two suspended weapons. Their owners can take them back by picking them up normally if they reach the sand. When you declare a Basic Thrown Weapon Attack, you may launch one suspended weapon from its actual position if you can see it. You must be able to throw that weapon normally. Use its Range, your Accuracy, and the usual Speed and costs. If the target carries a Magnetize charge, choose the weapon’s charge as Positive 1 or Negative 1 before rolling and apply the normal polarity rules. The weapon leaves the sand when fired."
   },
   {
-    "title": "Shakuton — Desert Executioner",
+    "title": "Narukami — Ground Wire",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#shakuton-desert-executioner",
-    "text": "Requires: Primary Heritage: Shakuton Against Dehydration 3+, damaging Shakuton gains +2 Accuracy and counts as +20% higher for determining Wounds instead of the lineage's normal +10%. When you Wound a creature at Dehydration 3+, increase its Dehydration by 1 after the Wound resolves. Against Dehydration 5+, damaging Shakuton ignores 10 DR and treats Armor Absorption as 10% lower."
+    "url": "/rules/uniques/#narukami-creation-unique",
+    "text": "Requires: Primary Heritage: Narukami When a damaging hit from your Kokuraiton would grant an Arc, you may spend the jump to take the hound’s place. Your Black Lightning Hound must be visible and within Arc range of the creature struck, with a clear path for the bolt between them. You and the hound exchange spaces and the chain ends. You must be within normal hound control distance of each other. Both must be free to move and both spaces legal. The hound releases anything it holds before the swap and must finish within its control distance."
   },
   {
-    "title": "Yōton — Volcanic Body",
+    "title": "Senju — Graftwalker",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#yoton-volcanic-body",
-    "text": "Requires: Primary Heritage: Yōton Gain 3 additional ranks of Heat Resistance at no XP cost. While Lava Armour or another self-coating Yōton effect is active, gain +8 DR and reduce forced movement against you by 4 yards. A creature that damages you with an adjacent unarmed or melee Physical Attack takes Yōton damage equal to CHA/5 after its Attack resolves."
+    "url": "/rules/uniques/#senju-creation-unique",
+    "text": "Requires: Primary Heritage: Senju When you Move while touching a wall, dome or tree you created with Mokuton, you may pass through its wood and emerge anywhere on the same continuous structure that you can reach with that Move. Measure the full distance through the wood. You may take one willing creature touching you at half movement. When travelling together, both of you must emerge into open space before the action ends. Separate roots or trees need a physical connection to count. When travelling alone, you may end your Move inside the wood and Hide using the normal Stealth rules. You cannot attack or perform handseals while concealed this way. If that section is destroyed, you lose Stealth and emerge in the nearest open space."
   },
   {
-    "title": "Yōton — Expression Prodigy",
+    "title": "Shakuton — Satellite Sun",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#yoton-expression-prodigy",
-    "text": "Requires: Primary Heritage: Yōton Choose the Volcanic Expression selected by your Heritage. Magma: +15% Wounding against targets in your Magma. Quicklime: each application gains +2 Immobilization, and breaking free from your Quicklime costs +2 final Speed. Rubber: defensive barriers gain +20% effectiveness and forced movement gains +3 yards; you may redirect that forced movement by up to 90 degrees."
+    "url": "/rules/uniques/#shakuton-creation-unique",
+    "text": "Requires: Primary Heritage: Shakuton As a Speed 4 Utility Action, station one of your Scorch Orbs at a visible point within 10 yards or give it to a willing ally there. When you declare a single-target Shakuton Projectile, you may spend that orb to fire from its position. You must see the target, and the shot needs a clear path and normal Range from the orb. A bearer may spend it first on Heat Shield. Only one orb can be stationed at a time and it counts toward your cap. Whenever you would gain a Scorch Orb at your cap, you may instead move your stationed Orb up to 10 yards to a visible point along a clear path, or pass it to a willing creature within that distance."
   },
   {
-    "title": "Hōzuki — Living Water",
+    "title": "Uzumaki — Chain of Custody",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#hozuki-living-water",
-    "text": "Requires: Primary Heritage: Hōzuki Suika no Jutsu reduces ordinary non-Energy Physical damage to 10% after defenses instead of 20%. While hydrated, gain +2 Dodge against non-Raiton Physical Attacks and may escape ordinary Grapples, restraints, bars, or gaps that liquid could pass through as Speed 3. Raiton retains all normal hard-counter effects."
+    "url": "/rules/uniques/#uzumaki-creation-unique",
+    "text": "Requires: Primary Heritage: Uzumaki Whenever you Restrain a creature with your Bonded Chain, you may fasten the free end to solid terrain within Chain Range as a Speed 4 Utility Action. Record the length of chain between captive and anchor. The captive may move within that length as far as the existing restraint permits and escapes under its usual rules. A successful Escape, destruction of the anchor or your release ends the hold. While anchored, that chain remains committed to the restraint. It gains Tension normally when the captive attempts to Escape or spends Chakra. While touching the chain, you may spend 1 Tension as a Speed 4 Utility Action to reel up to 5 yards of chain toward the anchor along a clear path. You may step away and leave the captive tethered, but cannot spend Tension or control the chain remotely."
   },
   {
-    "title": "Hōzuki — Water Gunner",
+    "title": "Yōton — Faultworks",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#hozuki-water-gunner",
-    "text": "Requires: Primary Heritage: Hōzuki Hōzuki projectile and Water Gun-style Attacks, ignore 15 DR, and increase maximum Range by 25%. After using internal Water Reserve for an Attack, recover 3 gallons. When a Water Gun-style Attack fully hits, ricochet or split the shot toward a second legal target within 10 yards at -2 Accuracy for 50% Final Damage without paying the technique's Action Speed again."
+    "url": "/rules/uniques/#yoton-creation-unique",
+    "text": "Requires: Primary Heritage: Yōton When a Yōton Area resolves, you may shape a continuous strip 1 yard wide inside it into safe footing for the rest of the scene. The strip is spared that casting’s damage and terrain effects. Magma cools into a stone causeway. Quicklime sets into steps that climb up to 3 yards. Rubber forms a springboard that lets a creature taking a Move launch up to 3 yards across or upward as part of its normal movement. Anyone may use the route. A new strip replaces the last."
   },
   {
-    "title": "Yuki — Mirror-Born",
+    "title": "Yuki — Through the Looking Glass",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#yuki-mirror-born",
-    "text": "Requires: Primary Heritage: Yuki While at least two Demonic Ice Mirrors are active, gain +3 Dodge and +2 Accuracy with Hyōton and Senbon. Moving from one piece of created Ice or Mirror to another within your normal Living Ice movement allowance does not increase IC. After doing so, your next Hyōton Attack gains -3 final Speed and +25% Range."
+    "url": "/rules/uniques/#yuki-creation-unique",
+    "text": "Requires: Primary Heritage: Yuki Whenever you enter one of your Demonic Ice Mirrors, you may pull one willing creature touching you through to another mirror, or send them through while you remain at the entrance. Pay the usual movement, use a clear landing beside the exit, and respect all restrictions on moving either creature. Additionally, when you take Observe from your mirrors, choose two mirrors you can use and describe the view through one appearing on the face of the other. Until you next Move or the connection breaks, anyone looking into that glass can see what the first mirror sees. You may lead a partner to the entrance by sight, show them the landing, then send them through. The image grants no attack origin. In a mirror cage, choose two points on its boundary."
   },
   {
-    "title": "Yuki — Winter Child",
+    "title": "Karashi (Puppets) — Matryoshka",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#yuki-winter-child",
-    "text": "Requires: Primary Heritage: Yuki Hyōton Immobilization you apply to a creature increases by 1, to the normal maximum, and your created Ice gains +25% HP. When a creature reaches Immobilization 5+ from your Ice, your next Hyōton against it gains +3 Accuracy and -2 final Speed. Against Immobilization 7+, damaging Hyōton counts as +10% higher for Wounding."
+    "url": "/rules/uniques/#karashi-puppets-creation-unique",
+    "text": "Requires: Primary Heritage: Karashi (Puppets) During hunt preparation, fit one Small puppet from your Collection inside a larger puppet. Both must be frames you actually own. The inner puppet starts Inactive, occupies no Thread Limit while packed, and cannot contribute Routines, equipment or actions from inside the shell. Whenever the outer puppet is your Primary, you may split its shell as a Speed 3 Puppet Action. Place the inner frame in an open space beside it and make it your Primary. The outer frame becomes Inactive. If a hostile attack Disabled the outer Primary, you may open it immediately after that attack resolves at Speed 0 instead. The inner frame must be intact, within its own Frame Range and legal under your Thread Limit. Each frame keeps its own HP, equipment and Malfunctions. Once opened, the pair must be repacked during hunt preparation."
   },
   {
-    "title": "Futton — Pressure Prodigy",
+    "title": "Bakuton — Backblast",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#futton-pressure-prodigy",
-    "text": "Requires: Primary Heritage: Futton Begin combat with 3 additional Steam and increase maximum Steam by 3. When you spend 3+ Steam on one declaration, regain 1 Steam after it resolves and gain +2 Accuracy or +2 on the Chakra Exhaustion roll for that declaration. Spend up to 2 Steam as though each point were 1 AP on an Futton Action or Defensive Interrupt."
+    "url": "/rules/uniques/#bakuton-creation-unique",
+    "text": "Requires: Primary Heritage: Bakuton Whenever you use Blast Step, you may bank the Recoil in a Detonation Mark on the surface beneath you instead of moving. Mark the spot openly. You may keep one Backblast mark and it counts against your normal mark limit. It deals no damage. Anyone who identifies it may remove it under the normal Detonation Mark rules. Whenever you or a willing ally steps on that mark, you may detonate it for the usual 5 Chakra to launch that creature the full distance of your Blast Step in a direction they choose. The traveller must be free to move. You paid the Recoil when you planted it. Once the mark fires it is spent. You may still use an ordinary Blast Step when you need to move immediately."
   },
   {
-    "title": "Futton — Acid Breath",
+    "title": "Haibara — Half-Life",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#futton-acid-breath",
-    "text": "Requires: Primary Heritage: Futton While in Corrosion Mode, damaging Futton ignores an additional 20% Armor Absorption and deals +50% damage to created barriers and equipment. After Futton damages Armor, reduce its Absorption by another 10% for 20 IC; repeated applications refresh the duration instead of stacking. When Corrosion destroys a barrier, Armor piece, or significant equipment, gain 1 Steam."
+    "url": "/rules/uniques/#haibara-creation-unique",
+    "text": "Requires: Primary Heritage: Haibara Whenever you would add Exposure to a living target, you may leave those ranks dormant. Record that hit’s Impact and ranks beside the target. Deal the opening Impact normally. A dormant dose has no pulses, grants no Burn checks and never adds its damage to another chain while dormant. You can keep one dormant dose at a time. Replacing it or ending the scene clears it. When the bearer declares Rest, or when you hit them again with Hōshaton, you may wake the dose. Add its recorded ranks and Impact to their Exposure once, before resolving the trigger. A Rest then brings the next pulse forward normally. You may also dismiss the dose freely. Whenever you apply the dose, the bearer knows they have it and which actions can wake it."
   },
   {
-    "title": "Jūgo's Bloodline — Mutation Savant",
+    "title": "Kaguya — Bone Scabbard",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#jugo-s-bloodline-mutation-savant",
-    "text": "Requires: Primary Heritage: Jūgo's Bloodline Gain two additional Shape Change ranks at no XP cost. You may change two different body regions with one Shape Change Action, and changing one region is Speed 2. The first Action after changing form that materially uses the new anatomy gains +3 Accuracy or +3 on its relevant Defensive roll, and -2 final Speed."
+    "url": "/rules/uniques/#kaguya-creation-unique",
+    "text": "Requires: Primary Heritage: Kaguya Whenever you would gain a Skeletal Modification, you may choose the Modification you would have gained and grow it into a basic melee or thrown bone weapon you can wield instead. Record the Modification on the weapon. Use its ordinary weapon profile. While you wield it, it also counts as a bone weapon for your clan techniques. Anyone else can wield it as the ordinary weapon. It carries no crafted features or special materials. Whenever a Kaguya technique calls for you to expend Skeletal Modifications, you may break a bone weapon you are touching to pay its recorded Modification toward that cost. You lose the weapon as part of the declaration. Each weapon pays once, and only for the Modification recorded when you grew it. A weapon destroyed earlier or lost when the scene ends returns nothing."
   },
   {
-    "title": "Jūgo's Bloodline — Calm Sage Blood",
+    "title": "Uchiha — A Feint Within a Feint",
     "volume": "Uniques",
     "number": "II",
-    "url": "/rules/uniques/#jugo-s-bloodline-calm-sage-blood",
-    "text": "Requires: Primary Heritage: Jūgo's Bloodline Increase maximum Sage Charges by 3. When Senninka would force Bloodlust because you reached 0 WP, spend 2 SC instead to remain fully self-directed for 20 IC. When you gain SC, restore RES Vitality and reduce Stun by 1. Once per battle when you would lose control while you still have SC, spend all remaining SC to remain self-directed until the end of your next Action."
-  },
-  {
-    "title": "Karashi (Puppets) — Master Strings",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#karashi-puppets-master-strings",
-    "text": "Requires: Primary Heritage: Karashi (Puppets) Once per IC, after your Primary fully hits or successfully defends, you may exchange it with an Active Support within legal Frame Range without increasing your IC. Your new Primary's next Puppet Action gains -2 Final Speed, to its normal minimum, provided it is a different action from the one that triggered the exchange. While using Concentrated Control instead, you may Strain one Heavy Thread to activate one compatible Routine your Primary knows for its next Action. This does not let the Routine exceed its normal maximum."
-  },
-  {
-    "title": "Karashi (Puppets) — Hidden Arsenal",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#karashi-puppets-hidden-arsenal",
-    "text": "Requires: Primary Heritage: Karashi (Puppets) During construction, designate two installed Weapon Mounts, Mechanisms or compatible Attachments as concealed systems. The first Attack made by each concealed weapon or Mechanism after its reveal gains +3 Accuracy and -2 Final Speed. Once per battle, when your Primary fully defends an Attack, you may immediately reveal and activate one unspent concealed defensive Attachment as a Speed 0 Interrupt, paying all its normal resource costs. This attack uses its base speed for its damage calculations, and is considered a surprise attack."
-  },
-  {
-    "title": "Uchiha — Mirror-Eyed Prodigy",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#uchiha-mirror-eyed-prodigy",
-    "text": "Requires: Primary Heritage: Uchiha While Sharingan is active, increase maximum Reads on a creature by 2. After gaining a Read, choose +2 Accuracy on your next Attack against that creature, +2 on your next Defensive roll against it, or -2 final Speed on your next Observe or copied technique involving it. At 3+ Reads, a successful Defense against that creature restores 1 Read if you spent any during that exchange."
-  },
-  {
-    "title": "Uchiha — Flameheart",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#uchiha-flameheart",
-    "text": "Requires: Primary Heritage: Uchiha Improve the Chakra cost reduction from Uchiha Fire Doctrine by 1 per Sharingan Stage. At Stage 3, damaging Katon gains +10% Final Damage. When Katon fully hits a creature with at least 2 Reads, increase Ignite or Burn by 2. When a creature with 3+ Reads Dodges one of your Katon projectiles or lines, bend or redirect the effect by up to 45 degrees if its geometry allows it; this cannot hit the same creature twice."
-  },
-  {
-    "title": "Bakuton — Blast-Rider",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#bakuton-blast-rider",
-    "text": "Requires: Primary Heritage: Bakuton Blast Step may move up to 10 yards and its Recoil may be redirected once by up to 180 degrees. Reduce Stun or self-inflicted forced movement caused by your own Bakuton by 2. After Recoil or Blast Step moves you at least 5 yards, your next Bakuton melee Attack gains +3 Accuracy, +15% Final Damage, and -2 final Speed. On a full hit, Recoil up to 3 yards without increasing IC."
-  },
-  {
-    "title": "Bakuton — Shaped-Charge Savant",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#bakuton-shaped-charge-savant",
-    "text": "Requires: Primary Heritage: Bakuton Controlled Demolition: Shaped Charge deals another +50% Final Damage to structures, terrain, created barriers, and unattended objects. Increase total Detonation Mark limit by 2. Detonation Marks on one target may be detonated as part of declaring a Bakuton Attack against it, adding their damage after that Attack resolves. When two or more Marks detonate together, choose +2 Accuracy for the triggering Attack, +2 Knockback per Mark, or +15% Wounding for the combined detonation."
-  },
-  {
-    "title": "Kaguya — War Skeleton",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#kaguya-war-skeleton",
-    "text": "Requires: Primary Heritage: Kaguya Begin each combat with 3 additional Skeletal Modifications beyond Battle-Born Skeleton's normal amount. When you suffer a Wound, gain one additional Modification beyond the lineage's normal Wound trigger and +3 on your next Resistance or Defensive roll. While you have at least 3 Ossification ranks, gain another RES/10 DR. Once per battle when a Wound reduces you below half HP, immediately perform Skeletal Realignment after that Wound resolves, paying its normal Modification cost."
-  },
-  {
-    "title": "Kaguya — Dance-Born",
-    "volume": "Uniques",
-    "number": "II",
-    "url": "/rules/uniques/#kaguya-dance-born",
-    "text": "Requires: Primary Heritage: Kaguya Kaguya Clan Jutsu with “Dance” in the technique's name cost 4 less Chakra or Stamina, minimum 1, and gain +2 Accuracy. When a Dance expends 3+ Skeletal Modifications, regain one Modification of a different type and reduce final Speed of your next Dance by 3. After a Dance fully hits or fully defends, immediately transition into a different known Kaguya Dance of final Speed 6 or less by paying its normal Chakra or Stamina. Instead of taking that Action's Speed now, add half its final Speed to your next non-Interrupt Action."
+    "url": "/rules/uniques/#uchiha-creation-unique",
+    "text": "Requires: Primary Heritage: Uchiha While Sharingan is active, whenever a creature you have Reads on declares a Defense against your single-target attack, you may spend 1 Read before it rolls and predict its next defense. Name Dodge, Block or Parry and tell the defender what you are watching for. The next time that creature defends against a single-target attack from you this battle, reveal the prediction. If it chose the named defense, you may abandon your attack before either side rolls and immediately use a single-target Genjutsu you know against it, provided you meet its Range and requirements. Begin any handseals or Delay normally. Pay the Genjutsu’s full costs and IC in addition to the abandoned attack. The target defends against the Genjutsu normally. Either result clears the prediction. You can read one creature this way at a time, and replacing the prediction drops the old one."
   },
   {
     "title": "1 Point Uniques",
