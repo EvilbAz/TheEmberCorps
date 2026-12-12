@@ -6409,7 +6409,7 @@ A creature at Dehydration 4 or higher cannot benefit from regeneration. At Dehyd
 ### Scorch Is Lethal
 {:#scorch-is-lethal}
 
-Against a target at Dehydration 3 or higher, damaging Shakuton counts as 10% higher for Wounding. Shakuton retains its normal elemental strengths and weaknesses.
+Against a target at Dehydration 3 or higher, damaging Shakuton counts as 10% higher for Wounding. Shakuton retains its normal elemental strengths and weaknesses. You are immune to environmental heat created by your own Shakuton techniques.
 
 ### Scorch Orbs
 {:#scorch-orbs}
@@ -6960,7 +6960,7 @@ When declaring a later Yōton Ninjutsu with a numeric Range, you may choose a vi
 
 Yuki have the ability to use one of the coolest advanced chakra natures: ice release. This is obtained through a combination of water chakra and wind chakra. Ice Release combines the flexibility of water with the penetrating power of wind. You can convert any Suiton or Fuuton technique into a Hyouton technique, with the following effects:
 
-* Add 9 Chakra to the cost.
+* Add 6 Chakra to the cost.
 
 * Add 1 + Rank to the Delay.
 
@@ -6993,6 +6993,8 @@ While within 2 yards of Ice you created, gain \+2 Dodge and \+20% movement. When
 
 Hyōton conversion costs are reduced by 2 Chakra, minimum \+1. Ice structures you create gain 25% more HP and Durability.
 
+When you use Ice to meet a Hyōton technique’s Gallon requirement, you may replace its handseals with additional Base Speed using [Water Sky Convergence](#suitenhoufukyuu-water-sky-convergence).
+
 ### ( <span lang="ja">水天包仏</span> ) Suiten Hōfutsu - Water Sky Convergence
 {:#suitenhoufukyuu-water-sky-convergence .jutsu-technique}
 
@@ -7004,7 +7006,7 @@ When using Suiton or Hyōton, you may draw water within the technique’s Range 
 
 Use Living Ice to freeze or liquefy water. Water Sky Convergence changes which water you can access; Living Ice supplies its own Range, amount and Action cost.
 
-For Suiton only, you may replace handseals with additional Base Speed. Add any Link’s Seal Speed to the listed Seal Speed, subtract CHA/10, then halve the result and round up, minimum 0. Increase Base Speed by that amount. Use CHA for this substitution and no other Seal Speed reductions. Then apply ordinary Action Speed modifiers. Hyōton still requires its listed handseals.
+For Suiton and Hyōton that qualifies through [Living Ice](#living-ice), you may replace handseals with additional Base Speed. Add any Link’s Seal Speed to the listed Seal Speed, subtract CHA/10, then halve the result and round up, minimum 0. Increase Base Speed by that amount. Use CHA for this substitution and no other Seal Speed reductions. Then apply ordinary Action Speed modifiers. Other Hyōton techniques still require their listed handseals.
 
 ## Abilities
 {:#abilities-23}

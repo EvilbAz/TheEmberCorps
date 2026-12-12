@@ -482,7 +482,9 @@ While Byakugan is active, use Chakra Control in place of Medicine when you diagn
 
 Whenever you would apply Sealed Tenketsu with Gentle Fist, you may instead close the flow around one Bleeding Wound you can reach on a willing patient. Pay for the strike normally and deal no damage. Its Bleed stops dealing damage while those points remain closed, but the patient takes the full Sealed Tenketsu severity. Proper treatment ends the Bleed normally. Reopening the points early allows the untreated Bleed to resume.
 
-Finally, whenever you would apply Sealed Tenketsu with a Taijutsu or attack using the Gentle Fist, you may instead apply that many ranks of Bleed + 1. Your Unarmed damage can be either Energy, Blunt or Slashing while using Jyuken, or Hyuga Clan Jutsu.
+Whenever you would apply Sealed Tenketsu with a Taijutsu or attack using the Gentle Fist, you may instead apply that many ranks of Bleed + 1. Your Unarmed damage can be either Energy, Blunt or Slashing while using Jyuken, or Hyuga Clan Jutsu.
+
+When you choose Bleed instead of Sealed Tenketsu, you may rupture any number of Sealed Tenketsu already on the target. Remove those ranks and increase the Bleed inflicted by the same amount. If you rupture 5 or more ranks, the attack deals all its damage directly to HP.
 
 ### Inuzuka — Pack Pursuit
 {:#inuzuka-creation-unique}
@@ -558,6 +560,8 @@ When a Yōton Area resolves, you may shape a continuous strip 1 yard wide inside
 Whenever you enter one of your Demonic Ice Mirrors, you may pull one willing creature touching you through to another mirror, or send them through while you remain at the entrance. Pay the usual movement, use a clear landing beside the exit, and respect all restrictions on moving either creature.
 
 Additionally, when you take Observe from your mirrors, choose two mirrors you can use and describe the view through one appearing on the face of the other. Until you next Move or the connection breaks, anyone looking into that glass can see what the first mirror sees. You may lead a partner to the entrance by sight, show them the landing, then send them through. The image grants no attack origin. In a mirror cage, choose two points on its boundary.
+
+When you declare a Hyōton Jutsu from one of your Demonic Ice Mirrors, you may sacrifice that Mirror to supply up to CHA/10 Gallons of Ice toward the Jutsu’s cost. Reduce its Delay by 1 per Gallon supplied this way, to a minimum of 0. The Mirror shatters when the Jutsu resolves.
 
 ### Karashi (Puppets) — Matryoshka
 {:#karashi-puppets-creation-unique}
