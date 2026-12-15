@@ -743,17 +743,17 @@
     "japanese": "Kuchiyose no Jutsu: Kuroinu",
     "script": "口寄せの術・黒犬",
     "school": "Narukami",
-    "rank": "C-Rank",
+    "rank": "E-Rank",
     "tags": [
       "Utility",
       "Creation"
     ],
     "stats": {
-      "chakra": "24",
-      "range": "10 yards",
-      "upkeep": "4",
-      "speed": "10",
-      "seal speed": "12"
+      "chakra": "15",
+      "range": "10 + CHA/25 yards",
+      "upkeep": "3",
+      "speed": "8",
+      "seal speed": "8"
     },
     "url": "/rules/clans/#narukami-kuchiyose-no-jutsu-kuroinu-black-hound-summoning"
   },
@@ -10292,7 +10292,7 @@
     "stats": {
       "chakra": "20",
       "damage": "4d6 × 2d4",
-      "range": "20 yards",
+      "range": "20 + CHA/20 yards",
       "speed": "10",
       "seal speed": "8"
     },
@@ -12667,6 +12667,44 @@
       "speed": "+2"
     },
     "url": "/rules/clans/#raiton-ikazuchi-ayumi-thunder-intercept"
+  },
+  {
+    "english": "Thunder Leash",
+    "japanese": "Kokuraiton: Rainawa",
+    "script": "黒雷遁・雷縄",
+    "school": "Narukami",
+    "rank": "D-Rank",
+    "tags": [
+      "Utility",
+      "Creation"
+    ],
+    "stats": {
+      "chakra": "12",
+      "upkeep": "3",
+      "range": "CHA yards",
+      "speed": "6",
+      "seal speed": "8"
+    },
+    "url": "/rules/clans/#narukami-thunder-leash"
+  },
+  {
+    "english": "Thunder Prison",
+    "japanese": "Kokuraiton: Raigoku",
+    "script": "黒雷遁・雷獄",
+    "school": "Narukami",
+    "rank": "C-Rank",
+    "tags": [
+      "Utility",
+      "AoE"
+    ],
+    "stats": {
+      "chakra": "20",
+      "upkeep": "4",
+      "area": "3 + CHA/25 yards",
+      "speed": "10",
+      "seal speed": "10"
+    },
+    "url": "/rules/clans/#narukami-thunder-prison"
   },
   {
     "english": "Thunderclap Technique",

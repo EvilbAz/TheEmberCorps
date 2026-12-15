@@ -516,7 +516,7 @@ When you declare a Basic Thrown Weapon Attack, you may launch one suspended weap
 
 *Requires: Primary Heritage: [Narukami]({{ '/rules/clans/#narukami' | relative_url }})*
 
-When a damaging hit from your Kokuraiton would grant an Arc, you may spend the jump to take the hound’s place. Your Black Lightning Hound must be visible and within Arc range of the creature struck, with a clear path for the bolt between them. You and the hound exchange spaces and the chain ends. You must be within normal hound control distance of each other. Both must be free to move and both spaces legal. The hound releases anything it holds before the swap and must finish within its control distance.
+When a damaging hit from your Kokuraiton would grant an Arc, you may spend it to exchange positions with your Kuroinu. It must be visible, within its Control Range and within Arc Range of the creature struck, with a clear path between that creature and the Kuroinu. Both you and the Kuroinu must be free to move, neither may be in a Grapple and both destination spaces must be legal. The Kuroinu releases any existing Latch before exchanging positions.
 
 ### Senju — Graftwalker
 {:#senju-creation-unique}

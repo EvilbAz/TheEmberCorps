@@ -6031,7 +6031,7 @@ The Narukami kept hounds in the flooded workings beneath Haven Ember. A dog coul
 ## Starting Features
 {:#narukami-starting-features}
 
-You begin with Elemental Aptitude for Raiton and Suiton, Elemental Affinity for Kokuraiton (including both parent natures), and Forked Bolt at no XP cost.
+You begin with Elemental Aptitude for Raiton and Suiton, Elemental Affinity for Kokuraiton (including both parent natures), Black Hound Summoning and Forked Bolt at no XP cost.
 
 ## Passives
 {:#narukami-passives}
@@ -6039,28 +6039,40 @@ You begin with Elemental Aptitude for Raiton and Suiton, Elemental Affinity for 
 ### Kokuraiton Conversion
 {:#narukami-kokuraiton-conversion}
 
-The Narukami combine lightning and water chakra to produce Kokuraiton, or Black Lightning Release. Their bolts fork as they strike, jumping from one target to the next.
+When declaring a damaging, single-target Raiton or Suiton Ninjutsu Attack, you may convert it to Kokuraiton with the following effects:
 
-When you declare a damaging, single-target Raiton or Suiton Ninjutsu Attack, you may convert it to Kokuraiton with the following effects. You may also convert Lightning Whip or Water-Cutting Blade when you create the weapon.
+- Increase its Chakra cost by 5.
+- The Attack deals Energy Damage and gains Arc, retaining its original Damage roll. Techniques which already jump between targets use their own rules for doing so.
+- Kokuraiton is strong against Abyss and weak against Magnetism. For all other elemental matchups, use the technique's original nature. Native Kokuraiton techniques use Raiton.
+- Converted techniques retain their original nature for prerequisites.
+- **Raiton:** Increase the severity of any Paralysis inflicted by the technique by 1. On a full damaging hit, you may spend an Arc to inflict Raiton-induced Paralysis 2 for 20 IC, or extend an existing Raiton-induced Paralysis effect on the creature by 20 IC. Against a creature Grappled by your Kuroinu, doing so also shifts Control in the Kuroinu's favour by 2.
+- **Suiton:** On a full damaging hit, you may move the creature struck up to NDB yards towards or away from your Kuroinu. You may spend an Arc to double this distance and inflict Immobilization 2 for 10 IC. If this brings the creature within your Kuroinu's Reach, it may immediately apply Latch, provided it is not maintaining a hold. This movement cannot move a creature already in a Grapple and stops at obstacles or occupied spaces.
+- You may also convert Lightning Whip or Water-Cutting Blade when creating the weapon, increasing its Chakra cost by 5 and granting access to the following Upgrade:
 
-- +5 Chakra cost.
-
-- The attack keeps its damage roll, deals Energy damage and gains Arc. If the technique already jumps between targets, use its own rules for those jumps.
-
-- Kokuraiton is strong against Abyss and weak to Magnetism. For other elemental matchups, use the technique’s original nature. Native Kokuraiton techniques use Raiton for those matchups. A converted technique retains its original nature for prerequisites.
-
-- Raiton techniques converted to Kokuraiton gain Nerve Shock. When a full hit deals damage, you may spend the bolt’s next Arc to inflict Raiton-induced Paralysis 2 for 10 IC on the creature struck. This ends the chain. You may use Nerve Shock on a lone target.
-
-- Suiton techniques converted to Kokuraiton gain Forked Current. When the first target takes damage, you may split the first Arc between two different creatures within Arc range of that target. Each must be a legal Arc target and defends separately against one quarter of the original damage roll, rounded down. If you have Chain Lightning, choose one branch that dealt damage. Any further jumps continue from that branch at half its damage per jump.
-
-- If “Lightning Whip” or “Water-Cutting Blade” is converted to Kokuraiton, it gains the following Upgrade: (4) Forked Edge. Once per Basic Melee Attack with this weapon, a hit that deals damage may Arc. Use the weapon attack’s Accuracy and damage roll. Lightning Whip gains Nerve Shock on these attacks. Water-Cutting Blade gains Forked Current on these attacks. Max 1.
+**(4) Forked Edge.** Once per Basic Melee Attack with this weapon, a damaging hit may Arc using the weapon's Accuracy and Damage roll, benefiting from the associated Raiton or Suiton conversion effects. Max 1.
 
 ### Arc
 {:#narukami-arc}
 
-When the first target takes damage, you may choose a second creature you can see within CHA/10 yards of the first. The bolt must have a clear path between them. On the same IC, the second target defends against a Projectile from the first target’s space. Use the original attack’s Accuracy and final Speed.
+When an Attack with Arc deals Damage, you may choose another creature you can see within CHA/10 yards of the creature struck. Resolve a Projectile Attack originating from that creature's space, using the original Attack's Accuracy and final Speed.
 
-Halve the original damage roll, including its Speed × Damage Bonus, and round down. The second target applies its own defense and damage reductions to that amount. The Arc deals Energy damage and can inflict a Wound. Only the first target suffers the attack’s Specials.
+The Arc deals half the original Damage roll, including Speed × Damage Bonus, rounded down before applying the new target's defenses and Damage Reduction. Arcs deal Energy Damage and may inflict Wounds, but do not carry the original Attack's Specials.
+
+All Arcs resolve on the same IC, require a clear path and may only strike each creature once per Attack, including the initial target.
+
+You may spend an available Arc on an effect that requires one without selecting another target. This ends the chain unless stated otherwise.
+
+### Living Conduit
+{:#narukami-living-conduit}
+
+Once per Attack with Arc, you may conduct the Arc through your Kuroinu without damaging it. It must be within Arc Range of the creature struck. Measure the next Arc's Range from the Kuroinu, requiring a clear path for both segments. Conducting through it does not consume an additional Arc.
+
+### Scent of Lightning
+{:#narukami-scent-of-lightning}
+
+When an Attack with Arc fully hits and deals Damage to a creature within your Kuroinu's Guard Fang Reach, you may spend the Arc to move the Kuroinu into melee range of that creature by a clear path and apply Latch.
+
+Advance the Kuroinu's next IC by 4. It must be free to move and cannot be maintaining a hold. Scent of Lightning and Guard Fang share a 10 IC cooldown.
 
 ## Abilities
 {:#narukami-abilities}
@@ -6075,7 +6087,9 @@ Halve the original damage roll, including its Speed × Damage Bonus, and round d
 
 **Effects**
 
-When your Arc deals damage, you may jump to another creature within Arc range of the creature just hit. Each rank allows one extra jump per action. For each jump, halve the previous jump’s damage before defense and reductions, rounding down. Resolve each jump on the same IC. A creature can be struck only once per action, including the original target.
+When your Arc deals Damage, you may Arc again from the creature struck. Each rank grants one additional Arc per Attack. Each consecutive Arc deals half the previous Arc's Damage before defenses and Damage Reduction, rounded down.
+
+When using Scent of Lightning, you may spend remaining Arcs to extend the duration of Latch by 5 IC per Arc spent, to a maximum of 20 IC.
 
 ### Sic ’Em
 {:#narukami-sic-em}
@@ -6087,10 +6101,67 @@ When your Arc deals damage, you may jump to another creature within Arc range of
 
 **Effects**
 
-Your Kuroinu gains 1 Hound Action Point (HAP) per rank of this ability per every interval of 20 IC (On IC 20,40,60,80….) regardless of when it was summoned. It only gains HAP while it is summoned, and it can only store a number of HAP equal to twice your ranks in this ability. You may use this HAP in place of your AP to control it, and alternatively, it may use this HAP to reduce the final speed of actions in the same way that AP may be used, following all normal limitations that AP has.
+Increase your Kuroinu's HAP generation by 1 and its maximum HAP by 2 per rank.
+
+When the Kuroinu enters a Clinch with a creature suffering from Raiton-induced Paralysis, shift starting Control in its favour by 1 per rank, to a maximum of 3 additional Control.
 
 ## Clan Jutsu
 {:#narukami-clan-jutsu}
+
+### E-Rank
+{:#narukami-e-rank}
+
+#### ( <span lang="ja">口寄せの術・黒犬</span> ) Kuchiyose no Jutsu: Kuroinu - Black Hound Summoning
+{:#narukami-kuchiyose-no-jutsu-kuroinu-black-hound-summoning .jutsu-technique}
+
+<span class="jutsu-badges"><span class="jutsu-rank-badge">E-Rank</span> <span class="jutsu-keyword">Utility</span> <span class="jutsu-keyword">Creation</span></span>
+
+A black hound shakes sparks from its coat and comes to heel.
+
+**Type:** Kokuraiton Ninjutsu, Rank E  
+**Chakra:** 15  
+**Range:** 10 + CHA/25 yards  
+**Upkeep:** 3  
+**Speed:** 8  
+**Seal Speed:** 8  
+**Tags:** Utility, Creation
+
+**Effects**
+
+Create a Kuroinu in an unoccupied space within Range. You may only maintain one Kuroinu at a time.
+
+| Statistic | Value |
+| --- | --- |
+| HP | 20 + CHA |
+| Vitality | 0 |
+| DR | CHA/25 |
+| Movement | As user |
+| Control Range | CHA yards |
+| Reach | 1 yard |
+
+The Kuroinu uses your Attributes, Skill ranks and applicable Ability modifiers, substituting CHA for STR in its Grapple calculations. It is a Construct, cannot suffer Wounds or effects requiring a biological body, and tracks its own HP, position and Status Conditions. It shares your Fatigue, AP and Willpower. Round down its DR and additional Damage Dice, and round down CHA/25 when calculating Reach.
+
+The Kuroinu disperses at 0 HP, when its Upkeep ends, when another Kuroinu is created or when it exceeds its Control Range. If reduced to 0 HP, you cannot summon another for 20 IC.
+
+**Commands.** The Kuroinu keeps its own IC and first acts on the IC following its creation. Each Action or Interrupt costs AP equal to its final Speed/5, rounded up. Wait and basic Dodge have no command cost. This is separate from AP spent reducing Speed. You pay all its Chakra and Stamina costs as Chakra. It may use Move, Wait, Dodge, Take the Hit and the Actions below.
+
+The Kuroinu gains 2 Hound Action Points (HAP) upon its first summoning each battle and another 2 on each multiple of 20 IC while summoned. It may store up to 4 HAP. HAP functions as AP for the Kuroinu's Actions, Interrupts and command costs only. Unspent HAP is lost when it disperses.
+
+**Bite** (Chakra 5, Damage (3 + CHA/20)d6 × 1d4, Speed 8, Attack, Melee, Energy). Attack using Ninjutsu Accuracy and NDB. On a full hit against a creature suffering from Raiton-induced Paralysis, the Kuroinu may apply Latch.
+
+**Latch.** When granted by an effect, the Kuroinu seizes a creature within Reach, inflicting Immobilization 2 for 10 IC. Its jaws remain occupied for the duration, but it may use Grab against the Latched creature. Latch ends if the Kuroinu enters a Grapple, disperses, releases the target (Speed 0), or is separated from it beyond Reach.
+
+**Grapple.** The Kuroinu may use Grab with Ninjutsu Accuracy, and may perform the ordinary Grapple Actions and any of Arm Pin, Single Leg Takedown and Escape Grapple that you know. It uses its jaws and limbs for these holds, following the normal Grapple rules. Its jaws remain occupied while Grappling. The Grapple ends if the Kuroinu disperses.
+
+**Thunder Jaw** (Chakra, Damage and Speed as Bite, Delay 2, Attack, Energy, Pummel, Arc). Perform Bite as a Pummel against the creature Grappled by the Kuroinu. On a full damaging hit, you may spend an Arc to inflict Raiton-induced Paralysis 2 for 10 IC. When one of your own Attacks with Arc deals Damage to a creature Grappled by the Kuroinu, you may spend the Arc to shift Control in its favour by 3.
+
+**Guard Fang** (Chakra 5, Speed 4, Reach 2 + CHA/25 yards, Attack, Melee, Interrupt, Movement). When a creature voluntarily moves into or within Reach, the Kuroinu may use this Offensive Interrupt. Move it into melee range of that creature by a clear path and make an Attack using Ninjutsu Accuracy. On a full hit, end the creature's current movement and apply Latch. This Attack deals no Damage. The Kuroinu must be free to move and not maintaining a hold. Guard Fang and Scent of Lightning share a 10 IC cooldown.
+
+**Hunt.** When declaring a single-target Kokuraiton Projectile Attack against a creature you can see, you may originate it from the Kuroinu, even while it is Grappling. Use your IC and measure Range, Cover and the path from the Kuroinu when the Attack resolves. If it has dispersed, the Attack fails.
+
+**Search.** Perform a Search from the Kuroinu's position using your Awareness and its hearing and sense of smell. If you are within earshot, the Kuroinu barks and points towards what it finds.
+
+**Fetch** (Speed 3, Utility). The Kuroinu picks up an unattended object within Reach that it can carry in its jaws, or passes a carried object to a willing creature within Reach. It may drop the object at Speed 0 and does so automatically when using its jaws for another Action or dispersing.
 
 ### D-Rank
 {:#narukami-d-rank}
@@ -6110,45 +6181,32 @@ For an instant, everyone the bolt strikes casts a white shadow.
 **Seal Speed:** 6  
 **Tags:** Attack, Projectile, Energy, Arc
 
-### C-Rank
-{:#narukami-c-rank}
+#### ( <span lang="ja">黒雷遁・雷縄</span> ) Kokuraiton: Rainawa - Thunder Leash
+{:#narukami-thunder-leash .jutsu-technique}
 
-#### ( <span lang="ja">口寄せの術・黒犬</span> ) Kuchiyose no Jutsu: Kuroinu - Black Hound Summoning
-{:#narukami-kuchiyose-no-jutsu-kuroinu-black-hound-summoning .jutsu-technique}
+<span class="jutsu-badges"><span class="jutsu-rank-badge">D-Rank</span> <span class="jutsu-keyword">Utility</span> <span class="jutsu-keyword">Creation</span></span>
 
-<span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Utility</span> <span class="jutsu-keyword">Creation</span></span>
+The user establishes a tether of black lightning between themselves and their Kuroinu.
 
-A black hound shakes sparks from its coat and comes to heel.
-
-**Type:** Kokuraiton Ninjutsu, Rank C  
-**Chakra:** 24  
-**Range:** 10 yards  
-**Upkeep:** 4  
-**Speed:** 10  
-**Seal Speed:** 12  
+**Type:** Kokuraiton Ninjutsu, Rank D  
+**Requires:** Black Hound Summoning  
+**Chakra:** 12  
+**Upkeep:** 3  
+**Range:** CHA yards  
+**Speed:** 6  
+**Seal Speed:** 8  
 **Tags:** Utility, Creation
 
 **Effects**
 
-Call a hound of black lightning into an open space within Range. It has HP equal to your CHA, 0 Vitality and 0 DR. It disperses at 0 HP, when its Upkeep ends, when you call another hound or when it is more than CHA yards from you.
+Create a straight tether between yourself and your Kuroinu. The tether follows both your positions and is suppressed while obstructed.
 
-Commands. The hound first acts on the IC after it appears and keeps its own Initiative Count. It can Move, Wait, Search, Fetch, Bite or Grapple. It can Dodge and Take the Hit for you or an ally. Use your Attributes and Skill ranks for its rolls and movement. In combat, each action or Interrupt costs you 1 AP per 5 final Speed, rounded up. Wait and basic Dodge have no command cost. Pay any normal costs as well. The action’s final Speed advances the hound’s IC.
+**Discharge** (Chakra 3, Speed 4, Attack, Interrupt, Projectile, Energy). When a creature other than you or your Kuroinu voluntarily crosses the tether, you may make an Attack against it as an Offensive Interrupt, originating from the point of crossing. Use your Ninjutsu Accuracy and IC. On a full hit, inflict Raiton-induced Paralysis 2 for 10 IC. This Attack deals no Damage. Each creature may be targeted once per 20 IC.
 
-Bite (Speed 8, Melee, Energy). Attack one creature within 1 yard of the hound using your Ninjutsu Accuracy. On a hit, deal 3d6 × 1d4 Energy damage. Add 1d6 to the first roll per full 400 XP you have, to a maximum of 10d6. Add your normal NDB damage after multiplying. The hound may Move with this Attack.
+Thunder Leash ends when the Kuroinu disperses or its Upkeep ends.
 
-Grapple. On its IC, the hound may use Grab against a creature within 1 yard. Use your Taijutsu Accuracy and Grapple modifiers. On a hit, the hound and the target enter a Clinch and roll for starting Control. The hound uses its jaws and four legs for the hold. It may use Arm Pin, Single Leg Takedown and Escape Grapple if you know them, along with the normal Clinch, Pin and escape actions. Pay each move’s Stamina cost as Chakra. Use its listed Speed, Delay and Control cost.
-
-Thunder Jaw. While grappling, the hound may use Bite as a Pummel (Delay 1) against its opponent and keep its grip. If the Bite deals damage, it may Arc from the target using the Bite’s Accuracy and damage roll. Alternatively, when your own attack with Arc damages the hound’s opponent as its first target, you may forgo the jump to give the hound 3 Control.
-
-Grip. A Latch can become a Clinch with a successful Grab. End the Immobilization from Latch when the Clinch begins. The grapple ends if the hound disperses. While it holds its opponent, its jaws are occupied.
-
-Fetch (Speed 3, Utility). The hound picks up one unattended object within 1 yard that it can carry in its jaws, or gives the object to a willing creature within 1 yard. It can drop the object at +0 Speed. It drops whatever it carries when it Bites, uses Grab or Latch, or disperses.
-
-Search. Roll your Awareness from the hound’s space using its hearing or sense of smell. Resolve the Search normally. If you are within earshot, the hound barks and points you toward whatever it finds.
-
-Hunt. When you declare a single-target Kokuraiton Projectile Attack against a creature you can see, you may fire it from the hound. Use your IC and pay the jutsu’s normal costs. Measure Range, cover and the bolt’s path from the hound when the attack resolves. If the hound has dispersed, the attack fails.
-
-Latch. When your Arc damages a creature within 1 yard of the hound, the hound may seize it (+0 Speed, no command cost). Apply Immobilization 2 for 10 IC. The hold ends early if the hound disperses, moves more than 1 yard from the target or uses its jaws for something else.
+### C-Rank
+{:#narukami-c-rank}
 
 #### ( <span lang="ja">黒雷遁・疾走の牙</span> ) Kokuraiton: Shissō no Kiba - Running Fang
 {:#narukami-running-fang .jutsu-technique}
@@ -6161,16 +6219,42 @@ Your hound breaks into a streak of black lightning. At each strike, its jaws fla
 **Requires:** Black Hound Summoning  
 **Chakra:** 20  
 **Damage:** 4d6 × 2d4  
-**Range:** 20 yards  
+**Range:** 20 + CHA/20 yards  
 **Speed:** 10  
 **Seal Speed:** 8  
 **Tags:** Attack, Projectile, Energy, Arc
 
 **Effects**
 
-Choose a creature you can see within 20 yards of your hound. The hound must be free to move and outside a grapple. Make a Projectile Attack from its space using your Ninjutsu Accuracy. On a damaging hit, the bolt may Arc.
+Make a Projectile Attack originating from your Kuroinu, which must be free to move and not maintaining a hold. This uses your IC.
 
-The hound rides the bolt. After each damaging hit, you may place it in an open space within 1 yard of the creature struck, with a clear path from the hound. If you do, you may use Latch on that creature and end the attack there, even on the first hit. Otherwise the bolt may continue as normal. On a miss, the hound stays where it last landed. This jutsu uses your IC.
+Whenever this Attack fully hits and deals Damage, you may move the Kuroinu into melee range of the creature struck, following the bolt's path. The Kuroinu must remain within its Control Range.
+
+You may then continue the chain normally or spend an Arc to apply Latch, or to give the Kuroinu's next Grab against that creature within 10 IC +3 Accuracy and no command cost.
+
+#### ( <span lang="ja">黒雷遁・雷獄</span> ) Kokuraiton: Raigoku - Thunder Prison
+{:#narukami-thunder-prison .jutsu-technique}
+
+<span class="jutsu-badges"><span class="jutsu-rank-badge">C-Rank</span> <span class="jutsu-keyword">Utility</span> <span class="jutsu-keyword">AoE</span></span>
+
+Black lightning spills from the Kuroinu's body, agitating the chakra of those around it.
+
+**Type:** Kokuraiton Ninjutsu, Rank C  
+**Requires:** Black Hound Summoning  
+**Chakra:** 20  
+**Upkeep:** 4  
+**Area:** 3 + CHA/25 yards  
+**Speed:** 10  
+**Seal Speed:** 10  
+**Tags:** Utility, AoE
+
+**Effects**
+
+Create an Area of black lightning centred on your Kuroinu, moving with it. Creatures other than yourself and your Kuroinu within the Area have their existing Raiton-induced Paralysis severity treated as 1 higher, to a maximum of 4. This does not alter its duration or reduce a higher existing severity.
+
+You may use Scent of Lightning against creatures within this Area.
+
+Thunder Prison ends when the Kuroinu disperses or its Upkeep ends.
 
 ### B-Rank
 {:#narukami-b-rank}
@@ -6193,13 +6277,16 @@ At your whistle, the hound streaks back to your hand in a flash of black lightni
 
 **Effects**
 
-Choose an open space within 1 yard of you. Your hound must be within Range and have a clear, straight path to that space when the jutsu resolves. Choose one of the following effects.
+Choose an open space within 1 yard of you with a clear, straight path from your Kuroinu. It must be within Range when the jutsu resolves. Choose one of the following effects:
 
-Drive Home. Choose one visible enemy on the return path, or an enemy the hound holds with Latch, a Clinch or a Pin. Make a Projectile Attack from the hound using your Ninjutsu Accuracy. Resolve the defense before releasing the hold. On a full hit, pull the target up to 10 yards toward you, stopping at the first obstacle or occupied space. If the hound held the target, the hit may also Arc from the target’s new position.
+**Drive Home.** Make a Projectile Attack originating from the Kuroinu against a visible creature on its return path or a creature it is holding. On a full hit, pull the creature up to 10 + NDB yards towards yourself. If the Kuroinu was holding that creature, the hit gains Arc from the creature's new position. Release the Kuroinu's hold and move it to its destination after resolving the Attack.
 
-Fetch Ally. The hound brings one willing ally within 1 yard of it along the return path. Choose a second open space beside you for the ally. Both must have a clear path to their landing spaces. This use deals no damage.
+**Bring to Heel.** Requires the Kuroinu to be maintaining a Clinch as its instigator. Make a Grapple roll using the Kuroinu's Grapple Offense against its opponent's Grapple Defense. On success, move both creatures up to 10 + NDB yards towards yourself, maintaining their Clinch and current Control. On failure, neither creature moves. This use deals no Damage.
 
-After resolving either effect, place the hound in its landing space and end any hold it was maintaining. The hound stays summoned. Recall Fang uses your IC and cannot recall a hound pinned by an opponent.
+**Fetch Ally.** Move the Kuroinu and one willing creature within its Reach to open spaces beside yourself, releasing any existing hold. This use deals no Damage.
+
+All movement requires a clear path and ends at obstacles or occupied spaces. Recall Fang uses your IC and cannot recall a Kuroinu pinned by an opponent.
+
 
 # Senju
 {:#senju}
