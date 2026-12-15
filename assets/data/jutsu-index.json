@@ -7109,6 +7109,27 @@
     "url": "/rules/jutsu/unarmed/#rariatto-lariat"
   },
   {
+    "english": "Laser Circus",
+    "japanese": "Kokuraiton: Reizā Sākasu",
+    "script": "黒雷遁・励挫鎖苛素",
+    "school": "Narukami",
+    "rank": "B-Rank",
+    "tags": [
+      "Attack",
+      "Projectile",
+      "Energy",
+      "Arc"
+    ],
+    "stats": {
+      "chakra": "32",
+      "damage": "8d6 × 2d6",
+      "range": "30 + CHA/10 yards",
+      "speed": "14",
+      "seal speed": "16"
+    },
+    "url": "/rules/clans/#narukami-laser-circus"
+  },
+  {
     "english": "Last Descent",
     "japanese": "Tsui no Kōka",
     "script": "終の降下",

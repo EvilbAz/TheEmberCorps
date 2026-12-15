@@ -6287,6 +6287,31 @@ Choose an open space within 1 yard of you with a clear, straight path from your 
 
 All movement requires a clear path and ends at obstacles or occupied spaces. Recall Fang uses your IC and cannot recall a Kuroinu pinned by an opponent.
 
+#### ( <span lang="ja">黒雷遁・励挫鎖苛素</span> ) Kokuraiton: Reizā Sākasu - Laser Circus
+{:#narukami-laser-circus .jutsu-technique}
+
+<span class="jutsu-badges"><span class="jutsu-rank-badge">B-Rank</span> <span class="jutsu-keyword">Attack</span> <span class="jutsu-keyword">Projectile</span> <span class="jutsu-keyword">Energy</span> <span class="jutsu-keyword">Arc</span></span>
+
+The user releases a barrage of black lightning beams which twist through the air, converge on their quarry and split apart again in pursuit of the next target.
+
+**Type:** Kokuraiton Ninjutsu, Rank B  
+**Chakra:** 32  
+**Damage:** 8d6 × 2d6  
+**Range:** 30 + CHA/10 yards  
+**Speed:** 14  
+**Seal Speed:** 16  
+**Tags:** Attack, Projectile, Energy, Arc
+
+**Effects**
+
+Choose up to three creatures you can see. Each may be struck from your position or that of your Kuroinu. The beams may curve around Cover and obstacles, provided each path is unobstructed and its total length is within Range. Determine Cover from the final direction of approach.
+
+Roll Damage once and divide the total, including Speed × NDB, equally between the chosen creatures, rounding down. They defend separately. If you choose only one creature, gain +2 Accuracy.
+
+After resolving all initial hits, choose one creature that took Damage to begin your Arc. Use its share of the original Damage roll to calculate the first Arc's Damage. Arcs may curve as the original beams do, within their normal Arc Range, and cannot strike any of the initially targeted creatures.
+
+On a full damaging hit against a creature within Arc Range of your Kuroinu, you may spend an Arc to pull that creature up to NDB yards towards the Kuroinu. If this brings it within the Kuroinu's Reach, the Kuroinu may apply Latch. The Kuroinu must be free to move and not maintaining a hold, and the target cannot be in a Grapple. This movement stops at obstacles or occupied spaces.
+
 
 # Senju
 {:#senju}
